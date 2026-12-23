@@ -6140,7 +6140,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'A beautiful, fast music player\nbuilt for your local library.\nNo ads. No tracking. Just music.';
 
   @override
-  String get onboardingWelcomeTitle => 'Welcome to\nFlick Player';
+  String get onboardingWelcomeTitle => 'Welcome to\nCupCall Player';
 
   @override
   String get onlineArtistAlbumInformation =>

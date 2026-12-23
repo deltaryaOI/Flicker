@@ -5890,7 +5890,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get onboardingLibraryBody =>
-      '音楽を保存する場所を選んでください。\nFlickはそのフォルダ内をスキャンして、\nMP3、FLAC、AAC、WAVなどのファイルを検出します。\nこの操作は後で実行することも可能です。';
+      '音楽を保存する場所を選んでください。\nCupCallはそのフォルダ内をスキャンして、\nMP3、FLAC、AAC、WAVなどのファイルを検出します。\nこの操作は後で実行することも可能です。';
 
   @override
   String get onboardingLibraryTitle => '自分だけの\nライブラリを作ろう';
@@ -5914,7 +5914,7 @@ class AppLocalizationsJa extends AppLocalizations {
       'ローカルライブラリ用に開発された、\n美しく高速な音楽プレーヤー。\n広告なし。追跡なし。音楽だけ。';
 
   @override
-  String get onboardingWelcomeTitle => 'ようこそ\nFlick Playerへ';
+  String get onboardingWelcomeTitle => 'ようこそ\nCupCall Playerへ';
 
   @override
   String get onlineArtistAlbumInformation => 'オンラインでのアーティストおよびアルバム情報';

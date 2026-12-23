@@ -7399,7 +7399,7 @@
   "@onboardingWelcomeBody": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:31"
   },
-  "onboardingWelcomeTitle": "Bienvenue dans\nFlick",
+  "onboardingWelcomeTitle": "Bienvenue dans\nCupCall",
   "@onboardingWelcomeTitle": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:30"
   },

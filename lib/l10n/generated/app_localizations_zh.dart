@@ -5736,7 +5736,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingWelcomeBody => '一款为本地音乐库打造的\n漂亮、快速播放器。\n无广告，无追踪，只有音乐。';
 
   @override
-  String get onboardingWelcomeTitle => '欢迎使用\nFlick 播放器';
+  String get onboardingWelcomeTitle => '欢迎使用\nCupCall 播放器';
 
   @override
   String get onlineArtistAlbumInformation => '在线歌手与专辑信息';

@@ -10517,7 +10517,7 @@ abstract class AppLocalizations {
   /// lib/features/onboarding/screens/onboarding_screen.dart:30
   ///
   /// In en, this message translates to:
-  /// **'Welcome to\nFlick Player'**
+  /// **'Welcome to\nCupCall Player'**
   String get onboardingWelcomeTitle;
 
   /// lib/features/settings/widgets/apple_music_settings_tile.dart

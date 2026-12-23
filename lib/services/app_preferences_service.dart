@@ -280,7 +280,7 @@ class AppPreferences {
     this.orbitLandscapeDepth = 0.75,
     this.orbitLandscapeVisibleItems = 5,
     this.orbitLandscapeCardWidthRatio = 0.68,
-    this.streaksEnabled = true,
+    this.streaksEnabled = false,
     this.showMoreFromArtist = true,
     this.showMoreArtists = true,
     this.detailHeaderArtExpanded = true,
@@ -1055,7 +1055,7 @@ class AppPreferencesService {
           prefs.getInt(_orbitLandscapeVisibleItemsKey) ?? 5,
       orbitLandscapeCardWidthRatio:
           prefs.getDouble(_orbitLandscapeCardWidthRatioKey) ?? 0.68,
-      streaksEnabled: prefs.getBool(_streaksEnabledKey) ?? true,
+      streaksEnabled: prefs.getBool(_streaksEnabledKey) ?? false,
       showMoreFromArtist: prefs.getBool(_showMoreFromArtistKey) ?? true,
       showMoreArtists: prefs.getBool(_showMoreArtistsKey) ?? true,
       detailHeaderArtExpanded:
@@ -2351,7 +2351,7 @@ class AppPreferencesService {
 
   Future<bool> getStreaksEnabled() async {
     final prefs = await SharedPreferences.getInstance();
-    return prefs.getBool(_streaksEnabledKey) ?? true;
+    return prefs.getBool(_streaksEnabledKey) ?? false;
   }
 
   Future<void> setStreaksEnabled(bool value) async {

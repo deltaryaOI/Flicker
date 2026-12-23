@@ -7395,7 +7395,7 @@
   "@onboardingBrowseTitle": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:43"
   },
-  "onboardingLibraryBody": "音楽を保存する場所を選んでください。\nFlickはそのフォルダ内をスキャンして、\nMP3、FLAC、AAC、WAVなどのファイルを検出します。\nこの操作は後で実行することも可能です。",
+  "onboardingLibraryBody": "音楽を保存する場所を選んでください。\nCupCallはそのフォルダ内をスキャンして、\nMP3、FLAC、AAC、WAVなどのファイルを検出します。\nこの操作は後で実行することも可能です。",
   "@onboardingLibraryBody": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:38"
   },
@@ -7423,7 +7423,7 @@
   "@onboardingWelcomeBody": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:31"
   },
-  "onboardingWelcomeTitle": "ようこそ\nFlick Playerへ",
+  "onboardingWelcomeTitle": "ようこそ\nCupCall Playerへ",
   "@onboardingWelcomeTitle": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:30"
   },

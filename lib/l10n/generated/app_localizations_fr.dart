@@ -6212,7 +6212,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Un lecteur musical rapide et agréable\npour votre bibliothèque locale.\nSans publicité ni suivi. Juste de la musique.';
 
   @override
-  String get onboardingWelcomeTitle => 'Bienvenue dans\nFlick';
+  String get onboardingWelcomeTitle => 'Bienvenue dans\nCupCall';
 
   @override
   String get onlineArtistAlbumInformation =>

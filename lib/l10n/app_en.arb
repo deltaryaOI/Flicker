@@ -7423,7 +7423,7 @@
   "@onboardingWelcomeBody": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:31"
   },
-  "onboardingWelcomeTitle": "Welcome to\nFlick Player",
+  "onboardingWelcomeTitle": "Welcome to\nCupCall Player",
   "@onboardingWelcomeTitle": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:30"
   },

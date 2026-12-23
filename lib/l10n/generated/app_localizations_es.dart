@@ -6213,7 +6213,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Un reproductor de música atractivo y rápido\npara tu biblioteca local.\nSin anuncios. Sin rastreo. Solo música.';
 
   @override
-  String get onboardingWelcomeTitle => 'Te damos la bienvenida a\nFlick Player';
+  String get onboardingWelcomeTitle => 'Te damos la bienvenida a\nCupCall Player';
 
   @override
   String get onlineArtistAlbumInformation =>
