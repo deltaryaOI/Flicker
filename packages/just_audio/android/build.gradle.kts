@@ -41,10 +41,10 @@ tasks.withType<JavaCompile>().configureEach {
 
 android {
     namespace = "com.ryanheise.just_audio"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
-        minSdk = 16
+        minSdk = 26
     }
 
     compileOptions {
