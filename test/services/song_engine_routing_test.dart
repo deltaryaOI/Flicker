@@ -119,4 +119,17 @@ void main() {
       );
     });
   });
+
+  test('Dolby tracks always use the Android tier', () {
+    for (final preferred in AudioEngineType.values) {
+      expect(
+        resolveEngineForSong(
+          preferred: preferred,
+          requiresRustDecoder: false,
+          requiresSystemDecoder: true,
+        ),
+        AudioEngineType.normalAndroid,
+      );
+    }
+  });
 }

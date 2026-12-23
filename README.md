@@ -1,3 +1,7 @@
+> **CupCall** adalah turunan dari [Flick](https://github.com/moss-apps/Flick) (lisensi MIT, lihat `LICENSE`),
+> ditambah pemutaran AC3 / E-AC3 lewat decoder FFmpeg dari Jellyfin (GPL-3.0). APK yang dibagikan
+> harus disertai kode sumber sesuai GPL-3.0.
+
 # Flick
 
 <p align="center">

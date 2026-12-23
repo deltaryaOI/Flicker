@@ -221,6 +221,14 @@ class Song {
   /// decoder (just_audio/ExoPlayer) cannot decode this container.
   bool get requiresRustDecoder => isDsd || isWavPack;
 
+  /// Dolby Digital / Digital Plus. The Rust engine (Symphonia) has no AC-3
+  /// decoder, so these play on the Android tier with FFmpeg.
+  bool get requiresSystemDecoder {
+    const dolby = {'ac3', 'eac3', 'ec3'};
+    final ext = filePath?.split('.').last.toLowerCase() ?? '';
+    return dolby.contains(fileType.toLowerCase()) || dolby.contains(ext);
+  }
+
   String get dsdRateLabel {
     if (!isDsd) return '';
     final rate = sampleRate ?? 0;

@@ -143,6 +143,9 @@ class SmbService implements NetworkSourceService, NetworkBrowseService {
     'mpc',
     'aiff',
     'dsf',
+    'ac3',
+    'eac3',
+    'ec3',
     'dff',
   };
   static const _imageExtensions = {'jpg', 'jpeg', 'png', 'webp', 'gif', 'bmp'};

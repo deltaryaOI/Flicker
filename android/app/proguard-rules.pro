@@ -41,3 +41,6 @@
             com.mossapps.flick.widgets.NowPlayingWidgetProvider {
     <init>();
 }
+
+# CupCall: decoder FFmpeg dimuat lewat refleksi dan JNI
+-keep class androidx.media3.decoder.ffmpeg.** { *; }

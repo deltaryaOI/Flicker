@@ -63,7 +63,7 @@ class WebdavService implements NetworkSourceService, NetworkBrowseService {
 
   static const _audioExtensions = {
     'flac', 'mp3', 'm4a', 'wav', 'ogg', 'opus', 'aac', 'wv', 'ape', 'mpc',
-    'aiff', 'dsf', 'dff',
+    'aiff', 'dsf', 'dff', 'ac3', 'eac3', 'ec3',
   };
   static const _imageExtensions = {'jpg', 'jpeg', 'png', 'webp', 'gif', 'bmp'};
   // Cover filenames scanned per folder, in priority order.

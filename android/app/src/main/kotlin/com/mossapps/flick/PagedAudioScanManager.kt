@@ -31,6 +31,7 @@ internal class PagedAudioScanManager(private val context: Context) {
         private val AUDIO_EXTENSIONS = setOf(
             "mp3", "flac", "wav", "aac", "m4a", "ogg", "oga", "ogx",
             "opus", "wma", "alac", "aif", "aiff", "cue", "wv", "dsf", "dff",
+            "ac3", "eac3", "ec3",
         )
     }
 

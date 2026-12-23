@@ -10,7 +10,9 @@ import 'package:flick/models/audio_engine_type.dart';
 AudioEngineType resolveEngineForSong({
   required AudioEngineType preferred,
   required bool requiresRustDecoder,
+  bool requiresSystemDecoder = false,
 }) {
+  if (requiresSystemDecoder) return AudioEngineType.normalAndroid;
   if (!requiresRustDecoder || preferred.usesRustBackend) {
     return preferred;
   }

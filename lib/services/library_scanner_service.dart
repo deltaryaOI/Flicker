@@ -5768,6 +5768,9 @@ class LibraryScannerService {
     'dsf',
     'dff',
     'wv',
+    'ac3',
+    'eac3',
+    'ec3',
   };
 
   static bool supportsNativeArtistTags(String extension) {

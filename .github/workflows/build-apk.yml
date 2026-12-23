@@ -1,0 +1,41 @@
+name: Build CupCall APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.47.2'
+          cache: true
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+
+      - run: flutter pub get
+
+      - name: Test pemilihan mesin audio
+        run: flutter test test/services/song_engine_routing_test.dart
+
+      - name: Build APK (arm64)
+        run: flutter build apk --release --flavor full --target-platform android-arm64
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CupCall-apk
+          path: build/app/outputs/flutter-apk/*.apk

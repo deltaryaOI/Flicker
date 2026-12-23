@@ -111,6 +111,9 @@ fn is_supported_audio_path(path: &Path) -> bool {
             | "dsf"
             | "dff"
             | "wv"
+            | "ac3"
+            | "eac3"
+            | "ec3"
     )
 }
 
@@ -825,7 +828,36 @@ fn extract_text_metadata_only(entry: &FileScanEntry) -> Option<AudioFileMetadata
         "dsf" => extract_dsf_metadata(entry, &path, format),
         "dff" => extract_dff_metadata(entry, &path, format),
         "wv" => extract_wavpack_metadata(entry, &path, format),
+        "ac3" | "eac3" | "ec3" => Some(dolby_metadata(entry, format)),
         _ => extract_lofty_metadata(entry, &path, format),
+    }
+}
+
+/// lofty cannot read raw Dolby streams; list them by file name instead of dropping them.
+fn dolby_metadata(entry: &FileScanEntry, format: String) -> AudioFileMetadata {
+    AudioFileMetadata {
+        path: entry.path.clone(),
+        title: None,
+        artist: None,
+        artists: Vec::new(),
+        album: None,
+        duration_ms: None,
+        format,
+        last_modified: entry.last_modified,
+        bit_depth: None,
+        sample_rate: None,
+        bitrate: None,
+        track_number: None,
+        track_total: None,
+        disc_number: None,
+        disc_total: None,
+        genre: None,
+        year: None,
+        file_size: entry.file_size,
+        replaygain_track_gain: None,
+        replaygain_track_peak: None,
+        replaygain_album_gain: None,
+        replaygain_album_peak: None,
     }
 }
 

@@ -2570,7 +2570,7 @@ class MainActivity: FlutterActivity() {
         filterNonMusicFilesAndFolders: Boolean
     ): Map<String, Any?> {
         val audioExtensions =
-            setOf("mp3", "flac", "wav", "aac", "m4a", "ogg", "oga", "ogx", "opus", "wma", "alac", "aif", "aiff", "cue", "wv", "dsf", "dff")
+            setOf("mp3", "flac", "wav", "aac", "m4a", "ogg", "oga", "ogx", "opus", "wma", "alac", "aif", "aiff", "cue", "wv", "dsf", "dff", "ac3", "eac3", "ec3")
         val treeUri = Uri.parse(uriString)
         val walk = listTreeDocuments(uriString, filterNonMusicFilesAndFolders)
 

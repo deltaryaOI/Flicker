@@ -5049,6 +5049,7 @@ class PlayerService {
             state.currentTrack!,
             position: state.position,
           );
+          _maybeLeaveDolbyFallback(state.currentTrack!);
         } else {
           _clearReplayTracking();
         }
@@ -6770,6 +6771,29 @@ class PlayerService {
     }
   }
 
+  /// True while the engine was forced to the Android tier by a Dolby track, so
+  /// the next ordinary track can go back to the preferred (bit-perfect) engine.
+  bool _systemForcedForDolby = false;
+
+  void _maybeLeaveDolbyFallback(Song song) {
+    if (!_systemForcedForDolby || _usingRustBackend) return;
+    if (song.requiresSystemDecoder || song.filePath == null) return;
+    if (_castingService.isActive) return;
+    final index = _playlist.indexWhere((entry) => entry.id == song.id);
+    if (index == -1) return;
+    _systemForcedForDolby = false;
+    _setCurrentIndex(index);
+    unawaited(
+      _enqueuePlaybackRequest(() async {
+        // _playInternal reads selectedMode, which still says Android here.
+        _restorePreferredEngine = true;
+        await _playSongAtCurrentIndex();
+      }),
+    );
+  }
+
+  bool _restorePreferredEngine = false;
+
   /// The Android system tier cannot decode DSD or WavPack containers: route
   /// those tracks to the Rust shared output (PCM on non-bit-perfect routes)
   /// regardless of what the current audio route prefers.
@@ -6780,10 +6804,16 @@ class PlayerService {
     final routed = resolveEngineForSong(
       preferred: desiredEngine,
       requiresRustDecoder: song.requiresRustDecoder,
+      requiresSystemDecoder: song.requiresSystemDecoder,
     );
+    if (!song.requiresSystemDecoder) {
+      _systemForcedForDolby = false;
+    } else if (routed != desiredEngine) {
+      _systemForcedForDolby = true;
+    }
     if (routed != desiredEngine) {
       _debugLog(
-        '[Engine] ${song.title} needs the Rust decoder '
+        '[Engine] ${song.title} needs another decoder '
         '(${song.fileType.toUpperCase()}); routing '
         '${desiredEngine.logLabel} -> ${routed.logLabel}',
       );
@@ -7082,7 +7112,10 @@ class PlayerService {
         // Route changes are already pushed into the session manager via the
         // device listener initialized in initAudio(). Re-querying the platform
         // here adds latency to the first tap on stable speaker routes.
-        final desiredEngine = _sessionManager.selectedMode;
+        final desiredEngine = _systemForcedForDolby || _restorePreferredEngine
+            ? await _sessionManager.resolvePreferredMode(refresh: true)
+            : _sessionManager.selectedMode;
+        _restorePreferredEngine = false;
         final activeEngine = await _ensureEngineReady(
           desiredEngine,
           song: song,
@@ -7215,6 +7248,10 @@ class PlayerService {
 
     final nextIndex = isLastTrack ? 0 : _currentIndex + 1;
     final nextSong = _playlist[nextIndex];
+    if (nextSong.requiresSystemDecoder) {
+      _debugLog('[crossfade] queue skipped: next track needs Android decoder');
+      return;
+    }
     _debugLog(
       '[crossfade] queue successor: index=$nextIndex, title=${nextSong.title}, '
       'active=$_isCrossfadeActive, '
