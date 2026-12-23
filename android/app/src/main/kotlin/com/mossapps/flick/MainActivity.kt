@@ -65,6 +65,7 @@ import android.provider.OpenableColumns
 import android.provider.Settings
 import android.util.Log
 import android.view.KeyEvent
+import android.os.ParcelFileDescriptor
 import android.os.PowerManager
 import android.os.storage.StorageManager
 import android.os.storage.StorageVolume
@@ -257,6 +258,27 @@ class MainActivity: FlutterActivity() {
         }
     }
 
+    private fun isDolbyContainer(path: String?): Boolean {
+        if (path.isNullOrEmpty()) return false
+        return try {
+            val descriptor = if (path.startsWith("content://")) {
+                contentResolver.openFileDescriptor(Uri.parse(path), "r")
+            } else {
+                ParcelFileDescriptor.open(
+                    java.io.File(path.removePrefix("file://")),
+                    ParcelFileDescriptor.MODE_READ_ONLY,
+                )
+            } ?: return false
+            descriptor.use { pfd ->
+                java.io.FileInputStream(pfd.fileDescriptor).use { stream ->
+                    Mp4DolbyProbe.isDolby(stream.channel)
+                }
+            }
+        } catch (e: Exception) {
+            false
+        }
+    }
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         DiscordPresenceBridge.attach(this)
         MethodChannel(
@@ -338,6 +360,13 @@ class MainActivity: FlutterActivity() {
 
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, CHANNEL).setMethodCallHandler { call, result ->
             when (call.method) {
+                "isDolbyContainer" -> {
+                    val path = call.argument<String>("path")
+                    Thread {
+                        val dolby = isDolbyContainer(path)
+                        runOnUiThread { result.success(dolby) }
+                    }.start()
+                }
                 "openDocumentTree" -> {
                     pendingDocumentTreeResult = result
                     openDocumentTree()

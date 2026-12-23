@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:audio_session/audio_session.dart';
 import 'package:flutter/foundation.dart';
 import 'package:just_audio/just_audio.dart' as just_audio;
+import 'package:flick/services/dolby_probe.dart';
 import 'package:flick/models/advance_list_order.dart';
 import 'package:flick/models/audio_engine_type.dart';
 import 'package:flick/models/audio_output_diagnostics.dart';
@@ -6635,6 +6636,7 @@ class PlayerService {
       return normalizedEngine;
     }
 
+    await DolbyProbe.ensure(song.filePath, song.fileType);
     final engineForSong = _routeEngineForSong(normalizedEngine, song);
 
     switch (engineForSong) {
@@ -6777,6 +6779,18 @@ class PlayerService {
 
   void _maybeLeaveDolbyFallback(Song song) {
     if (!_systemForcedForDolby || _usingRustBackend) return;
+    if (DolbyProbe.needsProbe(song.filePath, song.fileType)) {
+      unawaited(
+        DolbyProbe.ensure(song.filePath, song.fileType).then((_) {
+          // Skip if it could not be read, so this cannot loop.
+          if (!DolbyProbe.needsProbe(song.filePath, song.fileType) &&
+              currentSongNotifier.value?.id == song.id) {
+            _maybeLeaveDolbyFallback(song);
+          }
+        }),
+      );
+      return;
+    }
     if (song.requiresSystemDecoder || song.filePath == null) return;
     if (_castingService.isActive) return;
     final index = _playlist.indexWhere((entry) => entry.id == song.id);
@@ -7248,6 +7262,8 @@ class PlayerService {
 
     final nextIndex = isLastTrack ? 0 : _currentIndex + 1;
     final nextSong = _playlist[nextIndex];
+    await DolbyProbe.ensure(nextSong.filePath, nextSong.fileType);
+    if (!stillCurrent()) return;
     if (nextSong.requiresSystemDecoder) {
       _debugLog('[crossfade] queue skipped: next track needs Android decoder');
       return;

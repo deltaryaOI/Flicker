@@ -1,3 +1,4 @@
+import 'package:flick/services/dolby_probe.dart';
 import 'package:flick/l10n/l10n.dart';
 import 'package:flick/services/artist_name_parser.dart';
 
@@ -226,7 +227,9 @@ class Song {
   bool get requiresSystemDecoder {
     const dolby = {'ac3', 'eac3', 'ec3'};
     final ext = filePath?.split('.').last.toLowerCase() ?? '';
-    return dolby.contains(fileType.toLowerCase()) || dolby.contains(ext);
+    return dolby.contains(fileType.toLowerCase()) ||
+        dolby.contains(ext) ||
+        DolbyProbe.isKnownDolby(filePath);
   }
 
   String get dsdRateLabel {
