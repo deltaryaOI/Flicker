@@ -5,15 +5,15 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
-// CupCall: Firebase hanya dipakai kalau file konfigurasinya ada.
-if (file("google-services.json").exists()) {
-    apply(plugin = "com.google.gms.google-services")
-}
-
 import com.flutter.gradle.FlutterPluginConstants
 import java.io.File
 import java.util.Properties
 import java.util.zip.ZipFile
+
+// CupCall: Firebase hanya dipakai kalau file konfigurasinya ada.
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+}
 
 val keystoreProperties = Properties()
 val keystoreFile = rootProject.file("key.properties")
