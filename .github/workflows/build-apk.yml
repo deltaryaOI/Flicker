@@ -59,6 +59,12 @@ jobs:
       - name: Test pemilihan mesin audio
         run: flutter test test/services/song_engine_routing_test.dart
 
+      # bindgen (opus-sys, wavpack-sys) needs the Android headers; cargokit does not pass them.
+      - name: Point bindgen at the NDK sysroot
+        run: |
+          SYSROOT="$ANDROID_HOME/ndk/28.2.13676358/toolchains/llvm/prebuilt/linux-x86_64/sysroot"
+          echo "BINDGEN_EXTRA_CLANG_ARGS_aarch64_linux_android=--sysroot=$SYSROOT --target=aarch64-linux-android26" >> "$GITHUB_ENV"
+
       - name: Build APK (arm64)
         run: flutter build apk --release --flavor full --target-platform android-arm64
 
