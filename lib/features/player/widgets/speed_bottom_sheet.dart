@@ -47,7 +47,7 @@ class SpeedBottomSheet extends StatelessWidget {
               Text(
                 l10n.playbackSpeed,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 18,
                   fontWeight: FontWeight.bold,
                   color: AppColors.textPrimary,
@@ -67,7 +67,7 @@ class SpeedBottomSheet extends StatelessWidget {
                       Text(
                         l10n.x(min),
                         style: const TextStyle(
-                          fontFamily: 'GoogleSansFlex',
+                          fontFamily: 'Nunito',
                           fontSize: 14,
                           color: AppColors.textSecondary,
                         ),
@@ -86,7 +86,7 @@ class SpeedBottomSheet extends StatelessWidget {
                       Text(
                         l10n.x2(max),
                         style: const TextStyle(
-                          fontFamily: 'GoogleSansFlex',
+                          fontFamily: 'Nunito',
                           fontSize: 14,
                           color: AppColors.textSecondary,
                         ),
@@ -97,7 +97,7 @@ class SpeedBottomSheet extends StatelessWidget {
                   Text(
                     l10n.x3(currentSpeed),
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 16,
                       fontWeight: FontWeight.w600,
                       color: AppColors.accent,

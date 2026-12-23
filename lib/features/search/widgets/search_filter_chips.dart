@@ -109,7 +109,7 @@ class _Chip extends StatelessWidget {
             child: Text(
               displayLabel,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 12,
                 fontWeight: FontWeight.w600,
                 color: selected

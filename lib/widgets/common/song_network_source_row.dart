@@ -31,7 +31,7 @@ class SongNetworkSourceRow extends ConsumerWidget {
             child: Text(
               l10n.source,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
                 color: context.adaptiveTextSecondary,
@@ -43,7 +43,7 @@ class SongNetworkSourceRow extends ConsumerWidget {
             child: Text(
               name,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: context.adaptiveTextPrimary,
               ),

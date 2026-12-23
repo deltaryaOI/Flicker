@@ -4,14 +4,14 @@
     <string name="widget_elapsed">Elapsed time</string>
     <string name="widget_duration">Track duration</string>
     <string name="widget_repeat_special">Playback mode enabled; tap to change</string>
-    <string name="widget_mini_player_name">Flick Player</string>
+    <string name="widget_mini_player_name">CupCall Player</string>
 
     <string name="widget_mini_player_desc">Compact player with transport controls</string>
 
     <string name="widget_nothing_playing">Nothing playing</string>
     <string name="widget_unknown_track">Unknown track</string>
-    <string name="widget_tap_to_open">Tap to open Flick</string>
-    <string name="widget_open_app">Open Flick</string>
+    <string name="widget_tap_to_open">Tap to open CupCall</string>
+    <string name="widget_open_app">Open CupCall</string>
     <string name="widget_play_pause">Play / pause</string>
     <string name="widget_play">Play</string>
     <string name="widget_pause">Pause</string>
@@ -26,19 +26,19 @@
     <string name="widget_repeat">Toggle repeat</string>
     <string name="widget_queue">Queue</string>
 
-    <string name="widget_flagship_name">Flick Player 4×3</string>
+    <string name="widget_flagship_name">CupCall Player 4×3</string>
     <string name="widget_flagship_desc">Full player with album art and controls</string>
 
-    <string name="widget_compact_name">Flick Player 2×2</string>
+    <string name="widget_compact_name">CupCall Player 2×2</string>
     <string name="widget_compact_desc">Title and artist with transport controls</string>
 
-    <string name="widget_now_playing_name">Flick Now Playing</string>
+    <string name="widget_now_playing_name">CupCall Now Playing</string>
     <string name="widget_now_playing_desc">Track details and playback controls</string>
     <string name="widget_open_full_player">Open full player</string>
 
-    <string name="widget_replay_name">Flick Replay</string>
+    <string name="widget_replay_name">CupCall Replay</string>
     <string name="widget_replay_desc">Today\'s listening at a glance</string>
-    <string name="widget_replay_brand">Flick Replay</string>
+    <string name="widget_replay_brand">CupCall Replay</string>
     <string name="widget_replay_time">Time</string>
     <string name="widget_replay_plays">Plays</string>
     <string name="widget_replay_date">Today · %1$s</string>
@@ -47,5 +47,5 @@
     <string name="widget_replay_plays_change">%1$s plays vs yesterday</string>
     <string name="widget_replay_empty">Nothing played yet today</string>
     <string name="widget_replay_open">Open today\'s recap</string>
-    <string name="widget_replay_summary">Flick Replay: %1$s listened and %2$d plays today</string>
+    <string name="widget_replay_summary">CupCall Replay: %1$s listened and %2$d plays today</string>
 </resources>

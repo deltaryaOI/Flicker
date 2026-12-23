@@ -261,7 +261,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
               Text(
                 l10n.audioAnalysis,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 21,
                   fontWeight: FontWeight.w600,
                   color: context.adaptiveTextPrimary,
@@ -271,7 +271,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
               Text(
                 l10n.audioAnalysisSubtitle,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 12,
                   color: context.adaptiveTextSecondary,
                 ),
@@ -349,7 +349,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
                 child: Text(
                   message,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 13,
                     height: 1.35,
                     color: context.adaptiveTextSecondary,
@@ -384,7 +384,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
                 ? '${l10n.audioAnalysisAnalyzing} $percent%'
                 : l10n.audioAnalysisAnalyzing,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 13,
               color: context.adaptiveTextPrimary,
             ),
@@ -405,7 +405,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
           Text(
             l10n.audioAnalysisSourceNote,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 11,
               height: 1.4,
               color: context.adaptiveTextSecondary,
@@ -418,7 +418,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
               foregroundColor: context.adaptiveTextSecondary,
               padding: EdgeInsets.zero,
               textStyle: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
               ),
@@ -597,7 +597,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
         Text(
           l10n.audioAnalysisSourceNote,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 11,
             height: 1.4,
             color: context.adaptiveTextSecondary,
@@ -670,7 +670,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
         Text(
           l10n.audioAnalysisSpectrogramCaption,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 10,
             color: context.adaptiveTextSecondary,
           ),
@@ -730,7 +730,7 @@ class _AudioAnalysisSheetState extends State<_AudioAnalysisSheet> {
                         child: Text(
                           _frequencyLabel(frequency),
                           style: TextStyle(
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontSize: 9,
                             color: context.adaptiveTextSecondary,
                           ),
@@ -826,7 +826,7 @@ class _AnalysisSection extends StatelessWidget {
           child: Text(
             title,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 12,
               fontWeight: FontWeight.w600,
               letterSpacing: 0.3,
@@ -871,7 +871,7 @@ class _AnalysisRow extends StatelessWidget {
             child: Text(
               label,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 12,
                 color: context.adaptiveTextSecondary,
               ),
@@ -883,7 +883,7 @@ class _AnalysisRow extends StatelessWidget {
               value,
               textAlign: TextAlign.right,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 fontWeight: warning ? FontWeight.w600 : FontWeight.w400,
                 color: warning ? AppColors.error : context.adaptiveTextPrimary,
@@ -908,7 +908,7 @@ class _Note extends StatelessWidget {
       child: Text(
         text,
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: 11,
           height: 1.4,
           color: context.adaptiveTextSecondary,
@@ -948,7 +948,7 @@ class _ViewChip extends StatelessWidget {
         child: Text(
           label,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 12,
             fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
             color: selected
@@ -970,7 +970,7 @@ ButtonStyle _actionButtonStyle(BuildContext context) {
     padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
     textStyle: const TextStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontSize: 13,
       fontWeight: FontWeight.w600,
     ),
@@ -1078,7 +1078,7 @@ Widget _axisLabel(BuildContext context, String text) {
   return Text(
     text,
     style: TextStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontSize: 9,
       color: context.adaptiveTextSecondary,
     ),

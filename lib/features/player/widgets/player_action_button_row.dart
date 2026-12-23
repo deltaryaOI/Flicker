@@ -176,13 +176,13 @@ class _PlayerActionButtonRowState extends ConsumerState<PlayerActionButtonRow> {
         : context.responsive(4.0, 5.0, 6.0);
     final formatLabel = song.fileType.toUpperCase();
     final formatStyle = TextStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontSize: badgeFontSize,
       fontWeight: FontWeight.w600,
       color: Colors.white,
     );
     final rateStyle = TextStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontSize: badgeFontSize,
       color: Colors.white.withValues(alpha: 0.7),
     );
@@ -205,7 +205,7 @@ class _PlayerActionButtonRowState extends ConsumerState<PlayerActionButtonRow> {
                 context,
                 l10n.experimentalDsdBadge,
                 TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: badgeFontSize,
                   fontWeight: FontWeight.w600,
                 ),
@@ -478,7 +478,7 @@ class _PlayerActionButtonRowState extends ConsumerState<PlayerActionButtonRow> {
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: fontSize,
           fontWeight: FontWeight.w600,
           color: Colors.white,

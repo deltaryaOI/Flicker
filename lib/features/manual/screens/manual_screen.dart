@@ -149,7 +149,7 @@ class _ManualScreenState extends ConsumerState<ManualScreen> {
                   child: Text(
                     l10n.englishForFilipino.manual,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 22,
                       fontWeight: FontWeight.w600,
                       color: AppColors.textPrimary,
@@ -239,7 +239,7 @@ class _ManualScreenState extends ConsumerState<ManualScreen> {
               Text(
                 l10n.englishForFilipino.noMatchesFor(_query),
                 style: const TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   color: AppColors.textSecondary,
                   fontSize: 15,
                 ),
@@ -330,7 +330,7 @@ class _ManualSectionCardState extends State<_ManualSectionCard> {
                     child: Text(
                       widget.section.title(context.l10n.englishForFilipino),
                       style: const TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 16,
                         fontWeight: FontWeight.w600,
                         color: AppColors.textPrimary,
@@ -340,7 +340,7 @@ class _ManualSectionCardState extends State<_ManualSectionCard> {
                   Text(
                     '${widget.section.entries.length}',
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 13,
                       color: AppColors.textTertiary,
                     ),
@@ -430,7 +430,7 @@ class _ManualEntryContent extends StatelessWidget {
           Text(
             sectionLabel!.toUpperCase(),
             style: const TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 11,
               fontWeight: FontWeight.w600,
               letterSpacing: 1.1,
@@ -442,7 +442,7 @@ class _ManualEntryContent extends StatelessWidget {
         Text(
           entry.title(l10n.englishForFilipino),
           style: const TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 15,
             fontWeight: FontWeight.w600,
             color: AppColors.textPrimary,
@@ -452,7 +452,7 @@ class _ManualEntryContent extends StatelessWidget {
         Text(
           entry.body(l10n),
           style: const TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 13.5,
             color: AppColors.textSecondary,
             height: 1.5,
@@ -476,7 +476,7 @@ class _ManualEntryContent extends StatelessWidget {
                   TextSpan(
                     text: tip,
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 12.5,
                       color: AppColors.textTertiary,
                       height: 1.45,

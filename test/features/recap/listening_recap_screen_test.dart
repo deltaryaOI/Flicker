@@ -209,7 +209,7 @@ Future<void> _pump(
                         miniPlayerWidget: const DefaultTextStyle(
                           style: TextStyle(
                             color: ReplayStyle.paper,
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontSize: 14,
                           ),
                           child: SizedBox(
@@ -273,9 +273,9 @@ Future<void> _snapshot(WidgetTester tester, String name) async {
 void main() {
   setUpAll(() async {
     TestWidgetsFlutterBinding.ensureInitialized();
-    final fonts = FontLoader('GoogleSansFlex')
-      ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Regular.ttf'))
-      ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Bold.ttf'));
+    final fonts = FontLoader('Nunito')
+      ..addFont(rootBundle.load('assets/fonts/Nunito-Regular.ttf'))
+      ..addFont(rootBundle.load('assets/fonts/Nunito-Bold.ttf'));
     await fonts.load();
     await (FontLoader(
       'MaterialIcons',

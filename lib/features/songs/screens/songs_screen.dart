@@ -1518,7 +1518,7 @@ class _SongsScreenState extends ConsumerState<SongsScreen>
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 18,
                       fontWeight: FontWeight.w600,
                       color: sheetContext.adaptiveTextPrimary,
@@ -1672,7 +1672,7 @@ class _SongsScreenState extends ConsumerState<SongsScreen>
                 Text(
                   l10n.moreActions,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 18,
                     fontWeight: FontWeight.w600,
                     color: sheetContext.adaptiveTextPrimary,
@@ -1885,7 +1885,7 @@ class _SongsScreenState extends ConsumerState<SongsScreen>
                 child: Text(
                   label,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 15,
                     fontWeight: FontWeight.w500,
                     color: destructive

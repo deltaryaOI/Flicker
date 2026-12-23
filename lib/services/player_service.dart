@@ -5537,7 +5537,7 @@ class PlayerService {
     final owner = _reservedAudioOutput;
     if (owner != null) {
       isNetworkLoadingNotifier.value = false;
-      throw StateError('Stop $owner before playing music in Flick.');
+      throw StateError('Stop $owner before playing music in CupCall.');
     }
   }
 

@@ -34,7 +34,7 @@ class AudioPathSummaryCard extends StatelessWidget {
           Text(
             l10n.audioPathSummaryTitle,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 13,
               fontWeight: FontWeight.w600,
               color: context.adaptiveTextPrimary,
@@ -52,7 +52,7 @@ class AudioPathSummaryCard extends StatelessWidget {
           Text(
             explanation,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 12,
               height: 1.35,
               color: context.adaptiveTextSecondary,
@@ -80,7 +80,7 @@ class AudioPathSummaryCard extends StatelessWidget {
             Text(
               '${l10n.evidenceScope}: $scope',
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 11,
                 color: context.adaptiveTextSecondary,
               ),
@@ -90,7 +90,7 @@ class AudioPathSummaryCard extends StatelessWidget {
           Text(
             '${l10n.sourceToWireIdentity}: $identity',
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 11,
               color: context.adaptiveTextSecondary,
             ),
@@ -111,7 +111,7 @@ class AudioPathSummaryCard extends StatelessWidget {
             child: Text(
               label,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 12,
                 fontWeight: FontWeight.w600,
                 color: context.adaptiveTextSecondary,
@@ -123,7 +123,7 @@ class AudioPathSummaryCard extends StatelessWidget {
             child: Text(
               value,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 12,
                 color: context.adaptiveTextPrimary,
               ),
@@ -148,7 +148,7 @@ class AudioPathSummaryCard extends StatelessWidget {
           child: Text(
             text,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 12,
               fontWeight: FontWeight.w500,
               color: color,

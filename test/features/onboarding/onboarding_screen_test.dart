@@ -147,11 +147,11 @@ Future<void> _tapNext(WidgetTester tester, String label) async {
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUpAll(() async {
-    final display = FontLoader('GoogleSansFlex')
-      ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Regular.ttf'))
-      ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Bold.ttf'))
-      ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Italic.ttf'))
-      ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-BoldItalic.ttf'));
+    final display = FontLoader('Nunito')
+      ..addFont(rootBundle.load('assets/fonts/Nunito-Regular.ttf'))
+      ..addFont(rootBundle.load('assets/fonts/Nunito-Bold.ttf'))
+      ..addFont(rootBundle.load('assets/fonts/Nunito-Italic.ttf'))
+      ..addFont(rootBundle.load('assets/fonts/Nunito-BoldItalic.ttf'));
     final chinese = FontLoader('NotoSansSC')
       ..addFont(rootBundle.load('assets/fonts/NotoSansSC-Regular.ttf'))
       ..addFont(rootBundle.load('assets/fonts/NotoSansSC-Bold.ttf'));

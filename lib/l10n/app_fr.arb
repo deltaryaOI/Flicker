@@ -1,7 +1,7 @@
 {
   "@@locale": "fr",
   "appRouterTitle": "Routeur d’applications",
-  "appRouterSubtitle": "Expérimental · Lisez une autre application via la sortie USB de Flick.",
+  "appRouterSubtitle": "Expérimental · Lisez une autre application via la sortie USB de CupCall.",
   "appRouterRoutingSection": "Routage",
   "appRouterOptionsSection": "Options",
   "appRouterEnable": "Activer le routeur d’applications",
@@ -13,7 +13,7 @@
   "appRouterUnavailable": "Nécessite Android 10 ou une version ultérieure et un DAC USB compatible.",
   "appRouterEchoTitle": "Vérifiez si le téléphone émet du son",
   "appRouterEchoWarning": "Android duplique l’audio au lieu de remplacer la sortie normale. Si le téléphone et le DAC émettent du son, utilisez la coupure facultative de la sortie du téléphone ou baissez le volume multimédia Android à zéro. L’application source continue de lire après l’arrêt ou la déconnexion du DAC.",
-  "appRouterCaptureExplanation": "Seul l’audio que l’application sélectionnée autorise Android à capturer peut être routé. Android peut le mixer ou le rééchantillonner avant que Flick ne le reçoive. Il ne s’agit pas d’une lecture bit-perfect vérifiée de la source au DAC, et la latence la rend inadaptée à la vidéo.",
+  "appRouterCaptureExplanation": "Seul l’audio que l’application sélectionnée autorise Android à capturer peut être routé. Android peut le mixer ou le rééchantillonner avant que CupCall ne le reçoive. Il ne s’agit pas d’une lecture bit-perfect vérifiée de la source au DAC, et la latence la rend inadaptée à la vidéo.",
   "appRouterSource": "Application musicale",
   "appRouterChooseSource": "Choisir une application",
   "appRouterDac": "DAC USB",
@@ -42,14 +42,14 @@
   "appRouterStop": "Arrêter le routage",
   "appRouterStart": "Démarrer le routage",
   "appRouterStartHint": "Accordez l’accès audio Android et l’autorisation de capture, puis lancez la lecture dans l’application sélectionnée.",
-  "appRouterAfterStart": "Ouvrez ensuite votre application musicale et lancez-y la lecture. La lecture dans Flick reste arrêtée jusqu’à ce que vous arrêtiez le routage et relanciez explicitement la lecture dans Flick.",
+  "appRouterAfterStart": "Ouvrez ensuite votre application musicale et lancez-y la lecture. La lecture dans CupCall reste arrêtée jusqu’à ce que vous arrêtiez le routage et relanciez explicitement la lecture dans CupCall.",
   "appRouterHowItWorks": "Fonctionnement du routage",
-  "appRouterPermissions": "Android demandera l’accès audio (libellé microphone) et le consentement de capture. Flick capture uniquement la lecture, pas le microphone. Rien n’est enregistré ni envoyé sur le réseau.",
+  "appRouterPermissions": "Android demandera l’accès audio (libellé microphone) et le consentement de capture. CupCall capture uniquement la lecture, pas le microphone. Rien n’est enregistré ni envoyé sur le réseau.",
   "appRouterPermissionDenied": "L’autorisation de capture audio ou d’accès USB n’a pas été accordée.",
   "appRouterSearchApps": "Rechercher des applications installées",
   "appRouterNoApps": "Aucune application correspondante.",
   "appRouterCheckingPermissions": "Vérification des autorisations audio et USB…",
-  "appRouterPreparing": "Arrêt de la lecture dans Flick…",
+  "appRouterPreparing": "Arrêt de la lecture dans CupCall…",
   "appRouterConsent": "En attente du consentement Android…",
   "appRouterStarting": "Démarrage de la capture audio…",
   "appRouterCapturing": "Routage de l’audio",
@@ -61,7 +61,7 @@
   "appRouterStopBeforeChanging": "Arrêtez le routeur d’applications avant de modifier la coupure de la sortie du téléphone.",
   "appRouterSaveFailed": "Impossible d’enregistrer le réglage du routeur d’applications.",
   "appRouterDiagnosticsTitle": "Diagnostics de la session",
-  "appRouterDiagnosticsHint": "Copiez les détails de l’appareil, de l’application et du flux audio, sans aucune information audio ni piste. La dernière session n’est conservée que pendant l’exécution du processus Flick. Vérifiez le rapport avant de le partager.",
+  "appRouterDiagnosticsHint": "Copiez les détails de l’appareil, de l’application et du flux audio, sans aucune information audio ni piste. La dernière session n’est conservée que pendant l’exécution du processus CupCall. Vérifiez le rapport avant de le partager.",
   "appRouterDiagnosticsEmpty": "Démarrez une session de routage pour collecter des diagnostics. La copie ne démarre jamais la lecture ni la capture.",
   "appRouterDiagnosticsCurrent": "Session actuelle",
   "appRouterDiagnosticsLast": "Dernière session",
@@ -86,16 +86,16 @@
   "lockScreenVisualizerOpen": "Ouvrir l’écran du visualiseur",
   "lockScreenVisualizerInstructions": "Ouvrez ici, puis verrouillez et réveillez votre téléphone. Utilise le style, les couleurs, la fréquence et le mouvement de votre visualiseur. Touchez l’écran ou utilisez Retour pour fermer. Le délai d’extinction normal s’applique toujours ; aucune animation sur l’AOD système.",
   "lockScreenVisualizerHint": "Touchez l’écran ou utilisez Retour pour fermer. Votre appareil reste verrouillé. Cette vue ne s’anime pas sur l’AOD système.",
-  "lockScreenVisualizerNoTrack": "Lancez une chanson dans Flick pour voir son spectre.",
+  "lockScreenVisualizerNoTrack": "Lancez une chanson dans CupCall pour voir son spectre.",
   "lockScreenVisualizerPaused": "Lecture en pause",
-  "lockScreenVisualizerOpenFailed": "Impossible d’ouvrir. Gardez Flick déverrouillé, utilisez le PCM Standard ou du moteur audio Flick et autorisez l’accès au micro si demandé.",
+  "lockScreenVisualizerOpenFailed": "Impossible d’ouvrir. Gardez CupCall déverrouillé, utilisez le PCM Standard ou du moteur audio CupCall et autorisez l’accès au micro si demandé.",
   "lockScreenVisualizerSimulatedTitle": "AOD simulé (expérimental)",
   "lockScreenVisualizerSimulatedDescription": "Réveille l’écran lorsque vous le verrouillez pendant la lecture d’une chanson et affiche le même visualiseur. Il ne s’agit pas de l’AOD système : l’écran reste allumé, consomme plus de batterie et nécessite l’autorisation Superposition. S’arrête après 30 minutes ou si la batterie est faible.",
   "lockScreenVisualizerSimulatedPermission": "Autorisez la superposition sur les autres applications dans les réglages système pour utiliser l’AOD simulé.",
   "tourCore": "Trouver et lire de la musique",
   "tourLibrary": "Outils de bibliothèque",
   "tourPlayer": "Lecteur et file d’attente",
-  "tourAppearance": "Personnalisez Flick",
+  "tourAppearance": "Personnalisez CupCall",
   "tourAudio": "Audio et sortie",
   "tourGuides": "Découvrir les guides",
   "tourPickerBody": "Choisissez un court guide. Essayez les vraies commandes ou avancez à votre rythme.",
@@ -134,10 +134,10 @@
   "tourUnavailable": "Commande invisible ? Vous pouvez continuer ou consulter le manuel ci-dessous.",
   "onboardingShowMeAround": "Me guider",
   "onboardingStartListening": "Écouter ma musique",
-  "onboardingExplore": "Explorer Flick",
+  "onboardingExplore": "Explorer CupCall",
   "musicImportChooseFolder": "Choisir un dossier musical",
   "musicImportChooseAnother": "Choisir un autre dossier",
-  "musicImportPrivacy": "Flick peut trouver la musique dans la bibliothèque multimédia d’Android ou analyser les dossiers que vous choisissez. Gérez les sources plus tard dans les réglages.",
+  "musicImportPrivacy": "CupCall peut trouver la musique dans la bibliothèque multimédia d’Android ou analyser les dossiers que vous choisissez. Gérez les sources plus tard dans les réglages.",
   "musicImportPicking": "Choisissez un dossier dans le sélecteur du système. Vous pouvez annuler et revenir plus tard.",
   "musicImportScanning": "Analyse de votre musique. Vous pouvez continuer à explorer pendant ce temps.",
   "musicImportStopping": "Arrêt de l’analyse…",
@@ -175,7 +175,7 @@
       }
     }
   },
-  "filipinoDonationNote": "Merci de soutenir Flick.",
+  "filipinoDonationNote": "Merci de soutenir CupCall.",
   "@filipinoDonationNote": {
     "description": "Personal note shown only in the Taglish locale, above the donation cards."
   },
@@ -191,7 +191,7 @@
   "@aLittleRecordOfWhatStayed": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:476"
   },
-  "aNewerFlickBuildIsOn": "Une version plus récente de Flick est sur le Play Store.",
+  "aNewerFlickBuildIsOn": "Une version plus récente de CupCall est sur le Play Store.",
   "@aNewerFlickBuildIsOn": {
     "description": "lib/features/menu/screens/menu_screen.dart:1234"
   },
@@ -239,7 +239,7 @@
   "@about": {
     "description": "lib/features/artists/screens/artist_detail_screen.dart:654"
   },
-  "aboutFlickPlayer": "À propos du lecteur Flick",
+  "aboutFlickPlayer": "À propos du lecteur CupCall",
   "@aboutFlickPlayer": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:419"
   },
@@ -788,7 +788,7 @@
   "@allWordsStamped": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:1392"
   },
-  "allowFlickToRunWithoutAggressive": "Autoriser Flick à s’exécuter sans limites agressives en arrière-plan afin que les nouvelles analyses et les fonctionnalités en arrière-plan continuent de fonctionner",
+  "allowFlickToRunWithoutAggressive": "Autoriser CupCall à s’exécuter sans limites agressives en arrière-plan afin que les nouvelles analyses et les fonctionnalités en arrière-plan continuent de fonctionner",
   "@allowFlickToRunWithoutAggressive": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:1982"
   },
@@ -910,7 +910,7 @@
   "@appInfo": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:598"
   },
-  "appTitle": "Lecteur Flick",
+  "appTitle": "Lecteur CupCall",
   "@appTitle": {
     "description": "Application name. Used by MaterialApp.onGenerateTitle and shown in the Android task switcher."
   },
@@ -1159,9 +1159,9 @@
   "audioPathExplanationDsdNative": "Le DSD natif est envoyé sur le chemin actif. Les vérifications réussies ne mesurent pas l’identité octet par octet entre la source et le câble.",
   "audioPathExplanationDsdDop": "Le DSD est envoyé en DSD sur PCM (DoP). Les vérifications réussies ne mesurent pas l’identité octet par octet entre la source et le câble.",
   "audioPathExplanationDsdToPcm": "Le DSD est converti en PCM pour ce chemin. Cela peut être nécessaire pour le multicanal ou la compatibilité de l’appareil.",
-  "audioPathExplanationFallback": "Flick utilise un chemin de sortie de repli. Les détails ci-dessous en expliquent la raison.",
-  "audioPathExplanationManaged": "Ce chemin est géré par Android ou l’appareil. Flick peut indiquer la configuration choisie, mais ces vérifications ne couvrent ni la santé de la charge utile USB ni l’identité octet par octet entre la source et le câble.",
-  "audioPathExplanationAndroidShared": "Ce chemin est géré par Android. Flick peut décrire la configuration choisie, mais ne peut ni observer la charge utile USB ni vérifier l’identité octet par octet entre la source et le câble.",
+  "audioPathExplanationFallback": "CupCall utilise un chemin de sortie de repli. Les détails ci-dessous en expliquent la raison.",
+  "audioPathExplanationManaged": "Ce chemin est géré par Android ou l’appareil. CupCall peut indiquer la configuration choisie, mais ces vérifications ne couvrent ni la santé de la charge utile USB ni l’identité octet par octet entre la source et le câble.",
+  "audioPathExplanationAndroidShared": "Ce chemin est géré par Android. CupCall peut décrire la configuration choisie, mais ne peut ni observer la charge utile USB ni vérifier l’identité octet par octet entre la source et le câble.",
   "audioPathExplanationNoDiagnostics": "Aucun diagnostic de lecture n’est encore disponible. Ce résumé se mettra à jour au début de la lecture.",
   "audioPathChecksPassed": "Vérifications réussies",
   "audioSignalPath": "Chemin du signal audio",
@@ -1561,7 +1561,7 @@
   "@bitPerfectDapInternal": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:459"
   },
-  "bitPerfectDapInternalDisabledSoftware": "Bit-perfect (DAP interne) désactivé — le traitement de Flick est actif.",
+  "bitPerfectDapInternalDisabledSoftware": "Bit-perfect (DAP interne) désactivé — le traitement de CupCall est actif.",
   "@bitPerfectDapInternalDisabledSoftware": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:474"
   },
@@ -1775,7 +1775,7 @@
       }
     }
   },
-  "bypassAllDspEqDynamicsCrossfade": "Envoie l’audio pris en charge par le chemin interne natif du DAP sans l’EQ, la dynamique, le fondu enchaîné ni le traitement de vitesse de Flick. Désactivez cette option pour utiliser ces outils. Désactiver Bit-perfect (DAC USB) la désactive aussi.",
+  "bypassAllDspEqDynamicsCrossfade": "Envoie l’audio pris en charge par le chemin interne natif du DAP sans l’EQ, la dynamique, le fondu enchaîné ni le traitement de vitesse de CupCall. Désactivez cette option pour utiliser ces outils. Désactiver Bit-perfect (DAC USB) la désactive aussi.",
   "@bypassAllDspEqDynamicsCrossfade": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:461"
   },
@@ -1821,7 +1821,7 @@
   "@cameraAccessIsNeededYouCan": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:146"
   },
-  "cameraAndPhotoLibraryAccessIs": "L’accès à l’appareil photo et à la photothèque est utilisé uniquement pour la fonction Flick Replay afin de créer des arrière-plans d’affiche personnalisés pour écouter des affiches récapitulatives. Les photos ne sont utilisées qu’à votre demande explicite et restent entièrement sur votre appareil. Aucune image n’est téléchargée ou transmise.",
+  "cameraAndPhotoLibraryAccessIs": "L’accès à l’appareil photo et à la photothèque est utilisé uniquement pour la fonction CupCall Replay afin de créer des arrière-plans d’affiche personnalisés pour écouter des affiches récapitulatives. Les photos ne sont utilisées qu’à votre demande explicite et restent entièrement sur votre appareil. Aucune image n’est téléchargée ou transmise.",
   "@cameraAndPhotoLibraryAccessIs": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:46"
   },
@@ -2044,7 +2044,7 @@
   "@cityBeats": {
     "description": "lib/models/song.dart:331"
   },
-  "claimedByFlick": "Réclamé par Flick",
+  "claimedByFlick": "Réclamé par CupCall",
   "@claimedByFlick": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:703"
   },
@@ -2459,7 +2459,7 @@
   "@couldNotOpenBrowser": {
     "description": "lib/features/settings/widgets/listenbrainz_settings_tile.dart:683"
   },
-  "couldNotOpenKoFiPlease": "Impossible d’ouvrir Ko-fi. Veuillez réessayer.",
+  "couldNotOpenKoFiPlease": "Impossible d’ouvrir Saweria. Veuillez réessayer.",
   "@couldNotOpenKoFiPlease": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:796"
   },
@@ -2607,7 +2607,7 @@
   "@dragAnywhereOnTheWaveform": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "dragEachFrequencyBandSlider": "Faites glisser chaque curseur de bande de fréquence pour façonner le son. L’égaliseur s’applique à l’ensemble du système à la sortie du Flick.",
+  "dragEachFrequencyBandSlider": "Faites glisser chaque curseur de bande de fréquence pour façonner le son. L’égaliseur s’applique à l’ensemble du système à la sortie du CupCall.",
   "@dragEachFrequencyBandSlider": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2658,7 +2658,7 @@
   "filters": "Filtres",
   "brightness": "Luminosité",
   "contrast": "Contraste",
-  "flickFetchesLyricsAutomaticallyWhen": "Flick récupère automatiquement les paroles lorsqu’elles sont disponibles. Vous pouvez également les coller ou les modifier manuellement.",
+  "flickFetchesLyricsAutomaticallyWhen": "CupCall récupère automatiquement les paroles lorsqu’elles sont disponibles. Vous pouvez également les coller ou les modifier manuellement.",
   "@flickFetchesLyricsAutomaticallyWhen": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2738,7 +2738,7 @@
   "@longPressTheNavBar": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "longPressYourHomeScreen": "Appuyez longuement sur votre écran d’accueil → Ajouter un widget → Flick. Choisissez une taille et déposez-la sur l’écran d’accueil.",
+  "longPressYourHomeScreen": "Appuyez longuement sur votre écran d’accueil → Ajouter un widget → CupCall. Choisissez une taille et déposez-la sur l’écran d’accueil.",
   "@longPressYourHomeScreen": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -3019,7 +3019,7 @@
   "@theMiniPlayerSitsAbove": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "theSongsTabListsEvery": "L’onglet Titres répertorie toutes les pistes analysées par Flick. Faites défiler pour parcourir ou utilisez la barre de recherche pour filtrer par titre ou artiste.",
+  "theSongsTabListsEvery": "L’onglet Titres répertorie toutes les pistes analysées par CupCall. Faites défiler pour parcourir ou utilisez la barre de recherche pour filtrer par titre ou artiste.",
   "@theSongsTabListsEvery": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -3502,7 +3502,7 @@
   "@deepScanOn": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:1694"
   },
-  "defaultAndroidPlaybackEngineUsedBy": "Moteur de lecture Android par défaut utilisé actuellement par Flick.",
+  "defaultAndroidPlaybackEngineUsedBy": "Moteur de lecture Android par défaut utilisé actuellement par CupCall.",
   "@defaultAndroidPlaybackEngineUsedBy": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:761"
   },
@@ -3836,7 +3836,7 @@
   "@doubleTapToResetThisBand": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:1904"
   },
-  "downloadTheLatestApkFromFlick": "Téléchargez le dernier APK depuis flick-player.site",
+  "downloadTheLatestApkFromFlick": "Téléchargez le dernier APK depuis GitHub",
   "@downloadTheLatestApkFromFlick": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:145"
   },
@@ -4669,59 +4669,59 @@
   "@flatResponse": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:1748"
   },
-  "flick": "Flick",
+  "flick": "CupCall",
   "@flick": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:547"
   },
-  "flickCanAttemptToPreferA": "Flick peut tenter de préférer un codec spécifique ci-dessus, mais le succès dépend de votre appareil, de votre casque et de la version de Android. Le forçage du codec utilise une API système cachée et peut ne pas fonctionner sur les appareils non rootés.",
+  "flickCanAttemptToPreferA": "CupCall peut tenter de préférer un codec spécifique ci-dessus, mais le succès dépend de votre appareil, de votre casque et de la version de Android. Le forçage du codec utilise une API système cachée et peut ne pas fonctionner sur les appareils non rootés.",
   "@flickCanAttemptToPreferA": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:604"
   },
-  "flickCanReceivePlaybackHandoffsFrom": "Flick peut recevoir des transferts de lecture depuis Latch (une autre application Moss). Les intentions de lecture contiennent uniquement les chemins/métadonnées des fichiers de chansons. Aucune donnée personnelle n’est échangée. L’intégration est entièrement locale.",
+  "flickCanReceivePlaybackHandoffsFrom": "CupCall peut recevoir des transferts de lecture depuis Latch (une autre application Moss). Les intentions de lecture contiennent uniquement les chemins/métadonnées des fichiers de chansons. Aucune donnée personnelle n’est échangée. L’intégration est entièrement locale.",
   "@flickCanReceivePlaybackHandoffsFrom": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:71"
   },
-  "flickChecksFlickPlayerSiteFor": "Flick vérifie les mises à jour sur GitHub Releases chaque fois que vous êtes en ligne",
+  "flickChecksFlickPlayerSiteFor": "CupCall vérifie les mises à jour sur GitHub Releases chaque fois que vous êtes en ligne",
   "@flickChecksFlickPlayerSiteFor": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:176"
   },
-  "flickIsBuiltAndMaintainedBy": "Flick est construit et entretenu par une seule personne sans budget. Pas d’équipe, pas de financement, pas de publicité.",
+  "flickIsBuiltAndMaintainedBy": "CupCall est construit et entretenu par une seule personne sans budget. Pas d’équipe, pas de financement, pas de publicité.",
   "@flickIsBuiltAndMaintainedBy": {
     "description": "lib/features/settings/screens/support_flick_screen.dart:138"
   },
-  "flickLogs": "Journaux Flick",
+  "flickLogs": "Journaux CupCall",
   "@flickLogs": {
     "description": "lib/features/settings/screens/logs_screen.dart:110"
   },
-  "flickNoLongerHasPermissionToEditThisFile": "Flick n’a plus l’autorisation de modifier ce fichier. Ajoutez à nouveau son dossier dans les réglages pour accorder l’accès en modification, puis réessayez.",
+  "flickNoLongerHasPermissionToEditThisFile": "CupCall n’a plus l’autorisation de modifier ce fichier. Ajoutez à nouveau son dossier dans les réglages pour accorder l’accès en modification, puis réessayez.",
   "@flickNoLongerHasPermissionToEditThisFile": {
     "description": "lib/services/metadata_editor_service.dart: user-visible service error"
   },
-  "flickPlayer": "Lecteur Flick",
+  "flickPlayer": "Lecteur CupCall",
   "@flickPlayer": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:444"
   },
-  "flickPlayerDoesNotCollectStore": "Flick Player ne nécessite aucun compte et ne collecte ni informations personnelles, ni analyses d’utilisation, ni rapports d’erreur, ni identifiants publicitaires. Nous ne vendons pas vos données et n’envoyons pas votre bibliothèque ni votre historique d’écoute à nos serveurs. Les intégrations facultatives envoient des données directement aux services que vous activez ; consultez les sections ci-dessous.",
+  "flickPlayerDoesNotCollectStore": "CupCall Player ne nécessite aucun compte et ne collecte ni informations personnelles, ni analyses d’utilisation, ni rapports d’erreur, ni identifiants publicitaires. Nous ne vendons pas vos données et n’envoyons pas votre bibliothèque ni votre historique d’écoute à nos serveurs. Les intégrations facultatives envoient des données directement aux services que vous activez ; consultez les sections ci-dessous.",
   "@flickPlayerDoesNotCollectStore": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:36"
   },
-  "flickPreview": "Aperçu Flick",
+  "flickPreview": "Aperçu CupCall",
   "@flickPreview": {
     "description": "lib/features/player/widgets/player_layout_sheet.dart:930"
   },
-  "flickReplay": "Flick Replay",
+  "flickReplay": "CupCall Replay",
   "@flickReplay": {
     "description": "lib/features/menu/screens/menu_screen.dart:1089"
   },
-  "flickScansForPlayStoreUpdates": "Flick recherche les mises à jour du Play Store chaque fois que vous êtes en ligne",
+  "flickScansForPlayStoreUpdates": "CupCall recherche les mises à jour du Play Store chaque fois que vous êtes en ligne",
   "@flickScansForPlayStoreUpdates": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:175"
   },
-  "flickWillAlwaysBeFreeDonations": "Flick sera toujours gratuit. Les dons maintiennent le projet en vie sans paywalls ni abonnements.",
+  "flickWillAlwaysBeFreeDonations": "CupCall sera toujours gratuit. Les dons maintiennent le projet en vie sans paywalls ni abonnements.",
   "@flickWillAlwaysBeFreeDonations": {
     "description": "lib/features/settings/screens/support_flick_screen.dart:145"
   },
-  "flickWillForceYourChosenCodec": "Flick forcera le codec choisi lors de la connexion",
+  "flickWillForceYourChosenCodec": "CupCall forcera le codec choisi lors de la connexion",
   "@flickWillForceYourChosenCodec": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:343"
   },
@@ -4990,7 +4990,7 @@
   "@geometry": {
     "description": "lib/features/settings/screens/orbit_settings_screen.dart:21"
   },
-  "getTheLatestApkFromFlick": "Obtenez le dernier APK sur flick-player.site",
+  "getTheLatestApkFromFlick": "Obtenez le dernier APK sur GitHub",
   "@getTheLatestApkFromFlick": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:639"
   },
@@ -5183,11 +5183,11 @@
   "@highPass": {
     "description": "lib/providers/equalizer_provider.dart:35"
   },
-  "highQuality": "Moteur audio Flick",
+  "highQuality": "Moteur audio CupCall",
   "@highQuality": {
     "description": "lib/features/menu/screens/menu_screen.dart:497"
   },
-  "highQualityEngine": "Moteur audio Flick",
+  "highQualityEngine": "Moteur audio CupCall",
   "@highQualityEngine": {
     "description": "lib/features/menu/screens/menu_screen.dart:390"
   },
@@ -5540,7 +5540,7 @@
   "@jumpBackIn": {
     "description": "lib/features/menu/screens/menu_screen.dart:1310"
   },
-  "jumpToTheFlickListingAnd": "Accédez à la liste Flick et mettez à jour à partir de là",
+  "jumpToTheFlickListingAnd": "Accédez à la liste CupCall et mettez à jour à partir de là",
   "@jumpToTheFlickListingAnd": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:632"
   },
@@ -5589,7 +5589,7 @@
   "@keepItGoingOpenTomorrowTo": {
     "description": "lib/features/milestone/widgets/streak_popup.dart:94"
   },
-  "keepListeningWithFlick": "Continuez à écouter avec Flick",
+  "keepListeningWithFlick": "Continuez à écouter avec CupCall",
   "@keepListeningWithFlick": {
     "description": "lib/features/recap/widgets/replay_poster.dart:195"
   },
@@ -5729,7 +5729,7 @@
       }
     }
   },
-  "koFi": "Ko-fi",
+  "koFi": "Saweria",
   "@koFi": {
     "description": "Ko-fi donation option label on the Support Flick screen."
   },
@@ -5943,7 +5943,7 @@
   "@letTheSystemDecideBestBattery": {
     "description": "lib/features/settings/screens/interface_settings_screen.dart:212"
   },
-  "letsFlickScanYourEntireLibrary": "Permet à Flick d’analyser directement l’intégralité de votre bibliothèque, y compris les fichiers DSD/DSF/WavPack que certains appareils cachent dans l’index multimédia du système",
+  "letsFlickScanYourEntireLibrary": "Permet à CupCall d’analyser directement l’intégralité de votre bibliothèque, y compris les fichiers DSD/DSF/WavPack que certains appareils cachent dans l’index multimédia du système",
   "@letsFlickScanYourEntireLibrary": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2057"
   },
@@ -6104,7 +6104,7 @@
   "@listeningHours": {
     "description": "lib/features/milestone/screens/milestones_screen.dart:377"
   },
-  "listeningToByOnFlick": "Ecoute de {arg1} par {arg2} sur Flick",
+  "listeningToByOnFlick": "Ecoute de {arg1} par {arg2} sur CupCall",
   "@listeningToByOnFlick": {
     "description": "lib/features/player/widgets/share/share_bottom_sheet.dart:134",
     "placeholders": {
@@ -6209,7 +6209,7 @@
   "@look": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:520"
   },
-  "lookingForTheLatestFlickRelease": "Vous recherchez dès maintenant la dernière version du Flick",
+  "lookingForTheLatestFlickRelease": "Vous recherchez dès maintenant la dernière version du CupCall",
   "@lookingForTheLatestFlickRelease": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:136"
   },
@@ -6906,7 +6906,7 @@
   "@nativeDsdExperimentalMayBeBuggy": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1643"
   },
-  "nativeFlickPresetFormat": "Format prédéfini natif Flick",
+  "nativeFlickPresetFormat": "Format prédéfini natif CupCall",
   "@nativeFlickPresetFormat": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:661"
   },
@@ -7463,7 +7463,7 @@
   "@openSourceLicenses": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:660"
   },
-  "openThePlayStoreToInstall": "Ouvrez le Play Store pour installer la dernière version de Flick",
+  "openThePlayStoreToInstall": "Ouvrez le Play Store pour installer la dernière version de CupCall",
   "@openThePlayStoreToInstall": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:144"
   },
@@ -8339,7 +8339,7 @@
   "@reconnectToTheInternetToScan": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:614"
   },
-  "reconnectToWiFiOrMobile": "Reconnectez-vous au Wi-Fi ou aux données mobiles pour que le Flick puisse scanner à nouveau",
+  "reconnectToWiFiOrMobile": "Reconnectez-vous au Wi-Fi ou aux données mobiles pour que le CupCall puisse scanner à nouveau",
   "@reconnectToWiFiOrMobile": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:159"
   },
@@ -8768,7 +8768,7 @@
   "@restartYourDeviceToApplyOutput": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1000"
   },
-  "restartingFlick": "Redémarrage du Flick",
+  "restartingFlick": "Redémarrage du CupCall",
   "@restartingFlick": {
     "description": "lib/features/menu/screens/restarting_screen.dart:126"
   },
@@ -8956,7 +8956,7 @@
   "@saveConnect": {
     "description": "lib/features/settings/widgets/lastfm_settings_tile.dart:656"
   },
-  "saveCreatesAnLrcFileIf": "Enregistrer crée un fichier `.lrc`. Si certaines lignes ne sont pas encore tamponnées, Flick remplit automatiquement leurs temps pour que le fichier reste utilisable. Les lignes avec des mots entièrement tamponnés sont exportées avec un timing karaoké par mot.",
+  "saveCreatesAnLrcFileIf": "Enregistrer crée un fichier `.lrc`. Si certaines lignes ne sont pas encore tamponnées, CupCall remplit automatiquement leurs temps pour que le fichier reste utilisable. Les lignes avec des mots entièrement tamponnés sont exportées avec un timing karaoké par mot.",
   "@saveCreatesAnLrcFileIf": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:2040"
   },
@@ -8968,7 +8968,7 @@
   "@saveCustomizeReplay": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:221"
   },
-  "saveInFlick": "Enregistrer dans Flick",
+  "saveInFlick": "Enregistrer dans CupCall",
   "@saveInFlick": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:503"
   },
@@ -9087,7 +9087,7 @@
   "@scanAgain": {
     "description": "lib/features/settings/screens/duplicate_cleaner_screen.dart:285"
   },
-  "scanIssuePermission": "Flick a perdu l’accès à ce dossier. Autorisez à nouveau l’accès ou sélectionnez le dossier, puis réessayez.",
+  "scanIssuePermission": "CupCall a perdu l’accès à ce dossier. Autorisez à nouveau l’accès ou sélectionnez le dossier, puis réessayez.",
   "@scanIssuePermission": {
     "description": "Actionable scan error when folder permission was lost"
   },
@@ -10031,7 +10031,7 @@
   "smbCacheWriteFailed": "Impossible d’enregistrer le téléchargement SMB. Vérifiez l’espace libre sur le téléphone, puis réessayez.",
   "smbDownloadIncomplete": "Le téléchargement SMB ne s’est pas terminé. Vérifiez la connexion et réessayez ; aucun fichier partiel ne sera lu.",
   "smbPathNotFound": "Le dossier ou fichier SMB est introuvable. Vérifiez le dossier dans l’URL du serveur ou relancez la synchronisation de la bibliothèque.",
-  "smbDecodeFailed": "Le fichier SMB a été téléchargé, mais la lecture n’a pas pu démarrer. Essayez le même fichier en local dans Flick et vérifiez la sortie audio sélectionnée.",
+  "smbDecodeFailed": "Le fichier SMB a été téléchargé, mais la lecture n’a pas pu démarrer. Essayez le même fichier en local dans CupCall et vérifiez la sortie audio sélectionnée.",
   "smbOperationFailed": "L’opération SMB a échoué. Lancez Tester la connexion et vérifiez l’étape/le code SMB dans le journal avant de réessayer.",
   "smbAccessDenied": "Accès refusé. Vérifiez que le compte peut lire ce partage.",
   "@smbAccessDenied": {
@@ -10620,15 +10620,15 @@
   "@supportDevelopmentOnBuyMeACoffee": {
     "description": "Buy Me a Coffee donation option subtitle on the Support Flick screen."
   },
-  "supportDevelopmentOnKoFi": "Support au développement sur Ko-fi",
+  "supportDevelopmentOnKoFi": "Support au développement sur Saweria",
   "@supportDevelopmentOnKoFi": {
     "description": "lib/features/settings/screens/support_flick_screen.dart:213"
   },
-  "supportFlick": "Soutenir Flick",
+  "supportFlick": "Soutenir CupCall",
   "@supportFlick": {
     "description": "lib/features/menu/screens/menu_screen.dart:367"
   },
-  "supportFlickOnKoFi": "Prise en charge de Flick sur Ko-fi",
+  "supportFlickOnKoFi": "Prise en charge de CupCall sur Saweria",
   "@supportFlickOnKoFi": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:775"
   },
@@ -10879,7 +10879,7 @@
   "@theTracksDominatingYourWeeklyAnd": {
     "description": "lib/features/menu/screens/menu_screen.dart:1750"
   },
-  "thisAppIsBuiltByA": "Cette application est construite par un développeur solo avec un budget nul. Si vous aimez l’audio haute fidélité, pensez à soutenir son développement sur Ko-fi.",
+  "thisAppIsBuiltByA": "Cette application est construite par un développeur solo avec un budget nul. Si vous aimez l’audio haute fidélité, pensez à soutenir son développement sur Saweria.",
   "@thisAppIsBuiltByA": {
     "description": "lib/features/menu/screens/menu_screen.dart:313"
   },
@@ -11459,7 +11459,7 @@
   "@updateNoticeHidden": {
     "description": "lib/features/menu/screens/menu_screen.dart:1269"
   },
-  "aNewerFlickBuildOnGithub": "Une version plus récente de Flick est disponible sur GitHub.",
+  "aNewerFlickBuildOnGithub": "Une version plus récente de CupCall est disponible sur GitHub.",
   "@aNewerFlickBuildOnGithub": {
     "description": "GitHub update banner for stable releases."
   },
@@ -11491,7 +11491,7 @@
   "@updateChannelStable": {
     "description": "Update channel option for stable releases only."
   },
-  "updateChannelStableSubtitle": "Proposer uniquement les versions de Flick entièrement publiées.",
+  "updateChannelStableSubtitle": "Proposer uniquement les versions de CupCall entièrement publiées.",
   "@updateChannelStableSubtitle": {
     "description": "Explains the stable update channel."
   },
@@ -11668,7 +11668,7 @@
   "@useExistingFile": {
     "description": "lib/features/player/widgets/inline_lyrics_panel.dart:214"
   },
-  "useExistingFileInTheLyrics": "- \"Utiliser un fichier existant\" dans le panneau des paroles relie un fichier `.lrc`, `.txt` ou `.xml`.\n- Si certaines lignes ne sont pas tamponnées, Flick remplit automatiquement leurs horaires.\n- Enregistrez les écritures à côté de la chanson lorsque cela est possible, sinon Flick stocke une copie liée.",
+  "useExistingFileInTheLyrics": "- \"Utiliser un fichier existant\" dans le panneau des paroles relie un fichier `.lrc`, `.txt` ou `.xml`.\n- Si certaines lignes ne sont pas tamponnées, CupCall remplit automatiquement leurs horaires.\n- Enregistrez les écritures à côté de la chanson lorsque cela est possible, sinon CupCall stocke une copie liée.",
   "@useExistingFileInTheLyrics": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:712"
   },
@@ -11817,20 +11817,20 @@
     "description": "lib/features/settings/screens/bottom_bar_settings_screen.dart:36"
   },
   "visualizerAlbumColorsDescription": "Utiliser les couleurs de la pochette de l’album ; sinon, utiliser une seule couleur",
-  "visualizerAnimationsOffApp": "Les animations sont désactivées dans Flick. Activez-les dans Réglages → Interface → Animations pour animer le visualiseur.",
+  "visualizerAnimationsOffApp": "Les animations sont désactivées dans CupCall. Activez-les dans Réglages → Interface → Animations pour animer le visualiseur.",
   "visualizerAnimationsOffSystem": "« Supprimer les animations » est activé dans les réglages d’accessibilité Android. Le visualiseur reste immobile jusqu’à la réactivation des animations.",
   "visualizerAnimationsOffTitle": "Le visualiseur est en pause",
   "visualizerUnavailableBitPerfectTitle": "Visualiseur indisponible en mode bit-perfect",
-  "visualizerUnavailableBitPerfectBody": "Le mode bit-perfect contourne le traitement sur le chemin USB direct, il n’y a donc pas de flux traité à analyser. Passez au moteur audio Flick pour utiliser le visualiseur en direct.",
-  "visualizerSwitchToHighQuality": "Passer au moteur audio Flick",
+  "visualizerUnavailableBitPerfectBody": "Le mode bit-perfect contourne le traitement sur le chemin USB direct, il n’y a donc pas de flux traité à analyser. Passez au moteur audio CupCall pour utiliser le visualiseur en direct.",
+  "visualizerSwitchToHighQuality": "Passer au moteur audio CupCall",
   "visualizerKeepBitPerfect": "Conserver le bit-perfect",
   "visualizerSourceLiveFft": "Source : FFT en direct (Rust)",
-  "visualizerSourceRustBody": "Calculé à partir du flux PCM du moteur audio Flick. Aucune autorisation de microphone n’est nécessaire.",
+  "visualizerSourceRustBody": "Calculé à partir du flux PCM du moteur audio CupCall. Aucune autorisation de microphone n’est nécessaire.",
   "visualizerSourceLiveAndroid": "Source : direct (Android)",
   "visualizerSourceUnavailable": "Source : indisponible",
   "visualizerSourceDsdUnavailable": "Source : indisponible pour le DSD",
   "visualizerStandardMicTitle": "Autorisation microphone requise",
-  "visualizerStandardMicBody": "Le visualiseur Android lit le mix de sortie du moteur Standard. Flick n’enregistre ni ne stocke l’audio. Le moteur audio Flick utilise sa propre FFT et n’a pas besoin de cette autorisation.",
+  "visualizerStandardMicBody": "Le visualiseur Android lit le mix de sortie du moteur Standard. CupCall n’enregistre ni ne stocke l’audio. Le moteur audio CupCall utilise sa propre FFT et n’a pas besoin de cette autorisation.",
   "visualizerUnavailableDsdTitle": "Visualiseur indisponible pour le DSD",
   "visualizerUnavailableDsdBody": "Le DSD natif et DoP est envoyé directement à votre DAC ; il n’y a donc aucun flux PCM à analyser. Le visualiseur revient pour les pistes PCM.",
   "visualizerPermissionDenied": "L’autorisation microphone a été refusée. Le visualiseur Android ne peut pas lire la sortie du moteur standard sans elle.",
@@ -11875,7 +11875,7 @@
   "@usbVolumeSafetyPaused": {
     "description": "Shown after a DAC control failure; Play retries a low verified hardware volume without requiring a slider gesture."
   },
-  "usbHardwareVolumeUnavailable": "Le réglage matériel du volume USB n’est pas disponible dans Flick. En sortie bit-perfect, utilisez les commandes physiques de l’appareil. Pour régler le volume dans l’application, lisez en PCM avec le mode bit-perfect désactivé.",
+  "usbHardwareVolumeUnavailable": "Le réglage matériel du volume USB n’est pas disponible dans CupCall. En sortie bit-perfect, utilisez les commandes physiques de l’appareil. Pour régler le volume dans l’application, lisez en PCM avec le mode bit-perfect désactivé.",
   "@usbHardwareVolumeUnavailable": {
     "description": "USB control capability notice, without claiming the DAC physically lacks volume controls or software gain is active."
   },
@@ -11967,7 +11967,7 @@
   "@welcomeBackLetSStartA": {
     "description": "lib/features/milestone/widgets/streak_popup.dart:93"
   },
-  "welcomeToFlick": "Bienvenue sur Flick !",
+  "welcomeToFlick": "Bienvenue sur CupCall !",
   "@welcomeToFlick": {
     "description": "lib/features/menu/screens/menu_screen.dart:305"
   },
@@ -12153,7 +12153,7 @@
   "@yesterday": {
     "description": "lib/data/repositories/recently_played_repository.dart:285"
   },
-  "youAlreadyHaveTheLatestFlick": "Vous disposez déjà de la dernière version de Flick",
+  "youAlreadyHaveTheLatestFlick": "Vous disposez déjà de la dernière version de CupCall",
   "@youAlreadyHaveTheLatestFlick": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:168"
   },
@@ -12221,7 +12221,7 @@
   "@yourListeningHistoryIsStillYours": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:249"
   },
-  "yourListensWillRemainOnListenbrainz": "Vos écoutes resteront sur ListenBrainz, mais Flick cessera de les soumettre.",
+  "yourListensWillRemainOnListenbrainz": "Vos écoutes resteront sur ListenBrainz, mais CupCall cessera de les soumettre.",
   "@yourListensWillRemainOnListenbrainz": {
     "description": "lib/features/settings/widgets/listenbrainz_settings_tile.dart:136"
   },
@@ -12249,7 +12249,7 @@
   "@yourMusicOnRepeat": {
     "description": "lib/features/recap/widgets/replay_poster.dart:108"
   },
-  "yourNewAudioEngineIsReady": "Votre nouveau moteur audio est prêt. Redémarrez Flick pour l’appliquer.",
+  "yourNewAudioEngineIsReady": "Votre nouveau moteur audio est prêt. Redémarrez CupCall pour l’appliquer.",
   "@yourNewAudioEngineIsReady": {
     "description": "lib/widgets/common/engine_restart_notice.dart:54"
   },
@@ -12265,7 +12265,7 @@
   "@yourPlaylists": {
     "description": "lib/features/menu/screens/menu_screen.dart:972"
   },
-  "yourScrobblingHistoryWillRemainOn": "Votre historique de scrobble restera sur Last.fm, mais Flick cessera d’envoyer des scrobbles.",
+  "yourScrobblingHistoryWillRemainOn": "Votre historique de scrobble restera sur Last.fm, mais CupCall cessera d’envoyer des scrobbles.",
   "@yourScrobblingHistoryWillRemainOn": {
     "description": "lib/features/settings/widgets/lastfm_settings_tile.dart:198"
   },
@@ -12561,7 +12561,7 @@
   "@integrationsPrivacySheetTitle": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsPrivacyIntro": "Flick n’a ni compte ni cloud. Les données vont uniquement aux services que vous connectez.",
+  "integrationsPrivacyIntro": "CupCall n’a ni compte ni cloud. Les données vont uniquement aux services que vous connectez.",
   "@integrationsPrivacyIntro": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12569,7 +12569,7 @@
   "@integrationsLastFmHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsLastFmBody": "Lorsque vous scrobblez, Flick envoie le titre de la piste, l’artiste, l’album et l’heure de lecture à Last.fm. Votre clé de connexion est stockée chiffrée sur ce téléphone.",
+  "integrationsLastFmBody": "Lorsque vous scrobblez, CupCall envoie le titre de la piste, l’artiste, l’album et l’heure de lecture à Last.fm. Votre clé de connexion est stockée chiffrée sur ce téléphone.",
   "@integrationsLastFmBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12577,7 +12577,7 @@
   "@integrationsListenBrainzHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsListenBrainzBody": "Lorsque vous écoutez, Flick envoie les mêmes détails d’écoute à ListenBrainz. Votre jeton est stocké chiffré sur ce téléphone.",
+  "integrationsListenBrainzBody": "Lorsque vous écoutez, CupCall envoie les mêmes détails d’écoute à ListenBrainz. Votre jeton est stocké chiffré sur ce téléphone.",
   "@integrationsListenBrainzBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12585,7 +12585,7 @@
   "@integrationsAppleMusicHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsAppleMusicBody": "Les noms d’album, d’artiste et de chanson sont envoyés à Apple lorsque Flick recherche une pochette ou des métadonnées. Aucun compte ni mot de passe Apple n’est utilisé.",
+  "integrationsAppleMusicBody": "Les noms d’album, d’artiste et de chanson sont envoyés à Apple lorsque CupCall recherche une pochette ou des métadonnées. Aucun compte ni mot de passe Apple n’est utilisé.",
   "@integrationsAppleMusicBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12593,7 +12593,7 @@
   "@integrationsDisconnectHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsDisconnectBody": "Flick cesse d’envoyer de nouvelles données. Les scrobbles passés restent sur le service jusqu’à ce que vous les supprimiez.",
+  "integrationsDisconnectBody": "CupCall cesse d’envoyer de nouvelles données. Les scrobbles passés restent sur le service jusqu’à ce que vous les supprimiez.",
   "@integrationsDisconnectBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12609,7 +12609,7 @@
   "@networkPrivacySheetTitle": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
-  "networkPrivacyIntro": "Flick se connecte directement au serveur que vous ajoutez. Rien ne transite par un serveur Flick.",
+  "networkPrivacyIntro": "CupCall se connecte directement au serveur que vous ajoutez. Rien ne transite par un serveur CupCall.",
   "@networkPrivacyIntro": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
@@ -12649,7 +12649,7 @@
   "@networkBackupHeading": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
-  "networkBackupBody": "La sauvegarde Android et le transfert de téléphone à téléphone ignorent les identifiants enregistrés et la base de données de Flick. Ajoutez à nouveau le serveur sur un nouveau téléphone. Votre musique reste sur le serveur.",
+  "networkBackupBody": "La sauvegarde Android et le transfert de téléphone à téléphone ignorent les identifiants enregistrés et la base de données de CupCall. Ajoutez à nouveau le serveur sur un nouveau téléphone. Votre musique reste sur le serveur.",
   "@networkBackupBody": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
@@ -12717,7 +12717,7 @@
   "@discordPresenceSetupHeading": {
     "description": "lib/features/settings/widgets/discord_presence_settings_tile.dart"
   },
-  "discordPresenceSetupBody": "1. Installez l’application Discord pour Android et connectez-vous sur cet appareil.\n2. Lancez une piste dans Flick.\n3. Activez Discord Rich Presence.\n4. Ouvrez votre profil Discord pour vérifier. La mise en pause ou l’arrêt efface l’affichage.\n\nSi l’option reste indisponible, cette version a été compilée sans le SDK Discord Social. Une compilation personnalisée nécessite discord_partner_sdk.aar (SDK Social 1.10.18247 ou version ultérieure ; dernière version 1.11.24259 en novembre 2026) et un identifiant d’application Discord.",
+  "discordPresenceSetupBody": "1. Installez l’application Discord pour Android et connectez-vous sur cet appareil.\n2. Lancez une piste dans CupCall.\n3. Activez Discord Rich Presence.\n4. Ouvrez votre profil Discord pour vérifier. La mise en pause ou l’arrêt efface l’affichage.\n\nSi l’option reste indisponible, cette version a été compilée sans le SDK Discord Social. Une compilation personnalisée nécessite discord_partner_sdk.aar (SDK Social 1.10.18247 ou version ultérieure ; dernière version 1.11.24259 en novembre 2026) et un identifiant d’application Discord.",
   "@discordPresenceSetupBody": {
     "description": "lib/features/settings/widgets/discord_presence_settings_tile.dart"
   },
@@ -12753,7 +12753,7 @@
   "@integrationsDiscordHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsDiscordBody": "Pendant la lecture, Flick envoie à Discord la piste, l’artiste, l’album et la pochette en cours, ainsi qu’un minuteur en direct. Si la pochette est stockée uniquement sur votre appareil, Flick recherche l’album via l’API publique Apple iTunes Search. Rien n’est envoyé tant que vous n’activez pas cette option.",
+  "integrationsDiscordBody": "Pendant la lecture, CupCall envoie à Discord la piste, l’artiste, l’album et la pochette en cours, ainsi qu’un minuteur en direct. Si la pochette est stockée uniquement sur votre appareil, CupCall recherche l’album via l’API publique Apple iTunes Search. Rien n’est envoyé tant que vous n’activez pas cette option.",
   "@integrationsDiscordBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12773,7 +12773,7 @@
   "@networkIntegrations": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart"
   },
-  "networkIntegrationsBody": "Les intégrations facultatives envoient des données directement aux services que vous activez : Last.fm, ListenBrainz, vos serveurs Subsonic/Jellyfin/Emby/WebDAV/UPnP/DLNA/SMB, les paroles LRCLib, Discord Rich Presence et les récepteurs de diffusion. Ces services reçoivent les données de requête nécessaires à la fonctionnalité, ainsi que des données techniques standard comme votre adresse IP et l’heure de la requête. Flick n’exploite aucun serveur qui reçoit votre bibliothèque ou vos données d’écoute.",
+  "networkIntegrationsBody": "Les intégrations facultatives envoient des données directement aux services que vous activez : Last.fm, ListenBrainz, vos serveurs Subsonic/Jellyfin/Emby/WebDAV/UPnP/DLNA/SMB, les paroles LRCLib, Discord Rich Presence et les récepteurs de diffusion. Ces services reçoivent les données de requête nécessaires à la fonctionnalité, ainsi que des données techniques standard comme votre adresse IP et l’heure de la requête. CupCall n’exploite aucun serveur qui reçoit votre bibliothèque ou vos données d’écoute.",
   "@networkIntegrationsBody": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart"
   },
@@ -12797,7 +12797,7 @@
   "@hearingSafetyTitle": {
     "description": "lib/widgets/uac2/hearing_safety_sheet.dart"
   },
-  "hearingSafetyBodyPercent": "Pour protéger votre audition, Flick a réglé le volume à {percent} % pour cet appareil. Vous pouvez l’augmenter à tout moment.",
+  "hearingSafetyBodyPercent": "Pour protéger votre audition, CupCall a réglé le volume à {percent} % pour cet appareil. Vous pouvez l’augmenter à tout moment.",
   "@hearingSafetyBodyPercent": {
     "description": "lib/widgets/uac2/hearing_safety_sheet.dart",
     "placeholders": {
@@ -12806,7 +12806,7 @@
       }
     }
   },
-  "hearingSafetyBodyPercentDb": "Pour protéger votre audition, Flick a réglé le volume à {percent} % ({db} dB) pour cet appareil. Vous pouvez l’augmenter à tout moment.",
+  "hearingSafetyBodyPercentDb": "Pour protéger votre audition, CupCall a réglé le volume à {percent} % ({db} dB) pour cet appareil. Vous pouvez l’augmenter à tout moment.",
   "@hearingSafetyBodyPercentDb": {
     "description": "lib/widgets/uac2/hearing_safety_sheet.dart",
     "placeholders": {
@@ -12834,7 +12834,7 @@
   "@startupTab": {
     "description": "Settings row that chooses which tab opens when the app starts."
   },
-  "startupTabAutomaticDescription": "Utiliser l’onglet par défaut au démarrage de Flick",
+  "startupTabAutomaticDescription": "Utiliser l’onglet par défaut au démarrage de CupCall",
   "@startupTabAutomaticDescription": {
     "description": "Subtitle for automatic startup tab selection."
   },
@@ -12846,7 +12846,7 @@
   "@usbDacCompatibility": {
     "description": "App Info row and title of the USB DAC compatibility page."
   },
-  "usbDacCompatibilitySubtitle": "Voir quels DAC ont été testés avec Flick par la communauté",
+  "usbDacCompatibilitySubtitle": "Voir quels DAC ont été testés avec CupCall par la communauté",
   "usbDacCompatibilityScope": "Retours de la communauté sur Discord et GitHub. Les résultats peuvent varier selon l’appareil, le firmware et le mode de lecture. Les DAC absents de cette liste peuvent tout de même fonctionner.",
   "usbDacCompatibilityReportedWorking": "Fonctionnement signalé",
   "usbDacCompatibilityReportedOn": "Signalé sur {devices}",
@@ -12873,7 +12873,7 @@
       }
     }
   },
-  "usbDacCompatibilityReportDetails": "Dans votre retour, indiquez le modèle du DAC, votre appareil et sa version d’Android, la version de Flick, le mode de lecture (PCM, DoP ou DSD natif) et le résultat observé.",
+  "usbDacCompatibilityReportDetails": "Dans votre retour, indiquez le modèle du DAC, votre appareil et sa version d’Android, la version de CupCall, le mode de lecture (PCM, DoP ou DSD natif) et le résultat observé.",
   "usbDacCompatibilityShareResult": "Partagez votre retour",
   "usbDacCompatibilityMyDacWorks": "Mon DAC fonctionne",
   "usbDacCompatibilityMyDacDoesNotWork": "Mon DAC ne fonctionne pas",
@@ -12889,7 +12889,7 @@
       }
     }
   },
-  "experimentalDsdBody": "Flick peut décoder les sources {rate}, mais la lecture à cette résolution n’a pas encore été vérifiée sur un matériel compatible.",
+  "experimentalDsdBody": "CupCall peut décoder les sources {rate}, mais la lecture à cette résolution n’a pas encore été vérifiée sur un matériel compatible.",
   "@experimentalDsdBody": {
     "description": "Explains that the source decodes but hardware playback is unverified.",
     "placeholders": {
@@ -12900,7 +12900,7 @@
     }
   },
   "experimentalDsdSymptoms": "Vous pouvez entendre des coupures, de la distorsion ou aucun son. Commencez à faible volume avant de continuer.",
-  "experimentalDsdOncePerResolution": "Cet avertissement apparaît une fois pour {rate}. Si vous annulez, Flick vous le redemandera la prochaine fois que vous lirez une piste {rate}.",
+  "experimentalDsdOncePerResolution": "Cet avertissement apparaît une fois pour {rate}. Si vous annulez, CupCall vous le redemandera la prochaine fois que vous lirez une piste {rate}.",
   "@experimentalDsdOncePerResolution": {
     "description": "Explains the persistence scope of the experimental DSD acknowledgment.",
     "placeholders": {
@@ -12976,8 +12976,8 @@
   "tvListeningRefresh": "Actualiser",
   "tvListeningCopy": "Copier",
   "tvListeningCopied": "Copié",
-  "tvListeningStartHint": "La lecture de Flick se met en pause au démarrage du récepteur.",
-  "tvListeningUnsupported": "L’écoute TV nécessite une version récente de Flick sur Android.",
+  "tvListeningStartHint": "La lecture de CupCall se met en pause au démarrage du récepteur.",
+  "tvListeningUnsupported": "L’écoute TV nécessite une version récente de CupCall sur Android.",
   "tvListeningStartFailed": "Impossible de démarrer l’écoute TV. Vérifiez la sortie filaire et réessayez.",
   "tvListeningStopAppRouter": "Arrêtez App Router avant de lancer l’écoute TV.",
   "appRouterStopTvListening": "Arrêtez l’écoute TV avant de lancer App Router.",
@@ -13002,7 +13002,7 @@
   "progressiveSweepDescription": "Une surbrillance douce traverse chaque mot pendant qu’il est chanté.",
   "smoothWordByWord": "Mot à mot fluide",
   "smoothWordByWordDescription": "Chaque mot s’illumine en douceur pendant qu’il est chanté.",
-  "flickInsights": "Flick Insights",
+  "flickInsights": "CupCall Insights",
   "flickInsightsSubtitle": "Des explications audio en langage clair, disponibles hors ligne.",
   "insightsIntro": "De courtes explications fondées sur des preuves pour répondre aux questions audio courantes. Tout fonctionne hors ligne, sans score ni interruption : juste du contexte pour vos propres oreilles.",
   "insightShortAnswer": "Réponse courte",
@@ -13021,9 +13021,9 @@
   "insightHiResEvidence": "Les termes se définissent par la fréquence d’échantillonnage et la résolution (généralement au-dessus de 44,1 kHz ou 16 bits). La recherche en écoute n’a pas montré d’avantage audible systématique selon les auditeurs et les contenus ; les différences perçues peuvent venir autant de masters distincts ou de l’égalisation des niveaux que de la bande passante.",
   "insightBitPerfectTitle": "Lecture bit-perfect",
   "insightBitPerfectShort": "Le mode bit-perfect demande à la chaîne audio de transmettre les échantillons décodés de la source sans rééchantillonnage, mixage ni changement de volume. Les contrôles réussis décrivent la chaîne configurée, pas ce que reçoit réellement un DAC externe.",
-  "insightBitPerfectHow": "Les contrôles de chaîne de Flick couvrent la route active, le verrouillage du format et de l’horloge, la santé du flux et la continuité du transport. Flick ne mesure pas de bout en bout l’identité entre la source et le câble, et ces contrôles n’établissent ni la réception par un DAC externe ni la sortie analogique.",
+  "insightBitPerfectHow": "Les contrôles de chaîne de CupCall couvrent la route active, le verrouillage du format et de l’horloge, la santé du flux et la continuité du transport. CupCall ne mesure pas de bout en bout l’identité entre la source et le câble, et ces contrôles n’établissent ni la réception par un DAC externe ni la sortie analogique.",
   "insightBitPerfectPractice": "Utilisez le mode bit-perfect lorsque vous voulez une chaîne simple et non traitée, par exemple avec l’égaliseur désactivé et un DAC USB compatible. Si un contrôle est incomplet ou qu’un repli est signalé, le résumé indique ce qui a été observé sans considérer toute route non bit-perfect comme une panne. Les fonctions DSP et de volume restent utiles lorsque vous les souhaitez.",
-  "insightBitPerfectEvidence": "Des normes comme USB Audio Class 2.0 définissent le comportement du transport et de l’horloge, et les diagnostics peuvent signaler la configuration et la santé du flux. Confirmer chaque bit d’un fichier jusqu’à un appareil externe exigerait de mesurer sur l’appareil lui-même, ce que Flick ne prétend pas faire.",
+  "insightBitPerfectEvidence": "Des normes comme USB Audio Class 2.0 définissent le comportement du transport et de l’horloge, et les diagnostics peuvent signaler la configuration et la santé du flux. Confirmer chaque bit d’un fichier jusqu’à un appareil externe exigerait de mesurer sur l’appareil lui-même, ce que CupCall ne prétend pas faire.",
   "insightSampleRatesTitle": "Fréquences d’échantillonnage",
   "insightSampleRatesShort": "Des fréquences d’échantillonnage plus élevées peuvent capter ou restituer des fréquences plus hautes, mais 44,1 kHz couvre déjà la plage habituelle de l’audition humaine. Une fréquence plus élevée ne rend pas automatiquement un fichier ou un réglage meilleur.",
   "insightSampleRatesHow": "Le théorème de Nyquist-Shannon indique qu’un signal à bande limitée peut être reconstruit à partir d’échantillons pris à plus du double de sa fréquence la plus haute. En pratique, les convertisseurs ont besoin de filtres près du bord de la bande, et passer à 96 kHz ou 192 kHz leur laisse plus de marge plutôt que d’ajouter en soi du contenu audible.",
@@ -13052,7 +13052,7 @@
   "insightDsdTitle": "DSD et PCM",
   "insightDsdShort": "DSD et PCM sont deux façons de représenter l’audio numérique. Aucun format ne garantit un meilleur son ; l’enregistrement, le mastering et la chaîne de lecture comptent davantage que l’étiquette du format.",
   "insightDsdHow": "Le PCM stocke des valeurs d’échantillons mesurées à une fréquence et une profondeur de bits fixes. Le DSD utilise une modulation sigma-delta 1 bit à très haute fréquence, avec le bruit de quantification repoussé vers les fréquences ultrasonores. Le DSD64 a une fréquence de base inférieure à celle de nombreuses éditions PCM, tandis que des débits DSD plus élevés augmentent la bande passante et la taille des données.",
-  "insightDsdPractice": "Flick peut transmettre du DSD natif à des DAC USB compatibles ou utiliser DoP lorsque l’appareil prend en charge le DSD sur PCM ; certaines routes nécessitent une conversion en PCM. Utilisez la chaîne que votre appareil gère proprement et ne supposez pas qu’une version DSD du même master sonnera différemment si le mastering est équivalent.",
+  "insightDsdPractice": "CupCall peut transmettre du DSD natif à des DAC USB compatibles ou utiliser DoP lorsque l’appareil prend en charge le DSD sur PCM ; certaines routes nécessitent une conversion en PCM. Utilisez la chaîne que votre appareil gère proprement et ne supposez pas qu’une version DSD du même master sonnera différemment si le mastering est équivalent.",
   "insightDsdEvidence": "Les formats et leur conformation du bruit sont documentés mathématiquement. Les comparaisons doivent tenir compte du master, de la conversion et des filtres ; tous les DAC ne gèrent pas le DSD nativement, et la conversion DSD vers PCM est une étape de compatibilité normale, pas un défaut.",
   "insightLoudnessTitle": "Biais de sonie",
   "insightLoudnessShort": "Plus fort paraît généralement meilleur au début, même lorsque deux enregistrements sont par ailleurs similaires. Égaliser la sonie est le moyen le plus simple de comparer équitablement et de protéger votre audition.",
@@ -13061,7 +13061,7 @@
   "insightLoudnessEvidence": "La mesure et la normalisation de la sonie sont normalisées dans ITU-R BS.1770 et EBU R128, qui décrivent comment mesurer la sonie perçue et la sonie du programme. La recherche en écoute montre systématiquement que les différences de niveau biaisent la préférence ; les comparaisons en aveugle à niveaux égalisés sont donc l’approche standard de l’évaluation audio.",
   "listeningLab": "Labo d’écoute",
   "labSubtitle": "Essayez des expériences d’écoute contrôlées avec la musique de votre appareil et lisez une explication neutre.",
-  "labIntro": "Choisissez une chanson de votre bibliothèque et écoutez une différence contrôlée. Flick prépare deux versions à la même fréquence de sortie, bascule à la même position d’échantillon et garde la comparaison neutre.",
+  "labIntro": "Choisissez une chanson de votre bibliothèque et écoutez une différence contrôlée. CupCall prépare deux versions à la même fréquence de sortie, bascule à la même position d’échantillon et garde la comparaison neutre.",
   "labFileA": "Version A",
   "labFileB": "Version B",
   "labStartSeconds": "Début (secondes)",
@@ -13251,7 +13251,7 @@
   "excludedFolders": "Dossiers exclus",
   "excludedFoldersSubtitle": "Dossiers ignorés par la découverte automatique",
   "excludedFolderPathUnavailable": "Impossible de résoudre le chemin du dossier. Essayez-en un autre.",
-  "scanIssueAutomaticPermission": "Flick a besoin d’accéder aux fichiers audio pour trouver la musique automatiquement. Autorisez l’accès puis réessayez.",
+  "scanIssueAutomaticPermission": "CupCall a besoin d’accéder aux fichiers audio pour trouver la musique automatiquement. Autorisez l’accès puis réessayez.",
   "batterySaver": "Économie de batterie",
     "batterySaverDescription": "Réduit les animations et effets visuels pour économiser la batterie. La lecture et la qualité audio restent inchangées.",
     "batterySaverActiveStatus": "L’économie de batterie est active",
@@ -13261,7 +13261,7 @@
     "batterySaverFollowSystem": "Suivre le réglage système",
     "batterySaverFollowSystemDescription": "Activer automatiquement quand l’économie de batterie Android s’active",
     "batterySaverAlwaysOn": "Toujours activée",
-    "batterySaverAlwaysOnDescription": "Utiliser des effets réduits dès que Flick est ouvert",
+    "batterySaverAlwaysOnDescription": "Utiliser des effets réduits dès que CupCall est ouvert",
     "batterySaverOff": "Désactivée",
     "batterySaverOffDescription": "Conserver tous les effets visuels et animations",
   "visualizerDisabledByBatterySaver": "Le visualiseur audio est désactivé lorsque l’économie de batterie est active.",

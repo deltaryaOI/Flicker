@@ -27,9 +27,9 @@ const _song = Song(
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUpAll(() async {
-    await (FontLoader('GoogleSansFlex')
-          ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Regular.ttf'))
-          ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Bold.ttf')))
+    await (FontLoader('Nunito')
+          ..addFont(rootBundle.load('assets/fonts/Nunito-Regular.ttf'))
+          ..addFont(rootBundle.load('assets/fonts/Nunito-Bold.ttf')))
         .load();
   });
 

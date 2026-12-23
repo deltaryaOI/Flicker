@@ -1,6 +1,6 @@
 {
   "appRouterTitle": "アプリ・ルーター",
-  "appRouterSubtitle": "実験的機能 · FlickのUSB出力経由で別のアプリを再生する。",
+  "appRouterSubtitle": "実験的機能 · CupCallのUSB出力経由で別のアプリを再生する。",
   "appRouterRoutingSection": "ルーティング",
   "appRouterOptionsSection": "オプション",
   "appRouterEnable": "アプリルーターを有効にする",
@@ -12,7 +12,7 @@
   "appRouterUnavailable": "Android 10以降および互換性のあるUSB DACが必要です。",
   "appRouterEchoTitle": "携帯電話から音が出ているか確認してください",
   "appRouterEchoWarning": "Androidは、通常の出力を上書きするのではなく、オーディオを複製します。スマートフォンとDACの両方から音が出る場合は、オプションの「スマートフォン出力のミュート」機能を使用するか、Androidのメディア音量をゼロに設定してください。「停止」操作やDACの接続解除後も、ソースアプリは再生を継続します。",
-  "appRouterCaptureExplanation": "選択したアプリがAndroidによるキャプチャを許可しているオーディオのみルーティング可能です。Flickがオーディオを受信する前に、Android側でミキシングやリサンプリングが行われる場合があります。これはソースからDACまでのビットパーフェクト再生が保証されているわけではなく、またレイテンシーのため、動画には適していません。",
+  "appRouterCaptureExplanation": "選択したアプリがAndroidによるキャプチャを許可しているオーディオのみルーティング可能です。CupCallがオーディオを受信する前に、Android側でミキシングやリサンプリングが行われる場合があります。これはソースからDACまでのビットパーフェクト再生が保証されているわけではなく、またレイテンシーのため、動画には適していません。",
   "appRouterSource": "音楽アプリ",
   "appRouterChooseSource": "アプリを選ぶ",
   "appRouterDac": "USB DAC",
@@ -41,14 +41,14 @@
   "appRouterStop": "ルーティングを停止する",
   "appRouterStart": "ルーティングを開始する",
   "appRouterStartHint": "Androidのオーディオアクセスおよびキャプチャの権限を許可してから、選択したアプリで再生してください。",
-  "appRouterAfterStart": "その後、音楽アプリを開いてそこで再生してください。Flickでの再生は、ルーティングを停止し、Flickで改めて明示的に再生を開始するまで停止したままになります。",
+  "appRouterAfterStart": "その後、音楽アプリを開いてそこで再生してください。CupCallでの再生は、ルーティングを停止し、CupCallで改めて明示的に再生を開始するまで停止したままになります。",
   "appRouterHowItWorks": "ルーティングの仕組み",
-  "appRouterPermissions": "Androidは、音声へのアクセス（「マイク」と表示されます）と録音への同意を求めます。Flickは再生音のみをキャプチャし、マイクからの音声はキャプチャしません。何も保存されず、ネットワーク経由で送信されることもありません。",
+  "appRouterPermissions": "Androidは、音声へのアクセス（「マイク」と表示されます）と録音への同意を求めます。CupCallは再生音のみをキャプチャし、マイクからの音声はキャプチャしません。何も保存されず、ネットワーク経由で送信されることもありません。",
   "appRouterPermissionDenied": "音声の録音またはUSBへのアクセス許可が与えられませんでした。",
   "appRouterSearchApps": "インストール済みのアプリを検索する",
   "appRouterNoApps": "一致するアプリはありません。",
   "appRouterCheckingPermissions": "オーディオおよびUSBの権限を確認中…",
-  "appRouterPreparing": "Flickの再生を停止中…",
+  "appRouterPreparing": "CupCallの再生を停止中…",
   "appRouterConsent": "Androidの同意待ち中…",
   "appRouterStarting": "音声の録音を開始します…",
   "appRouterCapturing": "オーディオのルーティング",
@@ -60,7 +60,7 @@
   "appRouterStopBeforeChanging": "携帯電話の出力ミュート設定を変更する前に、App Routerを停止してください。",
   "appRouterSaveFailed": "App Routerの設定を保存できませんでした。",
   "appRouterDiagnosticsTitle": "セッションの診断",
-  "appRouterDiagnosticsHint": "デバイス、アプリ、ストリームの詳細をコピーします（音声やトラック情報は含まれません）。直近のセッションは、Flickのプロセスが実行されている間のみ保持されます。共有する前にレポートを確認してください。",
+  "appRouterDiagnosticsHint": "デバイス、アプリ、ストリームの詳細をコピーします（音声やトラック情報は含まれません）。直近のセッションは、CupCallのプロセスが実行されている間のみ保持されます。共有する前にレポートを確認してください。",
   "appRouterDiagnosticsEmpty": "診断情報を収集するためにルーティングセッションを開始します。コピー操作では、再生やキャプチャは決して開始されません。",
   "appRouterDiagnosticsCurrent": "現在のセッション",
   "appRouterDiagnosticsLast": "前回のセッション",
@@ -85,16 +85,16 @@
   "lockScreenVisualizerOpen": "ビジュアライザー画面を開く",
   "lockScreenVisualizerInstructions": "ここで開き、スマートフォンをロックして画面をオンにしてください。ビジュアライザーのスタイル、色、周波数、動きが反映されます。タップするか「戻る」をタップして閉じます。通常の画面タイムアウトは適用されます。システムのAODではアニメーションは表示されません。",
   "lockScreenVisualizerHint": "タップするか、「戻る」ボタンをタップして閉じます。デバイスはロックされたままになります。この画面は、システムのAODではアニメーション表示されません。",
-  "lockScreenVisualizerNoTrack": "Flickで曲を再生して、そのスペクトルを確認してみましょう。",
+  "lockScreenVisualizerNoTrack": "CupCallで曲を再生して、そのスペクトルを確認してみましょう。",
   "lockScreenVisualizerPaused": "再生が一時停止しました",
-  "lockScreenVisualizerOpenFailed": "開くことができませんでした。「Flick」のロックを解除したままにし、「標準」または「高音質」のPCMを使用し、要求された場合はマイクへのアクセスを許可してください。",
+  "lockScreenVisualizerOpenFailed": "開くことができませんでした。「CupCall」のロックを解除したままにし、「標準」または「高音質」のPCMを使用し、要求された場合はマイクへのアクセスを許可してください。",
   "lockScreenVisualizerSimulatedTitle": "シミュレーションによるAOD（実験的）",
   "lockScreenVisualizerSimulatedDescription": "曲の再生中に画面をロックすると、ディスプレイがオンになり、同じビジュアライザーが表示されます。これはシステムのAOD（常時表示）機能ではありません。画面はオンのままとなり、バッテリー消費量が増加し、他のアプリよりもディスプレイへの優先権が必要です。30分経過するか、バッテリー残量が少なくなると停止します。",
   "lockScreenVisualizerSimulatedPermission": "システム設定で「他のアプリの上に表示を許可」を有効にすると、シミュレートされたAODが利用できるようになります。",
   "tourCore": "音楽を検索して再生する",
   "tourLibrary": "ライブラリツール",
   "tourPlayer": "プレイヤーとキュー",
-  "tourAppearance": "Flickを自分だけのものにしよう",
+  "tourAppearance": "CupCallを自分だけのものにしよう",
   "tourAudio": "オーディオと出力",
   "tourGuides": "ガイドを見る",
   "tourPickerBody": "簡単なガイドを選んでください。実際の操作を試すか、自分のペースで進めてください。",
@@ -133,7 +133,7 @@
   "tourUnavailable": "コントロールが表示されませんか？そのまま続行するか、以下のマニュアルをご利用ください。",
   "onboardingShowMeAround": "このあたりを案内してください",
   "onboardingStartListening": "再生を開始",
-  "onboardingExplore": "Flickを探索する",
+  "onboardingExplore": "CupCallを探索する",
   "musicImportChooseFolder": "音楽フォルダを選択してください",
   "musicImportChooseAnother": "別のフォルダを選択してください",
   "musicImportPrivacy": "選択したフォルダのみがスキャンされます。後で「設定」からフォルダを追加することもできます。",
@@ -174,7 +174,7 @@
       }
     }
   },
-  "filipinoDonationNote": "Flickをご支援いただき、ありがとうございます。",
+  "filipinoDonationNote": "CupCallをご支援いただき、ありがとうございます。",
   "@filipinoDonationNote": {
     "description": "Personal note shown only in the Taglish locale, above the donation cards."
   },
@@ -190,7 +190,7 @@
   "@aLittleRecordOfWhatStayed": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:476"
   },
-  "aNewerFlickBuildIsOn": "PlayストアにFlickの新しいビルドが公開されています。",
+  "aNewerFlickBuildIsOn": "PlayストアにCupCallの新しいビルドが公開されています。",
   "@aNewerFlickBuildIsOn": {
     "description": "lib/features/menu/screens/menu_screen.dart:1234"
   },
@@ -238,7 +238,7 @@
   "@about": {
     "description": "lib/features/artists/screens/artist_detail_screen.dart:654"
   },
-  "aboutFlickPlayer": "Flick Playerについて",
+  "aboutFlickPlayer": "CupCall Playerについて",
   "@aboutFlickPlayer": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:419"
   },
@@ -787,7 +787,7 @@
   "@allWordsStamped": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:1392"
   },
-  "allowFlickToRunWithoutAggressive": "Flickが、バックグラウンドでの動作制限が厳しくなりすぎないよう実行できるようにし、再スキャンやバックグラウンド機能が正常に動作し続けるようにする",
+  "allowFlickToRunWithoutAggressive": "CupCallが、バックグラウンドでの動作制限が厳しくなりすぎないよう実行できるようにし、再スキャンやバックグラウンド機能が正常に動作し続けるようにする",
   "@allowFlickToRunWithoutAggressive": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:1982"
   },
@@ -909,7 +909,7 @@
   "@appInfo": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:598"
   },
-  "appTitle": "Flick Player",
+  "appTitle": "CupCall Player",
   "@appTitle": {
     "description": "Application name. Used by MaterialApp.onGenerateTitle and shown in the Android task switcher."
   },
@@ -1158,9 +1158,9 @@
   "audioPathExplanationDsdNative": "ネイティブ DSD が現在の経路で送信されています。合格したチェックはソースから有線出力までのバイト一致を測定するものではありません。",
   "audioPathExplanationDsdDop": "DSD は DSD over PCM（DoP）として送信されています。合格したチェックはソースから有線出力までのバイト一致を測定するものではありません。",
   "audioPathExplanationDsdToPcm": "このルートでは DSD が PCM に変換されます。マルチチャンネルやデバイスの互換性のために必要になる場合があります。",
-  "audioPathExplanationFallback": "Flick はフォールバック出力経路を使用しています。理由は以下に示します。",
-  "audioPathExplanationManaged": "このルートは Android またはデバイスが管理しています。Flick は選択された設定を報告できますが、これらのチェックは USB ペイロードの健全性やソースから有線出力までのバイト一致を対象としていません。",
-  "audioPathExplanationAndroidShared": "このルートは Android が管理しています。Flick は選択された設定を説明できますが、USB ペイロードを観測したり、ソースから有線出力までのバイト一致を検証したりすることはできません。",
+  "audioPathExplanationFallback": "CupCall はフォールバック出力経路を使用しています。理由は以下に示します。",
+  "audioPathExplanationManaged": "このルートは Android またはデバイスが管理しています。CupCall は選択された設定を報告できますが、これらのチェックは USB ペイロードの健全性やソースから有線出力までのバイト一致を対象としていません。",
+  "audioPathExplanationAndroidShared": "このルートは Android が管理しています。CupCall は選択された設定を説明できますが、USB ペイロードを観測したり、ソースから有線出力までのバイト一致を検証したりすることはできません。",
   "audioPathExplanationNoDiagnostics": "利用可能な再生診断はまだありません。再生を開始するとこの概要が更新されます。",
   "audioPathChecksPassed": "チェックに合格",
   "audioSignalPath": "オーディオ信号経路",
@@ -1844,7 +1844,7 @@
   "@cameraAccessIsNeededYouCan": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:146"
   },
-  "cameraAndPhotoLibraryAccessIs": "カメラおよび写真ライブラリへのアクセスは、リスニングのまとめポスター用のカスタム背景を作成する「Flick Replay」機能にのみ使用されます。写真は、ユーザーからの明示的なリクエストがあった場合にのみ使用され、すべてユーザーの端末内に保存されます。画像がアップロードされたり送信されたりすることは一切ありません。",
+  "cameraAndPhotoLibraryAccessIs": "カメラおよび写真ライブラリへのアクセスは、リスニングのまとめポスター用のカスタム背景を作成する「CupCall Replay」機能にのみ使用されます。写真は、ユーザーからの明示的なリクエストがあった場合にのみ使用され、すべてユーザーの端末内に保存されます。画像がアップロードされたり送信されたりすることは一切ありません。",
   "@cameraAndPhotoLibraryAccessIs": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:46"
   },
@@ -2067,7 +2067,7 @@
   "@cityBeats": {
     "description": "lib/models/song.dart:331"
   },
-  "claimedByFlick": "Flickが主張した",
+  "claimedByFlick": "CupCallが主張した",
   "@claimedByFlick": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:703"
   },
@@ -2482,7 +2482,7 @@
   "@couldNotOpenBrowser": {
     "description": "lib/features/settings/widgets/listenbrainz_settings_tile.dart:683"
   },
-  "couldNotOpenKoFiPlease": "Ko-fi を開くことができませんでした。もう一度お試しください。",
+  "couldNotOpenKoFiPlease": "Saweria を開くことができませんでした。もう一度お試しください。",
   "@couldNotOpenKoFiPlease": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:796"
   },
@@ -2630,7 +2630,7 @@
   "@dragAnywhereOnTheWaveform": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "dragEachFrequencyBandSlider": "各周波数帯域のスライダーをドラッグして、音色を調整してください。このEQの設定は、Flickの出力全体に適用されます。",
+  "dragEachFrequencyBandSlider": "各周波数帯域のスライダーをドラッグして、音色を調整してください。このEQの設定は、CupCallの出力全体に適用されます。",
   "@dragEachFrequencyBandSlider": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2681,7 +2681,7 @@
   "filters": "フィルター",
   "brightness": "明るさ",
   "contrast": "コントラスト",
-  "flickFetchesLyricsAutomaticallyWhen": "Flickでは、歌詞が利用可能な場合、自動的に取得されます。手動で貼り付けたり編集したりすることも可能です。",
+  "flickFetchesLyricsAutomaticallyWhen": "CupCallでは、歌詞が利用可能な場合、自動的に取得されます。手動で貼り付けたり編集したりすることも可能です。",
   "@flickFetchesLyricsAutomaticallyWhen": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -3042,7 +3042,7 @@
   "@theMiniPlayerSitsAbove": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "theSongsTabListsEvery": "「曲」タブには、Flickがスキャンしたすべてのトラックが一覧表示されます。スクロールして閲覧するか、検索バーを使ってタイトルやアーティストで絞り込んでください。",
+  "theSongsTabListsEvery": "「曲」タブには、CupCallがスキャンしたすべてのトラックが一覧表示されます。スクロールして閲覧するか、検索バーを使ってタイトルやアーティストで絞り込んでください。",
   "@theSongsTabListsEvery": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -3525,7 +3525,7 @@
   "@deepScanOn": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:1694"
   },
-  "defaultAndroidPlaybackEngineUsedBy": "現在、Flickで使用されているデフォルトのAndroid再生エンジン。",
+  "defaultAndroidPlaybackEngineUsedBy": "現在、CupCallで使用されているデフォルトのAndroid再生エンジン。",
   "@defaultAndroidPlaybackEngineUsedBy": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:761"
   },
@@ -3859,7 +3859,7 @@
   "@doubleTapToResetThisBand": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:1904"
   },
-  "downloadTheLatestApkFromFlick": "flick-player.site から最新の APK をダウンロードしてください",
+  "downloadTheLatestApkFromFlick": "GitHub から最新の APK をダウンロードしてください",
   "@downloadTheLatestApkFromFlick": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:145"
   },
@@ -4696,19 +4696,19 @@
   "@flick": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:547"
   },
-  "flickCanAttemptToPreferA": "Flickでは、上記の特定のコーデックを優先するように設定できますが、正常に動作するかどうかは、お使いのデバイス、ヘッドセット、およびAndroidのバージョンによって異なります。コーデックの強制設定には非公開のシステムAPIが使用されるため、ルート化されていないデバイスでは機能しない場合があります。",
+  "flickCanAttemptToPreferA": "CupCallでは、上記の特定のコーデックを優先するように設定できますが、正常に動作するかどうかは、お使いのデバイス、ヘッドセット、およびAndroidのバージョンによって異なります。コーデックの強制設定には非公開のシステムAPIが使用されるため、ルート化されていないデバイスでは機能しない場合があります。",
   "@flickCanAttemptToPreferA": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:604"
   },
-  "flickCanReceivePlaybackHandoffsFrom": "Flickは、Latch（Mossの別のアプリ）から再生の引き継ぎを受け取ることができます。再生インテントには、楽曲ファイルのパスやメタデータのみが含まれます。個人情報は一切交換されません。この連携は完全にローカルで行われます。",
+  "flickCanReceivePlaybackHandoffsFrom": "CupCallは、Latch（Mossの別のアプリ）から再生の引き継ぎを受け取ることができます。再生インテントには、楽曲ファイルのパスやメタデータのみが含まれます。個人情報は一切交換されません。この連携は完全にローカルで行われます。",
   "@flickCanReceivePlaybackHandoffsFrom": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:71"
   },
-  "flickChecksFlickPlayerSiteFor": "オンラインのときはいつでも、FlickがGitHub Releasesの更新情報を確認します",
+  "flickChecksFlickPlayerSiteFor": "オンラインのときはいつでも、CupCallがGitHub Releasesの更新情報を確認します",
   "@flickChecksFlickPlayerSiteFor": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:176"
   },
-  "flickIsBuiltAndMaintainedBy": "Flickは、予算ゼロのたった1人によって開発・運営されています。チームも、資金も、広告もありません。",
+  "flickIsBuiltAndMaintainedBy": "CupCallは、予算ゼロのたった1人によって開発・運営されています。チームも、資金も、広告もありません。",
   "@flickIsBuiltAndMaintainedBy": {
     "description": "lib/features/settings/screens/support_flick_screen.dart:138"
   },
@@ -4716,15 +4716,15 @@
   "@flickLogs": {
     "description": "lib/features/settings/screens/logs_screen.dart:110"
   },
-  "flickNoLongerHasPermissionToEditThisFile": "Flickには、このファイルを編集する権限がなくなりました。「設定」でそのフォルダを再度追加して編集権限を付与してから、もう一度お試しください。",
+  "flickNoLongerHasPermissionToEditThisFile": "CupCallには、このファイルを編集する権限がなくなりました。「設定」でそのフォルダを再度追加して編集権限を付与してから、もう一度お試しください。",
   "@flickNoLongerHasPermissionToEditThisFile": {
     "description": "lib/services/metadata_editor_service.dart: user-visible service error"
   },
-  "flickPlayer": "Flick Player",
+  "flickPlayer": "CupCall Player",
   "@flickPlayer": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:444"
   },
-  "flickPlayerDoesNotCollectStore": "Flick Playerはアカウントを必要とせず、個人情報、利用状況の分析データ、クラッシュレポート、広告識別子などを収集することはありません。また、お客様のデータを販売したり、ライブラリや再生履歴を当社のサーバーに送信したりすることもありません。オプションの連携機能では、有効にしたサービスに直接データが送信されます。詳細は以下のセクションをご覧ください。",
+  "flickPlayerDoesNotCollectStore": "CupCall Playerはアカウントを必要とせず、個人情報、利用状況の分析データ、クラッシュレポート、広告識別子などを収集することはありません。また、お客様のデータを販売したり、ライブラリや再生履歴を当社のサーバーに送信したりすることもありません。オプションの連携機能では、有効にしたサービスに直接データが送信されます。詳細は以下のセクションをご覧ください。",
   "@flickPlayerDoesNotCollectStore": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:36"
   },
@@ -4736,15 +4736,15 @@
   "@flickReplay": {
     "description": "lib/features/menu/screens/menu_screen.dart:1089"
   },
-  "flickScansForPlayStoreUpdates": "Flickは、オンラインになっているたびにPlayストアの更新を確認します",
+  "flickScansForPlayStoreUpdates": "CupCallは、オンラインになっているたびにPlayストアの更新を確認します",
   "@flickScansForPlayStoreUpdates": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:175"
   },
-  "flickWillAlwaysBeFreeDonations": "Flickは今後もずっと無料です。寄付のおかげで、有料化や定期購読なしにプロジェクトを継続できています。",
+  "flickWillAlwaysBeFreeDonations": "CupCallは今後もずっと無料です。寄付のおかげで、有料化や定期購読なしにプロジェクトを継続できています。",
   "@flickWillAlwaysBeFreeDonations": {
     "description": "lib/features/settings/screens/support_flick_screen.dart:145"
   },
-  "flickWillForceYourChosenCodec": "Flickは、接続時にユーザーが選択したコーデックを強制的に適用します",
+  "flickWillForceYourChosenCodec": "CupCallは、接続時にユーザーが選択したコーデックを強制的に適用します",
   "@flickWillForceYourChosenCodec": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:343"
   },
@@ -5013,7 +5013,7 @@
   "@geometry": {
     "description": "lib/features/settings/screens/orbit_settings_screen.dart:21"
   },
-  "getTheLatestApkFromFlick": "flick-player.site から最新の APK を入手してください",
+  "getTheLatestApkFromFlick": "GitHub から最新の APK を入手してください",
   "@getTheLatestApkFromFlick": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:639"
   },
@@ -5563,7 +5563,7 @@
   "@jumpBackIn": {
     "description": "lib/features/menu/screens/menu_screen.dart:1310"
   },
-  "jumpToTheFlickListingAnd": "「Flick」のリストページに移動し、そこから更新してください",
+  "jumpToTheFlickListingAnd": "「CupCall」のリストページに移動し、そこから更新してください",
   "@jumpToTheFlickListingAnd": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:632"
   },
@@ -5612,7 +5612,7 @@
   "@keepItGoingOpenTomorrowTo": {
     "description": "lib/features/milestone/widgets/streak_popup.dart:94"
   },
-  "keepListeningWithFlick": "Flickで引き続きお聴きください",
+  "keepListeningWithFlick": "CupCallで引き続きお聴きください",
   "@keepListeningWithFlick": {
     "description": "lib/features/recap/widgets/replay_poster.dart:195"
   },
@@ -5752,7 +5752,7 @@
       }
     }
   },
-  "koFi": "Ko-fi",
+  "koFi": "Saweria",
   "@koFi": {
     "description": "Ko-fi donation option label on the Support Flick screen."
   },
@@ -5966,7 +5966,7 @@
   "@letTheSystemDecideBestBattery": {
     "description": "lib/features/settings/screens/interface_settings_screen.dart:212"
   },
-  "letsFlickScanYourEntireLibrary": "Lets Flick を使えば、一部のデバイスではシステムのメディアインデックスから非表示にされている DSD/DSF/WavPack ファイルを含め、ライブラリ全体を直接スキャンできます。",
+  "letsFlickScanYourEntireLibrary": "Lets CupCall を使えば、一部のデバイスではシステムのメディアインデックスから非表示にされている DSD/DSF/WavPack ファイルを含め、ライブラリ全体を直接スキャンできます。",
   "@letsFlickScanYourEntireLibrary": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2057"
   },
@@ -6127,7 +6127,7 @@
   "@listeningHours": {
     "description": "lib/features/milestone/screens/milestones_screen.dart:377"
   },
-  "listeningToByOnFlick": "Flickで{arg2}が投稿した{arg1}を聴いています",
+  "listeningToByOnFlick": "CupCallで{arg2}が投稿した{arg1}を聴いています",
   "@listeningToByOnFlick": {
     "description": "lib/features/player/widgets/share/share_bottom_sheet.dart:134",
     "placeholders": {
@@ -6233,7 +6233,7 @@
   "@look": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:520"
   },
-  "lookingForTheLatestFlickRelease": "今すぐ最新のFlickのリリースを探しています",
+  "lookingForTheLatestFlickRelease": "今すぐ最新のCupCallのリリースを探しています",
   "@lookingForTheLatestFlickRelease": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:136"
   },
@@ -6568,7 +6568,7 @@
   "addArtistNameException": "アーティスト名を追加",
   "artistNameExceptionHint": "例：Tyler, The Creator",
   "noArtistNameExceptions": "例外はありません",
-  "multiArtistLibraryOnly": "これらの設定は Flick がライブラリをグループ化する方法だけを変更します。オーディオファイルは変更されません。",
+  "multiArtistLibraryOnly": "これらの設定は CupCall がライブラリをグループ化する方法だけを変更します。オーディオファイルは変更されません。",
   "resetMultiArtistSettings": "デフォルトにリセット",
   "resetMultiArtistSettingsSubtitle": "セミコロンによるグループ化を復元し、カスタム区切り文字と例外をクリアします。",
   "resetMultiArtistSettingsMessage": "これはアーティストのグループ化設定だけをリセットします。ライブラリとオーディオファイルは変更されません。",
@@ -6930,7 +6930,7 @@
   "@nativeDsdExperimentalMayBeBuggy": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1643"
   },
-  "nativeFlickPresetFormat": "Native Flickのプリセット形式",
+  "nativeFlickPresetFormat": "Native CupCallのプリセット形式",
   "@nativeFlickPresetFormat": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:661"
   },
@@ -7487,7 +7487,7 @@
   "@openSourceLicenses": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:660"
   },
-  "openThePlayStoreToInstall": "Playストアを開いて、Flickの最新ビルドをインストールしてください",
+  "openThePlayStoreToInstall": "Playストアを開いて、CupCallの最新ビルドをインストールしてください",
   "@openThePlayStoreToInstall": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:144"
   },
@@ -8363,7 +8363,7 @@
   "@reconnectToTheInternetToScan": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:614"
   },
-  "reconnectToWiFiOrMobile": "Wi-Fiまたはモバイルデータ通信に再接続して、Flickが再度スキャンできるようにしてください",
+  "reconnectToWiFiOrMobile": "Wi-Fiまたはモバイルデータ通信に再接続して、CupCallが再度スキャンできるようにしてください",
   "@reconnectToWiFiOrMobile": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:159"
   },
@@ -8792,7 +8792,7 @@
   "@restartYourDeviceToApplyOutput": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1000"
   },
-  "restartingFlick": "Flickの再起動",
+  "restartingFlick": "CupCallの再起動",
   "@restartingFlick": {
     "description": "lib/features/menu/screens/restarting_screen.dart:126"
   },
@@ -8980,7 +8980,7 @@
   "@saveConnect": {
     "description": "lib/features/settings/widgets/lastfm_settings_tile.dart:656"
   },
-  "saveCreatesAnLrcFileIf": "「保存」を実行すると、`.lrc` ファイルが作成されます。一部の行にまだスタンプが付けられていない場合、Flick はその時刻を自動的に補完するため、ファイルは引き続き使用可能です。単語にスタンプがすべて付けられている行は、単語ごとのカラオケタイミング情報とともにエクスポートされます。",
+  "saveCreatesAnLrcFileIf": "「保存」を実行すると、`.lrc` ファイルが作成されます。一部の行にまだスタンプが付けられていない場合、CupCall はその時刻を自動的に補完するため、ファイルは引き続き使用可能です。単語にスタンプがすべて付けられている行は、単語ごとのカラオケタイミング情報とともにエクスポートされます。",
   "@saveCreatesAnLrcFileIf": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:2040"
   },
@@ -8992,7 +8992,7 @@
   "@saveCustomizeReplay": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:221"
   },
-  "saveInFlick": "Flickに保存",
+  "saveInFlick": "CupCallに保存",
   "@saveInFlick": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:503"
   },
@@ -10055,7 +10055,7 @@
   "smbCacheWriteFailed": "SMBのダウンロードを保存できませんでした。端末の空き容量を確認してから、もう一度お試しください。",
   "smbDownloadIncomplete": "SMBのダウンロードが完了しませんでした。接続を確認して、もう一度試してください。ファイルが一部しかダウンロードされていない場合は、再生されません。",
   "smbPathNotFound": "SMBフォルダまたはファイルが見つかりませんでした。サーバーのURLにあるフォルダを確認するか、ライブラリを再度同期してください。",
-  "smbDecodeFailed": "SMBファイルはダウンロードされましたが、再生を開始できませんでした。同じファイルをローカルのFlickで試してみて、選択されているオーディオ出力を確認してください。",
+  "smbDecodeFailed": "SMBファイルはダウンロードされましたが、再生を開始できませんでした。同じファイルをローカルのCupCallで試してみて、選択されているオーディオ出力を確認してください。",
   "smbOperationFailed": "SMB 操作が失敗しました。再試行する前に、「接続テスト」を実行し、ログで SMB ステージ/コードを確認してください。",
   "smbAccessDenied": "アクセスが拒否されました。このアカウントがこの共有フォルダを読み取りできるかどうかを確認してください。",
   "@smbAccessDenied": {
@@ -10398,7 +10398,7 @@
   "@startupTab": {
     "description": "Settings row that chooses which tab opens when the app starts."
   },
-  "startupTabAutomaticDescription": "Flick の起動時にデフォルトのタブを使用します",
+  "startupTabAutomaticDescription": "CupCall の起動時にデフォルトのタブを使用します",
   "@startupTabAutomaticDescription": {
     "description": "Subtitle for automatic startup tab selection."
   },
@@ -10652,15 +10652,15 @@
   "@supportDevelopmentOnBuyMeACoffee": {
     "description": "Buy Me a Coffee donation option subtitle on the Support Flick screen."
   },
-  "supportDevelopmentOnKoFi": "Ko-fiでの開発を支援する",
+  "supportDevelopmentOnKoFi": "Saweriaでの開発を支援する",
   "@supportDevelopmentOnKoFi": {
     "description": "lib/features/settings/screens/support_flick_screen.dart:213"
   },
-  "supportFlick": "Flickを応援しよう",
+  "supportFlick": "CupCallを応援しよう",
   "@supportFlick": {
     "description": "lib/features/menu/screens/menu_screen.dart:367"
   },
-  "supportFlickOnKoFi": "Ko-fiでFlickを応援しよう",
+  "supportFlickOnKoFi": "SaweriaでCupCallを応援しよう",
   "@supportFlickOnKoFi": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:775"
   },
@@ -10911,7 +10911,7 @@
   "@theTracksDominatingYourWeeklyAnd": {
     "description": "lib/features/menu/screens/menu_screen.dart:1750"
   },
-  "thisAppIsBuiltByA": "このアプリは、予算ゼロの個人開発者によって制作されました。高音質オーディオがお好きな方は、Ko-fiを通じて開発への支援をご検討ください。",
+  "thisAppIsBuiltByA": "このアプリは、予算ゼロの個人開発者によって制作されました。高音質オーディオがお好きな方は、Saweriaを通じて開発への支援をご検討ください。",
   "@thisAppIsBuiltByA": {
     "description": "lib/features/menu/screens/menu_screen.dart:313"
   },
@@ -11491,7 +11491,7 @@
   "@updateNoticeHidden": {
     "description": "lib/features/menu/screens/menu_screen.dart:1269"
   },
-  "aNewerFlickBuildOnGithub": "GitHubで、Flickの新しいビルドが公開されています。",
+  "aNewerFlickBuildOnGithub": "GitHubで、CupCallの新しいビルドが公開されています。",
   "@aNewerFlickBuildOnGithub": {
     "description": "GitHub update banner for stable releases."
   },
@@ -11523,7 +11523,7 @@
   "@updateChannelStable": {
     "description": "Update channel option for stable releases only."
   },
-  "updateChannelStableSubtitle": "完全にリリース済みのFlickビルドのみを提供してください。",
+  "updateChannelStableSubtitle": "完全にリリース済みのCupCallビルドのみを提供してください。",
   "@updateChannelStableSubtitle": {
     "description": "Explains the stable update channel."
   },
@@ -11700,7 +11700,7 @@
   "@useExistingFile": {
     "description": "lib/features/player/widgets/inline_lyrics_panel.dart:214"
   },
-  "useExistingFileInTheLyrics": "- 歌詞パネルの「既存のファイルを使用」を選択すると、`.lrc`、`.txt`、または`.xml` ファイルがリンクされます。\n- 一部の行にタイムスタンプが設定されていない場合、Flick はそのタイムスタンプを自動的に入力します。\n- 保存操作を行うと、可能な場合は曲の横に書き込まれます。そうでない場合は、Flick がリンクされたコピーを保存します。",
+  "useExistingFileInTheLyrics": "- 歌詞パネルの「既存のファイルを使用」を選択すると、`.lrc`、`.txt`、または`.xml` ファイルがリンクされます。\n- 一部の行にタイムスタンプが設定されていない場合、CupCall はそのタイムスタンプを自動的に入力します。\n- 保存操作を行うと、可能な場合は曲の横に書き込まれます。そうでない場合は、CupCall がリンクされたコピーを保存します。",
   "@useExistingFileInTheLyrics": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:712"
   },
@@ -11849,11 +11849,11 @@
     "description": "lib/features/settings/screens/bottom_bar_settings_screen.dart:36"
   },
   "visualizerAlbumColorsDescription": "アルバムのジャケットの色に合わせてください。色が不明な場合はモノクロにしてください。",
-  "visualizerAnimationsOffApp": "Flickではアニメーションがオフになっています。「設定」→「インターフェース」→「アニメーション」でオンにすると、ビジュアライザーにアニメーションが表示されます。",
+  "visualizerAnimationsOffApp": "CupCallではアニメーションがオフになっています。「設定」→「インターフェース」→「アニメーション」でオンにすると、ビジュアライザーにアニメーションが表示されます。",
   "visualizerAnimationsOffSystem": "Androidのアクセシビリティ設定で「アニメーションを非表示」がオンになっています。アニメーションを再びオンにするまで、ビジュアライザーは静止したままになります。",
   "visualizerAnimationsOffTitle": "ビジュアライザーが一時停止しています",
   "visualizerUnavailableBitPerfectTitle": "ビットパーフェクトモードではビジュアライザーが利用できません",
-  "visualizerUnavailableBitPerfectBody": "ビットパーフェクトでは、元のオーディオがDACに直接送信されるため、Flickが分析すべき処理済みのストリームは存在しません。「High Quality Engine」に切り替えると、ライブビジュアライザーをご利用いただけます。",
+  "visualizerUnavailableBitPerfectBody": "ビットパーフェクトでは、元のオーディオがDACに直接送信されるため、CupCallが分析すべき処理済みのストリームは存在しません。「High Quality Engine」に切り替えると、ライブビジュアライザーをご利用いただけます。",
   "visualizerSwitchToHighQuality": "高品質エンジンに切り替える",
   "visualizerKeepBitPerfect": "ビット単位で正確に保持する",
   "visualizerSourceLiveFft": "出典：Live FFT (Rust)",
@@ -11862,7 +11862,7 @@
   "visualizerSourceUnavailable": "出典：不明",
   "visualizerSourceDsdUnavailable": "出典：DSDについては不明",
   "visualizerStandardMicTitle": "マイクの許可が必要です",
-  "visualizerStandardMicBody": "Androidのビジュアライザーは、スタンダード・エンジンの出力ミックスを読み取ります。Flickはオーディオを録音・保存しません。ハイクオリティ・エンジンはFlick独自のFFTを使用するため、この権限は必要ありません。",
+  "visualizerStandardMicBody": "Androidのビジュアライザーは、スタンダード・エンジンの出力ミックスを読み取ります。CupCallはオーディオを録音・保存しません。ハイクオリティ・エンジンはCupCall独自のFFTを使用するため、この権限は必要ありません。",
   "visualizerUnavailableDsdTitle": "DSDではビジュアライザーが利用できません",
   "visualizerUnavailableDsdBody": "ネイティブおよびDoP形式のDSDはDACに直接送信されるため、解析対象となるPCMストリームは存在しません。PCMトラックの場合、ビジュアライザーが表示されます。",
   "visualizerPermissionDenied": "マイクのアクセス許可が拒否されました。この許可がないと、AndroidのビジュアライザーはStandard Engineの出力を読み取ることができません。",
@@ -11891,11 +11891,11 @@
   "@volumeDipsWhileNotificationSoundsPlay": {
     "description": "lib/features/settings/screens/playback_display_settings_screen.dart:245"
   },
-  "volumeIsFixedWhileBitPerfect": "ビットパーフェクトパススルー中は、FlickではUSBハードウェアの音量調整機能が利用できないため、音量は固定されます。デバイスのコントロールを使用するか、ビットパーフェクトを無効にしてPCMを再生し、ソフトウェアで音量を調整してください。",
+  "volumeIsFixedWhileBitPerfect": "ビットパーフェクトパススルー中は、CupCallではUSBハードウェアの音量調整機能が利用できないため、音量は固定されます。デバイスのコントロールを使用するか、ビットパーフェクトを無効にしてPCMを再生し、ソフトウェアで音量を調整してください。",
   "@volumeIsFixedWhileBitPerfect": {
     "description": "lib/features/player/widgets/volume_bottom_sheet.dart:112"
   },
-  "volumeIsFixedWhileBitPerfect2": "ビットパーフェクトパススルー中は、FlickではUSBハードウェアの音量調整機能が利用できないため、音量は固定されます。デバイスのコントロールを使用するか、ビットパーフェクトを無効にしてPCMを再生し、ソフトウェアで音量を調整してください。",
+  "volumeIsFixedWhileBitPerfect2": "ビットパーフェクトパススルー中は、CupCallではUSBハードウェアの音量調整機能が利用できないため、音量は固定されます。デバイスのコントロールを使用するか、ビットパーフェクトを無効にしてPCMを再生し、ソフトウェアで音量を調整してください。",
   "@volumeIsFixedWhileBitPerfect2": {
     "description": "lib/widgets/uac2/uac2_volume_control.dart:236"
   },
@@ -11907,7 +11907,7 @@
   "@usbVolumeSafetyPaused": {
     "description": "Shown after a DAC control failure; Play retries a low verified hardware volume without requiring a slider gesture."
   },
-  "usbHardwareVolumeUnavailable": "Flick では、USB ハードウェアの音量調節機能は利用できません。ビットパーフェクトなパススルー中は、デバイスの物理的な操作ボタンを使用してください。ソフトウェアによる音量調節を行う場合は、ビットパーフェクト機能を無効にして PCM を再生してください。",
+  "usbHardwareVolumeUnavailable": "CupCall では、USB ハードウェアの音量調節機能は利用できません。ビットパーフェクトなパススルー中は、デバイスの物理的な操作ボタンを使用してください。ソフトウェアによる音量調節を行う場合は、ビットパーフェクト機能を無効にして PCM を再生してください。",
   "@usbHardwareVolumeUnavailable": {
     "description": "USB control capability notice, without claiming the DAC physically lacks volume controls or software gain is active."
   },
@@ -11999,7 +11999,7 @@
   "@welcomeBackLetSStartA": {
     "description": "lib/features/milestone/widgets/streak_popup.dart:93"
   },
-  "welcomeToFlick": "Flickへようこそ！",
+  "welcomeToFlick": "CupCallへようこそ！",
   "@welcomeToFlick": {
     "description": "lib/features/menu/screens/menu_screen.dart:305"
   },
@@ -12189,7 +12189,7 @@
   "@yesterday": {
     "description": "lib/data/repositories/recently_played_repository.dart:285"
   },
-  "youAlreadyHaveTheLatestFlick": "すでに最新のFlickがインストールされています",
+  "youAlreadyHaveTheLatestFlick": "すでに最新のCupCallがインストールされています",
   "@youAlreadyHaveTheLatestFlick": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:168"
   },
@@ -12257,7 +12257,7 @@
   "@yourListeningHistoryIsStillYours": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:249"
   },
-  "yourListensWillRemainOnListenbrainz": "ListenBrainzには再生履歴が残りますが、Flickからの送信は停止されます。",
+  "yourListensWillRemainOnListenbrainz": "ListenBrainzには再生履歴が残りますが、CupCallからの送信は停止されます。",
   "@yourListensWillRemainOnListenbrainz": {
     "description": "lib/features/settings/widgets/listenbrainz_settings_tile.dart:136"
   },
@@ -12285,7 +12285,7 @@
   "@yourMusicOnRepeat": {
     "description": "lib/features/recap/widgets/replay_poster.dart:108"
   },
-  "yourNewAudioEngineIsReady": "新しいオーディオエンジンが準備できました。Flickを再起動して適用してください。",
+  "yourNewAudioEngineIsReady": "新しいオーディオエンジンが準備できました。CupCallを再起動して適用してください。",
   "@yourNewAudioEngineIsReady": {
     "description": "lib/widgets/common/engine_restart_notice.dart:54"
   },
@@ -12301,7 +12301,7 @@
   "@yourPlaylists": {
     "description": "lib/features/menu/screens/menu_screen.dart:972"
   },
-  "yourScrobblingHistoryWillRemainOn": "スロボリングの履歴はLast.fmに残りますが、Flickからのスロボリング送信は停止されます。",
+  "yourScrobblingHistoryWillRemainOn": "スロボリングの履歴はLast.fmに残りますが、CupCallからのスロボリング送信は停止されます。",
   "@yourScrobblingHistoryWillRemainOn": {
     "description": "lib/features/settings/widgets/lastfm_settings_tile.dart:198"
   },
@@ -12597,7 +12597,7 @@
   "@integrationsPrivacySheetTitle": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsPrivacyIntro": "Flickにはアカウントもクラウド機能もありません。データは、ユーザーが接続したサービスにのみ送信されます。",
+  "integrationsPrivacyIntro": "CupCallにはアカウントもクラウド機能もありません。データは、ユーザーが接続したサービスにのみ送信されます。",
   "@integrationsPrivacyIntro": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12605,7 +12605,7 @@
   "@integrationsLastFmHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsLastFmBody": "スロボブルを行うと、Flickは曲名、アーティスト名、アルバム名、再生時間をLast.fmに送信します。ログインキーは、この端末に暗号化された状態で保存されます。",
+  "integrationsLastFmBody": "スロボブルを行うと、CupCallは曲名、アーティスト名、アルバム名、再生時間をLast.fmに送信します。ログインキーは、この端末に暗号化された状態で保存されます。",
   "@integrationsLastFmBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12613,7 +12613,7 @@
   "@integrationsListenBrainzHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsListenBrainzBody": "再生すると、Flickは同じ再生情報をListenBrainzに送信します。トークンはこの端末に暗号化された状態で保存されます。",
+  "integrationsListenBrainzBody": "再生すると、CupCallは同じ再生情報をListenBrainzに送信します。トークンはこの端末に暗号化された状態で保存されます。",
   "@integrationsListenBrainzBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12621,7 +12621,7 @@
   "@integrationsAppleMusicHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsAppleMusicBody": "Flickがアートワークやメタデータを検索する際、アルバム名、アーティスト名、曲名がAppleに送信されます。Appleアカウントやパスワードは使用されません。",
+  "integrationsAppleMusicBody": "CupCallがアートワークやメタデータを検索する際、アルバム名、アーティスト名、曲名がAppleに送信されます。Appleアカウントやパスワードは使用されません。",
   "@integrationsAppleMusicBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12629,7 +12629,7 @@
   "@integrationsDisconnectHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsDisconnectBody": "Flickは新しいデータの送信を停止します。過去のスクロブルは、サービス上で削除するまで残ります。",
+  "integrationsDisconnectBody": "CupCallは新しいデータの送信を停止します。過去のスクロブルは、サービス上で削除するまで残ります。",
   "@integrationsDisconnectBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12645,7 +12645,7 @@
   "@networkPrivacySheetTitle": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
-  "networkPrivacyIntro": "Flickは、ユーザーが追加したサーバーに直接接続します。Flickのサーバーを経由するデータは一切ありません。",
+  "networkPrivacyIntro": "CupCallは、ユーザーが追加したサーバーに直接接続します。CupCallのサーバーを経由するデータは一切ありません。",
   "@networkPrivacyIntro": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
@@ -12685,7 +12685,7 @@
   "@networkBackupHeading": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
-  "networkBackupBody": "Androidのバックアップや端末間データ移行の際、保存済みのログイン情報とFlickのデータベースはスキップされます。新しい端末でサーバーを再度追加してください。音楽データはサーバー上に残ります。",
+  "networkBackupBody": "Androidのバックアップや端末間データ移行の際、保存済みのログイン情報とCupCallのデータベースはスキップされます。新しい端末でサーバーを再度追加してください。音楽データはサーバー上に残ります。",
   "@networkBackupBody": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
@@ -12753,7 +12753,7 @@
   "@discordPresenceSetupHeading": {
     "description": "lib/features/settings/widgets/discord_presence_settings_tile.dart"
   },
-  "discordPresenceSetupBody": "1. DiscordのAndroidアプリをインストールし、このデバイスでサインインします。\n2. Flickで楽曲を再生します。\n3. Discordのリッチプレゼンスを有効にします。\n4. Discordのプロフィールを開いて確認します。再生を一時停止または停止すると、表示が消えます。\n\n利用できない状態が続く場合は、このビルドが Discord Social SDK なしでコンパイルされています。カスタムビルドには、discord_partner_sdk.aar（Social SDK 1.10.18247 以降。2026年11月時点での最新バージョンは 1.11.24259）と Discord アプリケーション ID が必要です。",
+  "discordPresenceSetupBody": "1. DiscordのAndroidアプリをインストールし、このデバイスでサインインします。\n2. CupCallで楽曲を再生します。\n3. Discordのリッチプレゼンスを有効にします。\n4. Discordのプロフィールを開いて確認します。再生を一時停止または停止すると、表示が消えます。\n\n利用できない状態が続く場合は、このビルドが Discord Social SDK なしでコンパイルされています。カスタムビルドには、discord_partner_sdk.aar（Social SDK 1.10.18247 以降。2026年11月時点での最新バージョンは 1.11.24259）と Discord アプリケーション ID が必要です。",
   "@discordPresenceSetupBody": {
     "description": "lib/features/settings/widgets/discord_presence_settings_tile.dart"
   },
@@ -12789,7 +12789,7 @@
   "@integrationsDiscordHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsDiscordBody": "再生中は、FlickがDiscordに現在の曲、アーティスト、アルバム、アルバムアート、およびリアルタイムの経過時間を送信します。アルバムアートがデバイス上にのみ保存されている場合、Flickは公開されているApple iTunes Search APIでアルバムを検索します。この機能をオンにするまでは、何も送信されません。",
+  "integrationsDiscordBody": "再生中は、CupCallがDiscordに現在の曲、アーティスト、アルバム、アルバムアート、およびリアルタイムの経過時間を送信します。アルバムアートがデバイス上にのみ保存されている場合、CupCallは公開されているApple iTunes Search APIでアルバムを検索します。この機能をオンにするまでは、何も送信されません。",
   "@integrationsDiscordBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12809,7 +12809,7 @@
   "@networkIntegrations": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart"
   },
-  "networkIntegrationsBody": "オプションの連携機能により、有効にしたサービス（Last.fm、ListenBrainz、Tidal、Subsonic/Jellyfin/Emby/WebDAV/UPnP/DLNA/SMB サーバー、LRCLib 歌詞、Discord Rich Presence、およびキャスト受信機）にデータを直接送信します。 これらのサービスには、機能に必要なリクエストデータに加え、IPアドレスやリクエスト時刻などの標準的な技術データが送信されます。Flickは、ユーザーのライブラリや再生データを受け取るサーバーを運営していません。",
+  "networkIntegrationsBody": "オプションの連携機能により、有効にしたサービス（Last.fm、ListenBrainz、Tidal、Subsonic/Jellyfin/Emby/WebDAV/UPnP/DLNA/SMB サーバー、LRCLib 歌詞、Discord Rich Presence、およびキャスト受信機）にデータを直接送信します。 これらのサービスには、機能に必要なリクエストデータに加え、IPアドレスやリクエスト時刻などの標準的な技術データが送信されます。CupCallは、ユーザーのライブラリや再生データを受け取るサーバーを運営していません。",
   "@networkIntegrationsBody": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart"
   },
@@ -12833,7 +12833,7 @@
   "@hearingSafetyTitle": {
     "description": "lib/widgets/uac2/hearing_safety_sheet.dart"
   },
-  "hearingSafetyBodyPercent": "Flickは、お客様の聴覚を保護するため、このデバイスの音量を{percent}％に設定しました。音量はいつでも上げることができます。",
+  "hearingSafetyBodyPercent": "CupCallは、お客様の聴覚を保護するため、このデバイスの音量を{percent}％に設定しました。音量はいつでも上げることができます。",
   "@hearingSafetyBodyPercent": {
     "description": "lib/widgets/uac2/hearing_safety_sheet.dart",
     "placeholders": {
@@ -12842,7 +12842,7 @@
       }
     }
   },
-  "hearingSafetyBodyPercentDb": "Flickは、お客様の聴覚を保護するため、このデバイスの音量を{percent}%（{db} dB）に設定しました。音量はいつでも上げることができます。",
+  "hearingSafetyBodyPercentDb": "CupCallは、お客様の聴覚を保護するため、このデバイスの音量を{percent}%（{db} dB）に設定しました。音量はいつでも上げることができます。",
   "@hearingSafetyBodyPercentDb": {
     "description": "lib/widgets/uac2/hearing_safety_sheet.dart",
     "placeholders": {
@@ -12862,7 +12862,7 @@
   "@usbDacCompatibility": {
     "description": "App Info row and title of the USB DAC compatibility page."
   },
-  "usbDacCompatibilitySubtitle": "ユーザーが Flick でテストした DAC を確認",
+  "usbDacCompatibilitySubtitle": "ユーザーが CupCall でテストした DAC を確認",
   "usbDacCompatibilityScope": "Discord と GitHub からのコミュニティ報告です。結果はデバイス、ファームウェア、再生モードによって異なる場合があります。リストにない DAC も動作する可能性があります。",
   "usbDacCompatibilityReportedWorking": "動作報告あり",
   "usbDacCompatibilityReportedOn": "{devices} での報告",
@@ -12889,7 +12889,7 @@
       }
     }
   },
-  "usbDacCompatibilityReportDetails": "結果を報告するときは、DAC のモデル、お使いのデバイスと Android のバージョン、Flick のバージョン、再生モード（PCM、DoP、ネイティブ DSD）、および起きたことを含めてください。",
+  "usbDacCompatibilityReportDetails": "結果を報告するときは、DAC のモデル、お使いのデバイスと Android のバージョン、CupCall のバージョン、再生モード（PCM、DoP、ネイティブ DSD）、および起きたことを含めてください。",
   "usbDacCompatibilityShareResult": "結果を共有",
   "usbDacCompatibilityMyDacWorks": "DAC は動作する",
   "usbDacCompatibilityMyDacDoesNotWork": "DAC が動作しない",
@@ -12905,7 +12905,7 @@
       }
     }
   },
-  "experimentalDsdBody": "Flick は {rate} ソースをデコードできますが、この解像度での再生は対応ハードウェアでまだ検証されていません。",
+  "experimentalDsdBody": "CupCall は {rate} ソースをデコードできますが、この解像度での再生は対応ハードウェアでまだ検証されていません。",
   "@experimentalDsdBody": {
     "description": "Explains that the source decodes but hardware playback is unverified.",
     "placeholders": {
@@ -12992,8 +12992,8 @@
   "tvListeningRefresh": "更新",
   "tvListeningCopy": "コピー",
   "tvListeningCopied": "コピーしました",
-  "tvListeningStartHint": "レシーバーを開始すると Flick の再生は一時停止します。",
-  "tvListeningUnsupported": "TV リスニングには Android 搭載の最近の Flick ビルドが必要です。",
+  "tvListeningStartHint": "レシーバーを開始すると CupCall の再生は一時停止します。",
+  "tvListeningUnsupported": "TV リスニングには Android 搭載の最近の CupCall ビルドが必要です。",
   "tvListeningStartFailed": "TV リスニングを開始できませんでした。有線出力を確認して再試行してください。",
   "tvListeningStopAppRouter": "TV リスニングを開始する前にアプリルーターを停止してください。",
   "appRouterStopTvListening": "アプリルーターを開始する前に TV リスニングを停止してください。",
@@ -13018,7 +13018,7 @@
   "progressiveSweepDescription": "歌われるにつれて、単語ごとに柔らかいハイライトが流れます。",
   "smoothWordByWord": "スムーズな単語ごと表示",
   "smoothWordByWordDescription": "歌われるにつれて、単語ごとに滑らかにハイライトされます。",
-  "flickInsights": "Flick インサイト",
+  "flickInsights": "CupCall インサイト",
   "flickInsightsSubtitle": "分かりやすいオーディオ解説をオフラインで利用できます。",
   "insightsIntro": "よくあるオーディオの疑問を、根拠に基づいて短く解説します。ここにある内容はすべてオフラインで動作し、スコアも中断もありません。自分の耳で判断するためのヒントとしてお使いください。",
   "insightShortAnswer": "短い答え",
@@ -13037,9 +13037,9 @@
   "insightHiResEvidence": "この用語はサンプルレートとビット深度を基準に定義されます（一般に 44.1 kHz または 16 ビットを超えるもの）。試聴研究では、リスナーや素材を問わず一貫した聴感上の優位性は示されていません。聞こえる差は帯域幅と同じくらい、異なるマスターやレベルの一致に起因する場合があります。",
   "insightBitPerfectTitle": "ビットパーフェクト再生",
   "insightBitPerfectShort": "ビットパーフェクトモードは、リサンプリング、ミキシング、音量変更を行わずにデコード済みのソースサンプルをオーディオ経路に届けるよう要求します。チェックの合格は設定された経路を説明するものであり、外部 DAC が実際に受け取る内容を証明するものではありません。",
-  "insightBitPerfectHow": "Flick の経路チェックは、アクティブなルート、フォーマットとクロックロック、ペイロードの健全性、伝送の連続性を対象としています。Flick はソースから有線出力までのバイト一致をエンドツーエンドで測定せず、外部 DAC での受信やアナログ出力をこれらのチェックで確認するものでもありません。",
+  "insightBitPerfectHow": "CupCall の経路チェックは、アクティブなルート、フォーマットとクロックロック、ペイロードの健全性、伝送の連続性を対象としています。CupCall はソースから有線出力までのバイト一致をエンドツーエンドで測定せず、外部 DAC での受信やアナログ出力をこれらのチェックで確認するものでもありません。",
   "insightBitPerfectPractice": "EQ をバイパスした対応 USB DAC など、経路をシンプルで未処理に保ちたい場合はビットパーフェクトモードを使用してください。チェックが未完了だったりフォールバックが報告されたりした場合、概要は観測された内容を示し、ビットパーフェクトでないすべての経路を失敗として扱うわけではありません。DSP や音量機能も、必要に応じて役立ちます。",
-  "insightBitPerfectEvidence": "USB Audio Class 2.0 などの標準は伝送とクロックの動作を定義しており、診断は設定とストリームの健全性を報告できます。ファイルから外部デバイスまでのすべてのビットを確認するにはデバイス自体での測定が必要であり、Flick はそれを主張していません。",
+  "insightBitPerfectEvidence": "USB Audio Class 2.0 などの標準は伝送とクロックの動作を定義しており、診断は設定とストリームの健全性を報告できます。ファイルから外部デバイスまでのすべてのビットを確認するにはデバイス自体での測定が必要であり、CupCall はそれを主張していません。",
   "insightSampleRatesTitle": "サンプルレート",
   "insightSampleRatesShort": "より高いサンプルレートはより高い周波数を記録・再生できますが、44.1 kHz でも人間の聴覚の通常の範囲はカバーされています。レートが高いからといって、ファイルや設定の音が自動的に良くなるわけではありません。",
   "insightSampleRatesHow": "ナイキスト・シャノンの定理によれば、帯域制限された信号はその最高周波数の 2 倍を超えるレートでサンプリングすれば再構成できます。実際には、コンバーターは帯域の上端付近にフィルターを必要とし、96 kHz や 192 kHz に上げるとフィルターの余裕が増えるのであって、それ自体が聴こえる内容を増やすわけではありません。",
@@ -13068,7 +13068,7 @@
   "insightDsdTitle": "DSD と PCM",
   "insightDsdShort": "DSD と PCM はデジタルオーディオを表現する 2 つの方法です。どちらのフォーマットもより良い音質を保証するものではなく、録音、マスタリング、再生チェーンがフォーマット名よりも重要です。",
   "insightDsdHow": "PCM は測定されたサンプル値を固定のサンプルレートとビット深度で記録します。DSD は非常に高速な 1 ビットのシグマデルタ変調を使用し、量子化ノイズを超音波帯域に寄せます。DSD64 の基本サンプルレートは多くの PCM リリースより低く、より高い DSD レートは帯域幅とデータサイズを増やします。",
-  "insightDsdPractice": "Flick は対応する USB DAC にネイティブ DSD を送信でき、デバイスが DSD over PCM に対応している場合は DoP も使用できます。一部の経路では PCM への変換が必要です。デバイスが問題なく扱える経路を使い、マスタリングが同等なら同じマスターの DSD 版が異なって聞こえると決めつけないでください。",
+  "insightDsdPractice": "CupCall は対応する USB DAC にネイティブ DSD を送信でき、デバイスが DSD over PCM に対応している場合は DoP も使用できます。一部の経路では PCM への変換が必要です。デバイスが問題なく扱える経路を使い、マスタリングが同等なら同じマスターの DSD 版が異なって聞こえると決めつけないでください。",
   "insightDsdEvidence": "フォーマットとそのノイズシェーピングの動作は数学的に文書化されています。比較ではマスター、変換、フィルターを考慮する必要があります。すべての DAC が DSD をネイティブに扱うわけではなく、DSD から PCM への変換は欠陥ではなく通常の互換性対応です。",
   "insightLoudnessTitle": "ラウドネスの偏り",
   "insightLoudnessShort": "最初は大きい音の方がよく聞こえるのが普通で、2 つの録音がそれ以外は似ていても同じです。ラウドネスを揃えることが、比較を公平にし聴力を守る最も簡単な方法です。",
@@ -13077,7 +13077,7 @@
   "insightLoudnessEvidence": "ラウドネス測定と正規化は ITU-R BS.1770 と EBU R128 で標準化されており、知覚ラウドネスと番組ラウドネスの測り方を定義しています。試聴研究はレベル差が好みを偏らせることを一貫して示しており、レベルの揃ったブラインド比較がオーディオ評価の標準的な手法です。",
   "listeningLab": "リスニングラボ",
   "labSubtitle": "デバイス内の音楽を使った制御された試聴実験を行い、公平な解説を読めます。",
-  "labIntro": "ライブラリから曲を選び、制御された違いを聞き分けてみましょう。Flick は 2 つのバージョンを同じ出力レートで準備し、同じサンプル位置で切り替えるため、比較の公平性を保ちます。",
+  "labIntro": "ライブラリから曲を選び、制御された違いを聞き分けてみましょう。CupCall は 2 つのバージョンを同じ出力レートで準備し、同じサンプル位置で切り替えるため、比較の公平性を保ちます。",
   "labFileA": "バージョン A",
   "labFileB": "バージョン B",
   "labStartSeconds": "開始時間（秒）",
@@ -13267,7 +13267,7 @@
   "excludedFolders": "除外するフォルダ",
   "excludedFoldersSubtitle": "自動検出でスキップするフォルダ",
   "excludedFolderPathUnavailable": "フォルダパスを解決できませんでした。別のフォルダを試してください。",
-  "scanIssueAutomaticPermission": "音楽を自動的に見つけるには、Flick にオーディオファイルへのアクセスが必要です。オーディオへのアクセスを許可してから再試行してください。",
+  "scanIssueAutomaticPermission": "音楽を自動的に見つけるには、CupCall にオーディオファイルへのアクセスが必要です。オーディオへのアクセスを許可してから再試行してください。",
   "batterySaver": "バッテリーセーバー",
   "batterySaverDescription": "バッテリーを節約するためにアニメーションと視覚効果を抑えます。オーディオ再生と出力品質は変わりません。",
   "batterySaverActiveStatus": "バッテリーセーバーが有効です",
@@ -13277,7 +13277,7 @@
   "batterySaverFollowSystem": "システム設定に従う",
   "batterySaverFollowSystemDescription": "Android のバッテリーセーバーがオンになったら自動的にオンにします",
   "batterySaverAlwaysOn": "常にオン",
-  "batterySaverAlwaysOnDescription": "Flick を開いている間は常にエフェクトを軽減します",
+  "batterySaverAlwaysOnDescription": "CupCall を開いている間は常にエフェクトを軽減します",
   "batterySaverOff": "オフ",
   "batterySaverOffDescription": "すべての視覚効果とアニメーションを保持します",
   "visualizerDisabledByBatterySaver": "バッテリーセーバーが有効な間、オーディオビジュアライザーはオフです。",

@@ -126,9 +126,9 @@ class LatestReleaseUpdates {
 
 class GitHubReleaseService {
   static const String releasesUri =
-      'https://api.github.com/repos/moss-apps/Flick/releases?per_page=100';
+      'https://api.github.com/repos/deltaryaOI/Flicker/releases?per_page=100';
   static const String _releaseTagUrl =
-      'https://github.com/moss-apps/Flick/releases/tag';
+      'https://github.com/deltaryaOI/Flicker/releases/tag';
 
   /// Picks the newest stable and pre-release builds newer than
   /// [currentVersion]. Releases without an attached APK are ignored.

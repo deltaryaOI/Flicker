@@ -12,7 +12,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appRouterTitle => '应用音频路由';
 
   @override
-  String get appRouterSubtitle => '实验性功能 · 通过 Flick 的 USB 输出播放其他应用的音频。';
+  String get appRouterSubtitle => '实验性功能 · 通过 CupCall 的 USB 输出播放其他应用的音频。';
 
   @override
   String get appRouterRoutingSection => '路由';
@@ -52,7 +52,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get appRouterCaptureExplanation =>
-      '只能路由所选应用允许 Android 采集的音频。音频到达 Flick 前可能已被 Android 混音或重采样。这不是经过验证的源到 DAC 位完美播放，延迟也不适合视频。';
+      '只能路由所选应用允许 Android 采集的音频。音频到达 CupCall 前可能已被 Android 混音或重采样。这不是经过验证的源到 DAC 位完美播放，延迟也不适合视频。';
 
   @override
   String get appRouterSource => '音乐应用';
@@ -103,14 +103,14 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get appRouterAfterStart =>
-      '然后打开音乐应用并在那里播放。Flick 将保持停止，直到你停止路由并手动在 Flick 中再次播放。';
+      '然后打开音乐应用并在那里播放。CupCall 将保持停止，直到你停止路由并手动在 CupCall 中再次播放。';
 
   @override
   String get appRouterHowItWorks => '路由如何工作';
 
   @override
   String get appRouterPermissions =>
-      'Android 将请求音频权限（标为麦克风）及采集授权。Flick 只采集播放音频，不使用麦克风。不保存音频，也不通过网络发送。';
+      'Android 将请求音频权限（标为麦克风）及采集授权。CupCall 只采集播放音频，不使用麦克风。不保存音频，也不通过网络发送。';
 
   @override
   String get appRouterPermissionDenied => '未授予音频采集或 USB 权限。';
@@ -125,7 +125,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appRouterCheckingPermissions => '正在检查音频和 USB 权限…';
 
   @override
-  String get appRouterPreparing => '正在停止 Flick 播放…';
+  String get appRouterPreparing => '正在停止 CupCall 播放…';
 
   @override
   String get appRouterConsent => '正在等待 Android 授权…';
@@ -162,7 +162,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get appRouterDiagnosticsHint =>
-      '复制设备、应用和音频流信息，不包含音频或曲目信息。上一会话仅在 Flick 进程运行期间保留。分享前请检查报告。';
+      '复制设备、应用和音频流信息，不包含音频或曲目信息。上一会话仅在 CupCall 进程运行期间保留。分享前请检查报告。';
 
   @override
   String get appRouterDiagnosticsEmpty => '开始路由会话以收集诊断信息。复制操作不会开始播放或采集。';
@@ -207,14 +207,14 @@ class AppLocalizationsZh extends AppLocalizations {
       '轻点屏幕或返回即可关闭，设备仍保持锁定。此页面不会在系统息屏显示中播放动画。';
 
   @override
-  String get lockScreenVisualizerNoTrack => '在 Flick 中播放歌曲以查看频谱。';
+  String get lockScreenVisualizerNoTrack => '在 CupCall 中播放歌曲以查看频谱。';
 
   @override
   String get lockScreenVisualizerPaused => '播放已暂停';
 
   @override
   String get lockScreenVisualizerOpenFailed =>
-      '无法打开。请保持 Flick 解锁，使用标准或 Flick 音频引擎 PCM，并按需允许麦克风权限。';
+      '无法打开。请保持 CupCall 解锁，使用标准或 CupCall 音频引擎 PCM，并按需允许麦克风权限。';
 
   @override
   String get lockScreenVisualizerSimulatedTitle => '模拟息屏显示（实验性）';
@@ -237,7 +237,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tourPlayer => '播放器和队列';
 
   @override
-  String get tourAppearance => '打造你的 Flick';
+  String get tourAppearance => '打造你的 CupCall';
 
   @override
   String get tourAudio => '音频和输出';
@@ -256,7 +256,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get tourAddBody =>
-      '选择一个音乐文件夹，Flick 只会扫描该文件夹。你可以取消选择，也可以不添加任何内容直接继续。音乐库准备好后，即可使用歌曲列表和播放器控件。';
+      '选择一个音乐文件夹，CupCall 只会扫描该文件夹。你可以取消选择，也可以不添加任何内容直接继续。音乐库准备好后，即可使用歌曲列表和播放器控件。';
 
   @override
   String get tourSearchBody =>
@@ -366,7 +366,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboardingStartListening => '开始聆听';
 
   @override
-  String get onboardingExplore => '探索 Flick';
+  String get onboardingExplore => '探索 CupCall';
 
   @override
   String get musicImportChooseFolder => '选择音乐文件夹';
@@ -376,7 +376,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get musicImportPrivacy =>
-      'Flick 可以通过 Android 媒体库自动查找音乐，也可以扫描你选择的文件夹。之后可在设置中管理来源。';
+      'CupCall 可以通过 Android 媒体库自动查找音乐，也可以扫描你选择的文件夹。之后可在设置中管理来源。';
 
   @override
   String get musicImportPicking => '请在系统选择器中选择文件夹。也可以取消，稍后再来。';
@@ -425,7 +425,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get filipinoDonationNote => '感谢你支持 Flick。';
+  String get filipinoDonationNote => '感谢你支持 CupCall。';
 
   @override
   String get playingLabel => '播放中';
@@ -437,7 +437,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get aLittleRecordOfWhatStayed => '记录下那些被你反复播放的旋律。';
 
   @override
-  String get aNewerFlickBuildIsOn => 'Play Store 上有更新的 Flick 版本。';
+  String get aNewerFlickBuildIsOn => 'Play Store 上有更新的 CupCall 版本。';
 
   @override
   String get aPlaylistWithThisNameAlready => '已存在同名播放列表';
@@ -474,7 +474,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get about => '关于';
 
   @override
-  String get aboutFlickPlayer => '关于 Flick Player';
+  String get aboutFlickPlayer => '关于 CupCall Player';
 
   @override
   String get aboutThisAlbum => '关于这张专辑';
@@ -847,7 +847,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get allowFlickToRunWithoutAggressive =>
-      '允许 Flick 不受严格后台限制运行，以保持重新扫描和后台功能正常';
+      '允许 CupCall 不受严格后台限制运行，以保持重新扫描和后台功能正常';
 
   @override
   String get allowed => '允许';
@@ -939,7 +939,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appInfo => '应用信息';
 
   @override
-  String get appTitle => 'Flick 音乐播放器';
+  String get appTitle => 'CupCall 音乐播放器';
 
   @override
   String get appearance => '外观';
@@ -1170,15 +1170,15 @@ class AppLocalizationsZh extends AppLocalizations {
       'DSD 已为此路径转换为 PCM。多声道或设备兼容性可能需要这样做。';
 
   @override
-  String get audioPathExplanationFallback => 'Flick 正在使用备用输出路径。下方详情说明了原因。';
+  String get audioPathExplanationFallback => 'CupCall 正在使用备用输出路径。下方详情说明了原因。';
 
   @override
   String get audioPathExplanationManaged =>
-      '此路径由 Android 或设备管理。Flick 可以报告所选配置，但这些检查不涵盖 USB 负载健康或源头到线缆的字节一致性。';
+      '此路径由 Android 或设备管理。CupCall 可以报告所选配置，但这些检查不涵盖 USB 负载健康或源头到线缆的字节一致性。';
 
   @override
   String get audioPathExplanationAndroidShared =>
-      '此路径由 Android 管理。Flick 可以描述所选配置，但无法观察 USB 负载，也无法验证源头到线缆的字节一致性。';
+      '此路径由 Android 管理。CupCall 可以描述所选配置，但无法观察 USB 负载，也无法验证源头到线缆的字节一致性。';
 
   @override
   String get audioPathExplanationNoDiagnostics =>
@@ -1497,7 +1497,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get bitPerfectDapInternalDisabledSoftware =>
-      '位完美（DAP 内部）已关闭——Flick 的处理已启用。';
+      '位完美（DAP 内部）已关闭——CupCall 的处理已启用。';
 
   @override
   String get bitPerfectDapInternalEnabledAll => '位完美（DAP 内部）已启用——已绕过受支持的处理。';
@@ -1677,7 +1677,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get bypassAllDspEqDynamicsCrossfade =>
-      '通过 DAP 原生内部路径发送受支持的音频，不应用 Flick 的 EQ、动态处理、交叉淡入淡出或变速处理。关闭后可使用这些工具。关闭位完美（USB DAC）也会停用此项。';
+      '通过 DAP 原生内部路径发送受支持的音频，不应用 CupCall 的 EQ、动态处理、交叉淡入淡出或变速处理。关闭后可使用这些工具。关闭位完美（USB DAC）也会停用此项。';
 
   @override
   String get byteInterleavedLrlrStream => '字节交错：LRLR 流';
@@ -1709,7 +1709,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get cameraAndPhotoLibraryAccessIs =>
-      '相机和照片库访问权限仅用于 Flick Replay 功能，为收听回顾海报创建自定义海报背景。照片仅在你明确请求时使用，并完全保留在你的设备上。不会上传或传输任何图像。';
+      '相机和照片库访问权限仅用于 CupCall Replay 功能，为收听回顾海报创建自定义海报背景。照片仅在你明确请求时使用，并完全保留在你的设备上。不会上传或传输任何图像。';
 
   @override
   String get cameraAndPhotos => '相机与照片';
@@ -1862,7 +1862,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get cityBeats => '城市节拍';
 
   @override
-  String get claimedByFlick => '已被 Flick 占用';
+  String get claimedByFlick => '已被 CupCall 占用';
 
   @override
   String get cleanStraightLineWithPrecisionScrubbing => '简洁直线，支持精细拖动定位。';
@@ -2162,7 +2162,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get couldNotOpenBrowser => '无法打开浏览器。';
 
   @override
-  String get couldNotOpenKoFiPlease => '无法打开 Ko-fi，请重试。';
+  String get couldNotOpenKoFiPlease => '无法打开 Saweria，请重试。';
 
   @override
   String get couldNotOpenLink => '无法打开链接';
@@ -2262,7 +2262,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get dragAnywhereOnTheWaveform => '在波形上任意位置拖动即可定位。波形反映音频随时间的响度变化。';
 
   @override
-  String get dragEachFrequencyBandSlider => '拖动各频段滑块塑造音色。均衡器会作用于 Flick 的全部输出。';
+  String get dragEachFrequencyBandSlider => '拖动各频段滑块塑造音色。均衡器会作用于 CupCall 的全部输出。';
 
   @override
   String get dragScrollHandle => '拖动滚动条';
@@ -2317,7 +2317,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get flickFetchesLyricsAutomaticallyWhen =>
-      'Flick 会在有歌词时自动获取。你也可以手动粘贴或编辑歌词。';
+      'CupCall 会在有歌词时自动获取。你也可以手动粘贴或编辑歌词。';
 
   @override
   String get folderPlayback => '文件夹播放';
@@ -2379,7 +2379,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get longPressTheNavBar => '长按导航栏，或打开「设置 → 底栏」，选择显示哪些标签页以及它们的顺序。';
 
   @override
-  String get longPressYourHomeScreen => '长按主屏幕 →「添加小组件」→ Flick，选择尺寸后拖到主屏幕上。';
+  String get longPressYourHomeScreen => '长按主屏幕 →「添加小组件」→ CupCall，选择尺寸后拖到主屏幕上。';
 
   @override
   String get manageScanFoldersTriggerRescans => '管理扫描文件夹、触发重新扫描，以及运行重复项清理。';
@@ -2599,7 +2599,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get theSongsTabListsEvery =>
-      '「歌曲」标签页会列出 Flick 扫描到的所有曲目。滚动浏览，或用搜索栏按标题、艺术家筛选。';
+      '「歌曲」标签页会列出 CupCall 扫描到的所有曲目。滚动浏览，或用搜索栏按标题、艺术家筛选。';
 
   @override
   String get theWidgetShowsCurrentTrack =>
@@ -2964,7 +2964,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get defaultAndroidPlaybackEngineUsedBy =>
-      'Flick 当前使用的默认 Android 播放引擎。';
+      'CupCall 当前使用的默认 Android 播放引擎。';
 
   @override
   String get defaultAndroidPlayerPlaysEverything =>
@@ -3209,7 +3209,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get doubleTapToResetThisBand => '双击重置此频段';
 
   @override
-  String get downloadTheLatestApkFromFlick => '从 flick-player.site 下载最新的 APK';
+  String get downloadTheLatestApkFromFlick => '从 GitHub 下载最新的 APK';
 
   @override
   String get downloadUpdate => '下载更新';
@@ -3785,53 +3785,53 @@ class AppLocalizationsZh extends AppLocalizations {
   String get flatResponse => '平直响应';
 
   @override
-  String get flick => 'Flick';
+  String get flick => 'CupCall';
 
   @override
   String get flickCanAttemptToPreferA =>
-      'Flick 可以尝试优先使用上方的指定编解码器，但能否成功取决于你的设备、耳机与 Android 版本。强制指定编解码器使用隐藏的系统 API，在未 root 的设备上可能无效。';
+      'CupCall 可以尝试优先使用上方的指定编解码器，但能否成功取决于你的设备、耳机与 Android 版本。强制指定编解码器使用隐藏的系统 API，在未 root 的设备上可能无效。';
 
   @override
   String get flickCanReceivePlaybackHandoffsFrom =>
-      'Flick 可以接收来自 Latch（另一款 Moss 应用）的播放接力。播放意图仅包含歌曲文件路径/元数据。不交换任何个人数据。该集成完全在本地进行。';
+      'CupCall 可以接收来自 Latch（另一款 Moss 应用）的播放接力。播放意图仅包含歌曲文件路径/元数据。不交换任何个人数据。该集成完全在本地进行。';
 
   @override
   String get flickChecksFlickPlayerSiteFor =>
-      '联网时 Flick 会通过 GitHub Releases 检查更新';
+      '联网时 CupCall 会通过 GitHub Releases 检查更新';
 
   @override
   String get flickIsBuiltAndMaintainedBy =>
-      'Flick 由一个人零预算开发与维护。没有团队，没有资金，没有广告。';
+      'CupCall 由一个人零预算开发与维护。没有团队，没有资金，没有广告。';
 
   @override
-  String get flickLogs => 'Flick 日志';
+  String get flickLogs => 'CupCall 日志';
 
   @override
   String get flickNoLongerHasPermissionToEditThisFile =>
-      'Flick 已没有编辑此文件的权限。请在设置中移除并重新添加该文件夹以授予编辑权限，然后重试。';
+      'CupCall 已没有编辑此文件的权限。请在设置中移除并重新添加该文件夹以授予编辑权限，然后重试。';
 
   @override
-  String get flickPlayer => 'Flick 音乐播放器';
+  String get flickPlayer => 'CupCall 音乐播放器';
 
   @override
   String get flickPlayerDoesNotCollectStore =>
-      'Flick Player 无需账号，不会收集个人信息、使用分析、崩溃报告或广告标识符。我们不会出售你的数据，也不会将你的音乐库或收听历史发送到我们的服务器。可选集成会将数据直接发送到你启用的服务；请参阅下文。';
+      'CupCall Player 无需账号，不会收集个人信息、使用分析、崩溃报告或广告标识符。我们不会出售你的数据，也不会将你的音乐库或收听历史发送到我们的服务器。可选集成会将数据直接发送到你启用的服务；请参阅下文。';
 
   @override
-  String get flickPreview => 'Flick 预览';
+  String get flickPreview => 'CupCall 预览';
 
   @override
-  String get flickReplay => 'Flick 回顾';
+  String get flickReplay => 'CupCall 回顾';
 
   @override
-  String get flickScansForPlayStoreUpdates => '联网时 Flick 会检查 Play Store 更新';
+  String get flickScansForPlayStoreUpdates => '联网时 CupCall 会检查 Play Store 更新';
 
   @override
   String get flickWillAlwaysBeFreeDonations =>
-      'Flick 永远免费。捐赠让项目得以延续，没有付费墙，也没有订阅。';
+      'CupCall 永远免费。捐赠让项目得以延续，没有付费墙，也没有订阅。';
 
   @override
-  String get flickWillForceYourChosenCodec => '连接时 Flick 将强制使用你选择的编解码器';
+  String get flickWillForceYourChosenCodec => '连接时 CupCall 将强制使用你选择的编解码器';
 
   @override
   String get flickplayer => 'FlickPlayer';
@@ -4018,7 +4018,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get geometry => '几何';
 
   @override
-  String get getTheLatestApkFromFlick => '从 flick-player.site 获取最新 APK';
+  String get getTheLatestApkFromFlick => '从 GitHub 获取最新 APK';
 
   @override
   String get getYourApiCredentials => '获取你的 API 凭据';
@@ -4155,10 +4155,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get highPass => '高通';
 
   @override
-  String get highQuality => 'Flick 音频引擎';
+  String get highQuality => 'CupCall 音频引擎';
 
   @override
-  String get highQualityEngine => 'Flick 音频引擎';
+  String get highQualityEngine => 'CupCall 音频引擎';
 
   @override
   String get highQualityWidelySupported => '高效，广泛支持';
@@ -4397,7 +4397,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get jumpBackIn => '继续收听';
 
   @override
-  String get jumpToTheFlickListingAnd => '前往 Flick 应用商店页面并在那里更新';
+  String get jumpToTheFlickListingAnd => '前往 CupCall 应用商店页面并在那里更新';
 
   @override
   String get jun => '6 月';
@@ -4432,7 +4432,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get keepItGoingOpenTomorrowTo => '保持下去，明天打开就能再添一天。';
 
   @override
-  String get keepListeningWithFlick => '继续用 Flick 听歌';
+  String get keepListeningWithFlick => '继续用 CupCall 听歌';
 
   @override
   String get keepMiniPlayerAndNavVisible => '保持迷你播放器与导航栏可见';
@@ -4505,7 +4505,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get koFi => 'Ko-fi';
+  String get koFi => 'Saweria';
 
   @override
   String get label => '标签';
@@ -4664,7 +4664,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get letsFlickScanYourEntireLibrary =>
-      '让 Flick 直接扫描你的整个音乐库，包括部分设备对系统媒体索引隐藏的 DSD/DSF/WavPack 文件';
+      '让 CupCall 直接扫描你的整个音乐库，包括部分设备对系统媒体索引隐藏的 DSD/DSF/WavPack 文件';
 
   @override
   String get level => '电平';
@@ -4773,7 +4773,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String listeningToByOnFlick(Object arg1, Object arg2) {
-    return '正在 Flick 上收听 $arg2 的 $arg1';
+    return '正在 CupCall 上收听 $arg2 的 $arg1';
   }
 
   @override
@@ -4846,7 +4846,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get look => '外观';
 
   @override
-  String get lookingForTheLatestFlickRelease => '正在检查最新的 Flick 版本';
+  String get lookingForTheLatestFlickRelease => '正在检查最新的 CupCall 版本';
 
   @override
   String get lookingForTheLatestPlayStore => '正在检查 Play Store 的最新更新';
@@ -5132,7 +5132,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get noArtistNameExceptions => '没有例外';
 
   @override
-  String get multiArtistLibraryOnly => '这些设置只会改变 Flick 对音乐库的分组方式。不会修改音频文件。';
+  String get multiArtistLibraryOnly => '这些设置只会改变 CupCall 对音乐库的分组方式。不会修改音频文件。';
 
   @override
   String get resetMultiArtistSettings => '恢复默认';
@@ -5374,7 +5374,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get nativeDsdExperimentalMayBeBuggy => '原生 DSD —— 实验性（可能不稳定）';
 
   @override
-  String get nativeFlickPresetFormat => 'Flick 原生预设格式';
+  String get nativeFlickPresetFormat => 'CupCall 原生预设格式';
 
   @override
   String get naturalEqualizerFeelResponsiveYetSmooth => '自然的均衡器手感——灵敏又顺滑';
@@ -5714,7 +5714,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get onboardingLibraryBody =>
-      '自动从设备媒体库查找音乐，\n或选择要让 Flick 扫描的文件夹。\n之后可在设置中更改。';
+      '自动从设备媒体库查找音乐，\n或选择要让 CupCall 扫描的文件夹。\n之后可在设置中更改。';
 
   @override
   String get onboardingLibraryTitle => '建立你的\n音乐库';
@@ -5784,7 +5784,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get openSourceLicenses => '开源许可证';
 
   @override
-  String get openThePlayStoreToInstall => '打开 Play Store 安装最新的 Flick 版本';
+  String get openThePlayStoreToInstall => '打开 Play Store 安装最新的 CupCall 版本';
 
   @override
   String get openedFromLocker => '从 Latch 打开';
@@ -6408,7 +6408,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get reconnectToTheInternetToScan => '重新连接网络以扫描更新';
 
   @override
-  String get reconnectToWiFiOrMobile => '重新连接 Wi-Fi 或移动数据，以便 Flick 再次扫描';
+  String get reconnectToWiFiOrMobile => '重新连接 Wi-Fi 或移动数据，以便 CupCall 再次扫描';
 
   @override
   String get reconnectionFailed => '重连失败';
@@ -6705,7 +6705,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get restartYourDeviceToApplyOutput => '重启设备以应用输出格式更改。';
 
   @override
-  String get restartingFlick => '正在重启 Flick';
+  String get restartingFlick => '正在重启 CupCall';
 
   @override
   String get restoreDefaultProgressBarSize => '将所选进度条样式恢复为默认大小。';
@@ -6840,7 +6840,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get saveCreatesAnLrcFileIf =>
-      '保存会生成 `.lrc` 文件。若部分行尚未标记时间，Flick 会自动补全时间，让文件仍可使用。所有词均已标记时间的行会按逐词卡拉 OK 时间轴导出。';
+      '保存会生成 `.lrc` 文件。若部分行尚未标记时间，CupCall 会自动补全时间，让文件仍可使用。所有词均已标记时间的行会按逐词卡拉 OK 时间轴导出。';
 
   @override
   String get saveCurrentAsPreset => '将当前设置存为预设';
@@ -6849,7 +6849,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get saveCustomizeReplay => '保存 / 自定义回顾';
 
   @override
-  String get saveInFlick => '保存到 Flick';
+  String get saveInFlick => '保存到 CupCall';
 
   @override
   String get saveLogs => '保存日志';
@@ -6933,7 +6933,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get scanAgain => '重新扫描';
 
   @override
-  String get scanIssuePermission => 'Flick 无法访问此文件夹。请重新授予访问权限或重新选择文件夹，然后重试。';
+  String get scanIssuePermission => 'CupCall 无法访问此文件夹。请重新授予访问权限或重新选择文件夹，然后重试。';
 
   @override
   String get scanIssueStorage => '存储不可用或已满。请重新连接存储、检查可用空间，然后重试。';
@@ -7628,7 +7628,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get smbDecodeFailed =>
-      'SMB 文件已下载，但无法开始播放。请在 Flick 中尝试播放同一本地文件，并检查所选音频输出。';
+      'SMB 文件已下载，但无法开始播放。请在 CupCall 中尝试播放同一本地文件，并检查所选音频输出。';
 
   @override
   String get smbOperationFailed =>
@@ -7849,7 +7849,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get startupTab => '启动标签页';
 
   @override
-  String get startupTabAutomaticDescription => 'Flick 启动时使用默认标签页';
+  String get startupTabAutomaticDescription => 'CupCall 启动时使用默认标签页';
 
   @override
   String get sortFilter => '排序与筛选';
@@ -8038,13 +8038,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get supportDevelopmentOnBuyMeACoffee => '在 Buy Me a Coffee 上支持开发';
 
   @override
-  String get supportDevelopmentOnKoFi => '在 Ko-fi 上支持开发';
+  String get supportDevelopmentOnKoFi => '在 Saweria 上支持开发';
 
   @override
-  String get supportFlick => '支持 Flick';
+  String get supportFlick => '支持 CupCall';
 
   @override
-  String get supportFlickOnKoFi => '在 Ko-fi 上支持 Flick';
+  String get supportFlickOnKoFi => '在 Saweria 上支持 CupCall';
 
   @override
   String get surfaceShading => '表面阴影';
@@ -8226,7 +8226,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get thisAppIsBuiltByA =>
-      '这款应用由一位独立开发者零预算打造。如果你热爱高保真音频，欢迎在 Ko-fi 上支持它的开发。';
+      '这款应用由一位独立开发者零预算打造。如果你热爱高保真音频，欢迎在 Saweria 上支持它的开发。';
 
   @override
   String get thisClearsYourCurrentDayStreak =>
@@ -8614,7 +8614,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get updateNoticeHidden => '已隐藏更新提示。';
 
   @override
-  String get aNewerFlickBuildOnGithub => 'GitHub 上有更新的 Flick 版本。';
+  String get aNewerFlickBuildOnGithub => 'GitHub 上有更新的 CupCall 版本。';
 
   @override
   String get betaUpdateAvailable => '有可用的 Beta 更新';
@@ -8638,7 +8638,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get updateChannelStable => '稳定版';
 
   @override
-  String get updateChannelStableSubtitle => '仅提供正式发布的 Flick 版本。';
+  String get updateChannelStableSubtitle => '仅提供正式发布的 CupCall 版本。';
 
   @override
   String get updateChannelBeta => '预发布版';
@@ -8766,7 +8766,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get useExistingFileInTheLyrics =>
-      '- 歌词面板里的「使用现有文件」可关联 `.lrc`、`.txt` 或 `.xml` 文件。\n- 若有未打点的行，Flick 会自动补上时间。\n- 保存时优先写在歌曲旁边，否则 Flick 会存一份链接副本。';
+      '- 歌词面板里的「使用现有文件」可关联 `.lrc`、`.txt` 或 `.xml` 文件。\n- 若有未打点的行，CupCall 会自动补上时间。\n- 保存时优先写在歌曲旁边，否则 CupCall 会存一份链接副本。';
 
   @override
   String get useFilesystemLevelScanningInsteadOf =>
@@ -8877,7 +8877,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get visualizerAnimationsOffApp =>
-      'Flick 中的动画已关闭。请在“设置 → 界面 → 动画”中开启，让可视化动起来。';
+      'CupCall 中的动画已关闭。请在“设置 → 界面 → 动画”中开启，让可视化动起来。';
 
   @override
   String get visualizerAnimationsOffSystem =>
@@ -8891,10 +8891,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get visualizerUnavailableBitPerfectBody =>
-      '位完美模式会在 USB 直通路径上绕过处理，因此没有可分析的处理后音频流。切换到 Flick 音频引擎即可使用实时可视化。';
+      '位完美模式会在 USB 直通路径上绕过处理，因此没有可分析的处理后音频流。切换到 CupCall 音频引擎即可使用实时可视化。';
 
   @override
-  String get visualizerSwitchToHighQuality => '切换到 Flick 音频引擎';
+  String get visualizerSwitchToHighQuality => '切换到 CupCall 音频引擎';
 
   @override
   String get visualizerKeepBitPerfect => '保留位完美';
@@ -8903,7 +8903,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get visualizerSourceLiveFft => '来源：实时 FFT（Rust）';
 
   @override
-  String get visualizerSourceRustBody => '根据 Flick 音频引擎的 PCM 流计算，无需麦克风权限。';
+  String get visualizerSourceRustBody => '根据 CupCall 音频引擎的 PCM 流计算，无需麦克风权限。';
 
   @override
   String get visualizerSourceLiveAndroid => '来源：实时（Android）';
@@ -8919,7 +8919,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get visualizerStandardMicBody =>
-      'Android 可视化器读取标准引擎的输出混音。Flick 不会录制或存储音频。Flick 音频引擎使用自带的 FFT，不需要此权限。';
+      'Android 可视化器读取标准引擎的输出混音。CupCall 不会录制或存储音频。CupCall 音频引擎使用自带的 FFT，不需要此权限。';
 
   @override
   String get visualizerUnavailableDsdTitle => 'DSD 无法使用可视化';
@@ -8973,11 +8973,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get volumeIsFixedWhileBitPerfect =>
-      'Flick 当前无法使用 USB 硬件音量，因此位完美直通时音量固定。请使用设备上的音量键，或关闭位完美并以 PCM 播放来使用软件音量。';
+      'CupCall 当前无法使用 USB 硬件音量，因此位完美直通时音量固定。请使用设备上的音量键，或关闭位完美并以 PCM 播放来使用软件音量。';
 
   @override
   String get volumeIsFixedWhileBitPerfect2 =>
-      'Flick 当前无法使用 USB 硬件音量，因此位完美直通时音量固定。请使用设备上的音量键，或关闭位完美并以 PCM 播放来使用软件音量。';
+      'CupCall 当前无法使用 USB 硬件音量，因此位完美直通时音量固定。请使用设备上的音量键，或关闭位完美并以 PCM 播放来使用软件音量。';
 
   @override
   String get directUsbFormatNotice =>
@@ -8989,7 +8989,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get usbHardwareVolumeUnavailable =>
-      'Flick 当前无法使用 USB 硬件音量。位完美直通时，请使用设备上的音量键。如需软件音量，请关闭位完美并以 PCM 播放。';
+      'CupCall 当前无法使用 USB 硬件音量。位完美直通时，请使用设备上的音量键。如需软件音量，请关闭位完美并以 PCM 播放。';
 
   @override
   String usbHardwareVolumeError(String reason) {
@@ -9047,7 +9047,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get welcomeBackLetSStartA => '欢迎回来，来开启连续收听吧。';
 
   @override
-  String get welcomeToFlick => '欢迎使用 Flick！';
+  String get welcomeToFlick => '欢迎使用 CupCall！';
 
   @override
   String get whatItShows => '显示内容';
@@ -9172,7 +9172,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get yesterday => '昨天';
 
   @override
-  String get youAlreadyHaveTheLatestFlick => '你已是最新的 Flick 版本';
+  String get youAlreadyHaveTheLatestFlick => '你已是最新的 CupCall 版本';
 
   @override
   String get youAlreadyHaveTheLatestPlay => '你已是最新的 Play Store 版本';
@@ -9225,7 +9225,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get yourListensWillRemainOnListenbrainz =>
-      '你的收听记录会保留在 ListenBrainz，但 Flick 将停止提交。';
+      '你的收听记录会保留在 ListenBrainz，但 CupCall 将停止提交。';
 
   @override
   String get yourLogsAreUploadedToDpaste =>
@@ -9247,7 +9247,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get yourMusicOnRepeat => '你的音乐，循环不息。';
 
   @override
-  String get yourNewAudioEngineIsReady => '新的音频引擎已就绪，重启 Flick 即可生效。';
+  String get yourNewAudioEngineIsReady => '新的音频引擎已就绪，重启 CupCall 即可生效。';
 
   @override
   String get yourNextFavoriteIsWaiting => '你的下一首心头好正在等你。';
@@ -9260,7 +9260,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get yourScrobblingHistoryWillRemainOn =>
-      '你的收听记录会保留在 Last.fm，但 Flick 将不再发送记录。';
+      '你的收听记录会保留在 Last.fm，但 CupCall 将不再发送记录。';
 
   @override
   String get yourSessionHistory => '你的收听记录';
@@ -9476,35 +9476,35 @@ class AppLocalizationsZh extends AppLocalizations {
   String get integrationsPrivacySheetTitle => '离开此设备的内容';
 
   @override
-  String get integrationsPrivacyIntro => 'Flick 没有账户或云端。数据只会发送到你连接的服务。';
+  String get integrationsPrivacyIntro => 'CupCall 没有账户或云端。数据只会发送到你连接的服务。';
 
   @override
   String get integrationsLastFmHeading => 'Last.fm';
 
   @override
   String get integrationsLastFmBody =>
-      '当你记录收听时，Flick 会将曲名、艺术家、专辑和播放时间发送到 Last.fm。你的登录密钥会加密保存在此手机上。';
+      '当你记录收听时，CupCall 会将曲名、艺术家、专辑和播放时间发送到 Last.fm。你的登录密钥会加密保存在此手机上。';
 
   @override
   String get integrationsListenBrainzHeading => 'ListenBrainz';
 
   @override
   String get integrationsListenBrainzBody =>
-      '当你收听时，Flick 会将相同的收听信息发送到 ListenBrainz。你的令牌会加密保存在此手机上。';
+      '当你收听时，CupCall 会将相同的收听信息发送到 ListenBrainz。你的令牌会加密保存在此手机上。';
 
   @override
   String get integrationsAppleMusicHeading => 'Apple Music 目录';
 
   @override
   String get integrationsAppleMusicBody =>
-      '当 Flick 查询封面或元数据时，会将专辑、艺术家和歌曲名称发送到 Apple。不会使用 Apple 账户或密码。';
+      '当 CupCall 查询封面或元数据时，会将专辑、艺术家和歌曲名称发送到 Apple。不会使用 Apple 账户或密码。';
 
   @override
   String get integrationsDisconnectHeading => '断开连接后';
 
   @override
   String get integrationsDisconnectBody =>
-      'Flick 会停止发送新数据。过去的收听记录会保留在该服务上，直到你在那里删除。';
+      'CupCall 会停止发送新数据。过去的收听记录会保留在该服务上，直到你在那里删除。';
 
   @override
   String get networkPrivacyNoteTitle => '连接方式';
@@ -9516,7 +9516,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get networkPrivacySheetTitle => '你的服务器，你的数据';
 
   @override
-  String get networkPrivacyIntro => 'Flick 直接连接你添加的服务器。数据不会经过 Flick 的服务器。';
+  String get networkPrivacyIntro => 'CupCall 直接连接你添加的服务器。数据不会经过 CupCall 的服务器。';
 
   @override
   String get networkCredentialsHeading => '登录';
@@ -9548,7 +9548,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get networkBackupBody =>
-      'Android 备份和手机间转移会跳过已保存的登录信息和 Flick 数据库。在新手机上重新添加服务器即可。音乐仍保留在服务器上。';
+      'Android 备份和手机间转移会跳过已保存的登录信息和 CupCall 数据库。在新手机上重新添加服务器即可。音乐仍保留在服务器上。';
 
   @override
   String get castPrivacyNoteTitle => '接收设备能看到什么';
@@ -9602,7 +9602,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get discordPresenceSetupBody =>
-      '1. 在此设备上安装并登录 Discord Android 应用。\n2. 在 Flick 中播放歌曲。\n3. 开启 Discord Rich Presence。\n4. 打开你的 Discord 个人资料查看。暂停或停止播放后会清除。\n\n如果仍未显示，此版本可能未包含 Discord Social SDK。自定义版本需要 discord_partner_sdk.aar（Social SDK 1.10.18247 或更高版本；最新版本为 2026 年 11 月的 1.11.24259）和 Discord Application ID。';
+      '1. 在此设备上安装并登录 Discord Android 应用。\n2. 在 CupCall 中播放歌曲。\n3. 开启 Discord Rich Presence。\n4. 打开你的 Discord 个人资料查看。暂停或停止播放后会清除。\n\n如果仍未显示，此版本可能未包含 Discord Social SDK。自定义版本需要 discord_partner_sdk.aar（Social SDK 1.10.18247 或更高版本；最新版本为 2026 年 11 月的 1.11.24259）和 Discord Application ID。';
 
   @override
   String get discordPresenceHowItWorksHeading => '工作原理';
@@ -9631,7 +9631,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get integrationsDiscordBody =>
-      '播放时，Flick 会将当前歌曲、艺人、专辑和专辑封面发送到 Discord，并显示实时计时。如果专辑封面只保存在你的设备上，Flick 会在公开的 Apple iTunes Search API 中查找该专辑。开启前不会发送任何内容。';
+      '播放时，CupCall 会将当前歌曲、艺人、专辑和专辑封面发送到 Discord，并显示实时计时。如果专辑封面只保存在你的设备上，CupCall 会在公开的 Apple iTunes Search API 中查找该专辑。开启前不会发送任何内容。';
 
   @override
   String get showOutlineBorders => '显示轮廓边框';
@@ -9647,7 +9647,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get networkIntegrationsBody =>
-      '可选集成会将数据直接发送到你启用的服务：Last.fm、ListenBrainz、你的 Subsonic/Jellyfin/Emby/WebDAV/UPnP/DLNA/SMB 服务器、LRCLib 歌词、Discord Rich Presence 和投屏接收端。这些服务会收到功能所需的数据，以及 IP 地址和请求时间等标准技术数据。Flick 不运营接收你的音乐库或收听历史的服务器。';
+      '可选集成会将数据直接发送到你启用的服务：Last.fm、ListenBrainz、你的 Subsonic/Jellyfin/Emby/WebDAV/UPnP/DLNA/SMB 服务器、LRCLib 歌词、Discord Rich Presence 和投屏接收端。这些服务会收到功能所需的数据，以及 IP 地址和请求时间等标准技术数据。CupCall 不运营接收你的音乐库或收听历史的服务器。';
 
   @override
   String get otherDevicePermissions => '其他设备权限';
@@ -9668,12 +9668,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String hearingSafetyBodyPercent(int percent) {
-    return '为保护你的听力，Flick 已将此设备的音量设为 $percent%。你可以随时调高。';
+    return '为保护你的听力，CupCall 已将此设备的音量设为 $percent%。你可以随时调高。';
   }
 
   @override
   String hearingSafetyBodyPercentDb(int percent, String db) {
-    return '为保护你的听力，Flick 已将音量设为 $percent%（$db dB）。你可以随时调高。';
+    return '为保护你的听力，CupCall 已将音量设为 $percent%（$db dB）。你可以随时调高。';
   }
 
   @override
@@ -9683,7 +9683,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get usbDacCompatibility => 'USB DAC 兼容性';
 
   @override
-  String get usbDacCompatibilitySubtitle => '查看用户用 Flick 测试过的 DAC';
+  String get usbDacCompatibilitySubtitle => '查看用户用 CupCall 测试过的 DAC';
 
   @override
   String get usbDacCompatibilityScope =>
@@ -9704,7 +9704,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get usbDacCompatibilityReportDetails =>
-      '提交报告时，请注明 DAC 型号、设备型号和 Android 版本、Flick 版本、播放模式（PCM、DoP 或原生 DSD）以及实际结果。';
+      '提交报告时，请注明 DAC 型号、设备型号和 Android 版本、CupCall 版本、播放模式（PCM、DoP 或原生 DSD）以及实际结果。';
 
   @override
   String get usbDacCompatibilityShareResult => '分享你的使用结果';
@@ -9728,7 +9728,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String experimentalDsdBody(String rate) {
-    return 'Flick 可以解码 $rate 音源，但此分辨率的播放尚未在兼容硬件上验证。';
+    return 'CupCall 可以解码 $rate 音源，但此分辨率的播放尚未在兼容硬件上验证。';
   }
 
   @override
@@ -9736,7 +9736,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String experimentalDsdOncePerResolution(String rate) {
-    return '此警告对 $rate 只显示一次。如果取消，下次播放 $rate 曲目时 Flick 会再次询问。';
+    return '此警告对 $rate 只显示一次。如果取消，下次播放 $rate 曲目时 CupCall 会再次询问。';
   }
 
   @override
@@ -9860,10 +9860,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tvListeningCopied => '已复制';
 
   @override
-  String get tvListeningStartHint => '接收器启动时，Flick 播放会暂停。';
+  String get tvListeningStartHint => '接收器启动时，CupCall 播放会暂停。';
 
   @override
-  String get tvListeningUnsupported => '电视收听需要较新的 Android 版 Flick。';
+  String get tvListeningUnsupported => '电视收听需要较新的 Android 版 CupCall。';
 
   @override
   String get tvListeningStartFailed => '无法启动电视收听。请检查有线输出后重试。';
@@ -9942,7 +9942,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get smoothWordByWordDescription => '每个词在演唱时平滑亮起。';
 
   @override
-  String get flickInsights => 'Flick 音频知识';
+  String get flickInsights => 'CupCall 音频知识';
 
   @override
   String get flickInsightsSubtitle => '用通俗语言解释音频问题，离线可用。';
@@ -10010,7 +10010,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get insightBitPerfectHow =>
-      'Flick 的路径检查涵盖当前音频路由、格式与时钟锁定、数据负载健康状况以及传输连续性。Flick 不端到端测量从源文件到线缆输出的同一性，这些检查也不能确认外部 DAC 是否收到数据或模拟输出的情况。';
+      'CupCall 的路径检查涵盖当前音频路由、格式与时钟锁定、数据负载健康状况以及传输连续性。CupCall 不端到端测量从源文件到线缆输出的同一性，这些检查也不能确认外部 DAC 是否收到数据或模拟输出的情况。';
 
   @override
   String get insightBitPerfectPractice =>
@@ -10018,7 +10018,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get insightBitPerfectEvidence =>
-      'USB Audio Class 2.0 等标准定义了传输和时钟行为，诊断信息可以报告配置和音频流健康状况。要确认从文件到外部设备的每一个位，需要在设备端本身进行测量，这并不是 Flick 所声称能够做到的。';
+      'USB Audio Class 2.0 等标准定义了传输和时钟行为，诊断信息可以报告配置和音频流健康状况。要确认从文件到外部设备的每一个位，需要在设备端本身进行测量，这并不是 CupCall 所声称能够做到的。';
 
   @override
   String get insightSampleRatesTitle => '采样率';
@@ -10128,7 +10128,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get insightDsdPractice =>
-      'Flick 可以把原生 DSD 直接传给受支持的 USB DAC，或在设备支持时使用 DoP（PCM 封装 DSD）；某些路径需要转换为 PCM。选择你的设备能够稳定处理的路径，也不要仅凭格式就认定同一母版的 DSD 版本会与 PCM 听起来不同。';
+      'CupCall 可以把原生 DSD 直接传给受支持的 USB DAC，或在设备支持时使用 DoP（PCM 封装 DSD）；某些路径需要转换为 PCM。选择你的设备能够稳定处理的路径，也不要仅凭格式就认定同一母版的 DSD 版本会与 PCM 听起来不同。';
 
   @override
   String get insightDsdEvidence =>
@@ -10161,7 +10161,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get labIntro =>
-      '从曲库中选择一首歌，仔细听辨一处受控的差异。Flick 会以相同的输出采样率准备两个版本，在相同的采样位置切换，并让比较保持中立。';
+      '从曲库中选择一首歌，仔细听辨一处受控的差异。CupCall 会以相同的输出采样率准备两个版本，在相同的采样位置切换，并让比较保持中立。';
 
   @override
   String get labFileA => '版本 A';
@@ -10507,7 +10507,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get scanIssueAutomaticPermission =>
-      'Flick 需要访问音频文件才能自动查找音乐。请允许音频访问后重试。';
+      'CupCall 需要访问音频文件才能自动查找音乐。请允许音频访问后重试。';
 
   @override
   String get batterySaver => '省电模式';
@@ -10537,7 +10537,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get batterySaverAlwaysOn => '始终开启';
 
   @override
-  String get batterySaverAlwaysOnDescription => 'Flick 打开时始终使用精简特效';
+  String get batterySaverAlwaysOnDescription => 'CupCall 打开时始终使用精简特效';
 
   @override
   String get batterySaverOff => '关闭';

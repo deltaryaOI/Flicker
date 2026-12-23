@@ -361,7 +361,7 @@ class _PreviewLivePlayerState extends State<_PreviewLivePlayer> {
                   overflow: TextOverflow.ellipsis,
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontWeight: FontWeight.w600,
                     color: Colors.white,
                     fontSize: compact ? 12 : 13,
@@ -639,7 +639,7 @@ class _PreviewLivePlayerState extends State<_PreviewLivePlayer> {
             overflow: TextOverflow.ellipsis,
             textAlign: align(alignment),
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: size.clamp(8.0, 34.0),
               fontWeight: weight,
               color: color,
@@ -734,7 +734,7 @@ class _PreviewLivePlayerState extends State<_PreviewLivePlayer> {
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: fontSize,
           color: Colors.white.withValues(alpha: 0.7),
         ),
@@ -752,7 +752,7 @@ class _PreviewLivePlayerState extends State<_PreviewLivePlayer> {
           song.fileType.toUpperCase(),
           maxLines: 1,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: fontSize,
             fontWeight: FontWeight.w600,
             color: Colors.white,
@@ -960,7 +960,7 @@ class _PlayerLayoutPreviewTileState extends State<PlayerLayoutPreviewTile> {
             title: Text(
               '${l10n.samplePreview} · ${orientation == PlayerLayoutOrientation.landscape ? l10n.landscape : l10n.portrait}',
               style: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 15,
               ),
             ),
@@ -1007,7 +1007,7 @@ class _PlayerLayoutPreviewTileState extends State<PlayerLayoutPreviewTile> {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 12,
                     fontWeight: FontWeight.w600,
                     color: Colors.white.withValues(alpha: 0.78),
@@ -1107,7 +1107,7 @@ class _PlayerLayoutPreviewTileState extends State<PlayerLayoutPreviewTile> {
                   '${l10n.samplePreview} · ${landscape ? l10n.landscape : l10n.portrait}',
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 11,
                     color: Colors.white.withValues(alpha: 0.6),
                   ),

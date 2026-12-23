@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flick/core/theme/flick_outline.dart';
 import 'package:flick/widgets/common/flick_snackbar.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -342,7 +343,7 @@ class _MenuScreenState extends ConsumerState<MenuScreen>
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      l10n.welcomeToFlick,
+                      'Dukung CupCall',
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
                         color: context.adaptiveTextPrimary,
                         fontWeight: FontWeight.w700,
@@ -350,7 +351,7 @@ class _MenuScreenState extends ConsumerState<MenuScreen>
                     ),
                     const SizedBox(height: AppConstants.spacingSm),
                     Text(
-                      l10n.thisAppIsBuiltByA,
+                      'Suka dengan CupCall? Dukung pengembangannya lewat Saweria.',
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                         color: context.adaptiveTextSecondary,
                         height: 1.4,
@@ -387,7 +388,7 @@ class _MenuScreenState extends ConsumerState<MenuScreen>
               onPressed: () {
                 try {
                   launchUrl(
-                    Uri.parse('https://ko-fi.com/ultraelectronica'),
+                    Uri.parse('https://saweria.co/deltarya93'),
                     mode: LaunchMode.externalApplication,
                   );
                 } catch (_) {}
@@ -406,7 +407,7 @@ class _MenuScreenState extends ConsumerState<MenuScreen>
                 backgroundColor: AppColors.glassBackgroundStrong,
               ),
               child: Text(
-                l10n.supportFlick,
+                'Dukung di Saweria',
                 style: Theme.of(context).textTheme.labelLarge?.copyWith(
                   color: context.adaptiveTextPrimary,
                 ),
@@ -1258,19 +1259,43 @@ class _MenuScreenState extends ConsumerState<MenuScreen>
       ),
       child: Row(
         children: [
+          Container(
+            width: 52,
+            height: 52,
+            padding: const EdgeInsets.all(9),
+            decoration: const BoxDecoration(
+              color: AppColors.accent,
+              shape: BoxShape.circle,
+            ),
+            child: SvgPicture.asset(
+              'assets/icons/flicklogo_svg.svg',
+              colorFilter: const ColorFilter.mode(
+                AppColors.background,
+                BlendMode.srcIn,
+              ),
+            ),
+          ),
+          const SizedBox(width: AppConstants.spacingSm),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
-                  _greetingForNow(context),
-                  style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+                const Text(
+                  'CupCall',
+                  style: TextStyle(
+                    fontFamily: 'Nunito',
+                    fontSize: 28,
                     fontWeight: FontWeight.w700,
-                    color: context.adaptiveTextPrimary,
-                    height: 0.94,
+                    color: AppColors.accent,
                   ),
                 ),
-                const SizedBox(height: AppConstants.spacingXs),
+                Text(
+                  _greetingForNow(context),
+                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                    color: context.adaptiveTextPrimary,
+                  ),
+                ),
+                const SizedBox(height: AppConstants.spacingXxs),
                 Text(
                   context.l10n.tracksLikedSongsPlaylists(songCount, favoriteCount, playlistCount),
                   style: Theme.of(context).textTheme.bodyMedium?.copyWith(
@@ -1491,15 +1516,6 @@ class _MenuScreenState extends ConsumerState<MenuScreen>
       }
     }
 
-    final featureTile = _HeroFeatureTile(
-      song: featuredSong,
-      eyebrow: hasNowPlaying
-          ? l10n.streamingFromQueue
-          : featuredSong != null
-          ? l10n.lastPick
-          : l10n.noPlaybackYet,
-    );
-
     final primaryButton = _HeroActionButton(
       label: primaryLabel,
       icon: hasNowPlaying ? LucideIcons.audioLines : LucideIcons.play,
@@ -1520,19 +1536,12 @@ class _MenuScreenState extends ConsumerState<MenuScreen>
             ),
           );
 
-    return _HeroCardWithBlobs(
-      dominantColor: _heroDominantColor,
-      featuredSong: featuredSong,
+    return _CupHero(
+      song: featuredSong,
       title: title,
-      scriptLabel: hasNowPlaying ? BaybayinLabel.nowPlaying : null,
       subtitle: subtitle,
-      featureTile: featureTile,
       primaryButton: primaryButton,
       secondaryButton: secondaryButton,
-      onColorNeeded: () => _updateHeroColor(
-        featuredSong?.albumArt,
-        featuredSong?.filePath,
-      ),
     );
   }
 
@@ -1593,25 +1602,23 @@ class _MenuScreenState extends ConsumerState<MenuScreen>
       ),
     ];
 
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final columns = constraints.maxWidth > 760 ? 4 : 2;
-        final spacing = AppConstants.spacingSm;
-        final width =
-            (constraints.maxWidth - (spacing * (columns - 1))) / columns;
-
-        return Wrap(
-          spacing: spacing,
-          runSpacing: spacing,
-          children: [
-            for (final card in cards)
-              SizedBox(
-                width: width,
-                child: _QuickAccessCard(item: card),
-              ),
+    return Container(
+      decoration: BoxDecoration(
+        color: AppColors.surface,
+        borderRadius: BorderRadius.circular(AppConstants.radiusLg),
+        border: Border.all(
+          color: context.flickOutlineColor(AppColors.glassBorder),
+        ),
+      ),
+      child: Column(
+        children: [
+          for (var i = 0; i < cards.length; i++) ...[
+            if (i > 0)
+              const Divider(height: 1, indent: 72, color: AppColors.glassBorder),
+            _QuickAccessCard(item: cards[i]),
           ],
-        );
-      },
+        ],
+      ),
     );
   }
 
@@ -2043,297 +2050,6 @@ List<Color> _heroGradientColors(Color? dominant) {
   return [darkened, darker, shifted];
 }
 
-class _HeroCardWithBlobs extends StatefulWidget {
-  final BaybayinLabel? scriptLabel;
-  final Color? dominantColor;
-  final Song? featuredSong;
-  final String title;
-  final String subtitle;
-  final Widget featureTile;
-  final Widget primaryButton;
-  final Widget? secondaryButton;
-  final VoidCallback onColorNeeded;
-
-  const _HeroCardWithBlobs({
-    this.scriptLabel,
-    required this.dominantColor,
-    required this.featuredSong,
-    required this.title,
-    required this.subtitle,
-    required this.featureTile,
-    required this.primaryButton,
-    this.secondaryButton,
-    required this.onColorNeeded,
-  });
-
-  @override
-  State<_HeroCardWithBlobs> createState() => _HeroCardWithBlobsState();
-}
-
-class _HeroCardWithBlobsState extends State<_HeroCardWithBlobs>
-    with SingleTickerProviderStateMixin {
-  late final AnimationController _blobController;
-
-  static const _defaultBlobColors = [
-    Color(0xFF61B8FF),
-    Color(0xFF9CDD7C),
-    Color(0xFF8B7AFF),
-  ];
-
-  @override
-  void initState() {
-    super.initState();
-    _blobController = AnimationController(
-      vsync: this,
-      duration: const Duration(seconds: 8),
-    );
-    WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (!mounted) return;
-      // Respect reduced motion: static hero card instead of looping blobs.
-      if (!MediaQuery.of(context).disableAnimations) {
-        _blobController.repeat(reverse: true);
-      }
-    });
-    widget.onColorNeeded();
-  }
-
-  @override
-  void didUpdateWidget(covariant _HeroCardWithBlobs old) {
-    super.didUpdateWidget(old);
-    if (widget.featuredSong?.albumArt != old.featuredSong?.albumArt ||
-        widget.featuredSong?.filePath != old.featuredSong?.filePath) {
-      widget.onColorNeeded();
-    }
-  }
-
-  @override
-  void dispose() {
-    _blobController.dispose();
-    super.dispose();
-  }
-
-  List<Color> _adaptiveGradientColors() =>
-      _heroGradientColors(widget.dominantColor);
-
-  List<Color> _adaptiveBlobColors() {
-    final dc = widget.dominantColor;
-    if (dc == null) return _defaultBlobColors;
-
-    final hsl = HSLColor.fromColor(dc);
-    return [
-      HSLColor.fromAHSL(
-        1.0,
-        (hsl.hue + 30) % 360,
-        (hsl.saturation * 0.7 + 0.15).clamp(0.0, 1.0),
-        (hsl.lightness * 0.4 + 0.20).clamp(0.0, 1.0),
-      ).toColor(),
-      HSLColor.fromAHSL(
-        1.0,
-        (hsl.hue + 160) % 360,
-        (hsl.saturation * 0.6 + 0.15).clamp(0.0, 1.0),
-        (hsl.lightness * 0.35 + 0.18).clamp(0.0, 1.0),
-      ).toColor(),
-      HSLColor.fromAHSL(
-        1.0,
-        (hsl.hue + 280) % 360,
-        (hsl.saturation * 0.55 + 0.15).clamp(0.0, 1.0),
-        (hsl.lightness * 0.35 + 0.16).clamp(0.0, 1.0),
-      ).toColor(),
-    ];
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final gradientColors = _adaptiveGradientColors();
-    final blobColors = _adaptiveBlobColors();
-
-    return AnimatedBuilder(
-      animation: _blobController,
-      builder: (context, _) {
-        return Container(
-          clipBehavior: Clip.hardEdge,
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(28),
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: gradientColors,
-              stops: const [0.0, 0.56, 1.0],
-            ),
-            border: Border.all(
-              color: context.flickOutlineColor(
-                Colors.white.withValues(alpha: 0.08),
-              ),
-            ),
-            boxShadow: [
-              BoxShadow(
-                color: const Color(0xFF08111B).withValues(alpha: 0.42),
-                blurRadius: 28,
-                offset: const Offset(0, 18),
-              ),
-            ],
-          ),
-          child: LayoutBuilder(
-            builder: (context, box) {
-              return Stack(
-                children: [
-                  _buildBlob(
-                    blobColors[0],
-                    170,
-                    Alignment(1.15, -0.45),
-                    0,
-                    box.maxWidth,
-                    box.maxHeight,
-                  ),
-                  _buildBlob(
-                    blobColors[1],
-                    190,
-                    Alignment(-0.15, 1.70),
-                    1,
-                    box.maxWidth,
-                    box.maxHeight,
-                  ),
-                  _buildBlob(
-                    blobColors[2],
-                    140,
-                    Alignment(0.50, -0.80),
-                    2,
-                    box.maxWidth,
-                    box.maxHeight,
-                  ),
-                  Padding(
-                    padding: const EdgeInsets.all(AppConstants.spacingLg),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        BaybayinText(
-                          label: widget.scriptLabel,
-                          fallback: widget.title,
-                          style: Theme.of(context)
-                              .textTheme
-                              .headlineSmall
-                              ?.copyWith(
-                                fontWeight: FontWeight.w700,
-                                color: Colors.white,
-                              ),
-                        ),
-                        const SizedBox(height: AppConstants.spacingXs),
-                        Text(
-                          widget.subtitle,
-                          style:
-                              Theme.of(context).textTheme.bodyMedium?.copyWith(
-                                color: Colors.white.withValues(alpha: 0.78),
-                                height: 1.45,
-                              ),
-                        ),
-                        const SizedBox(height: AppConstants.spacingLg),
-                        LayoutBuilder(
-                          builder: (context, constraints) {
-                            final isCompactHero = constraints.maxWidth < 520;
-                            final compactButtons = <Widget>[
-                              widget.primaryButton,
-                            ];
-                            if (widget.secondaryButton != null) {
-                              compactButtons.add(widget.secondaryButton!);
-                            }
-
-                            if (isCompactHero) {
-                              return Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  widget.featureTile,
-                                  const SizedBox(
-                                    height: AppConstants.spacingMd,
-                                  ),
-                                  Row(
-                                    children: [
-                                      Expanded(child: widget.primaryButton),
-                                      if (widget.secondaryButton != null) ...[
-                                        const SizedBox(
-                                          width: AppConstants.spacingSm,
-                                        ),
-                                        Expanded(
-                                          child: widget.secondaryButton!,
-                                        ),
-                                      ],
-                                    ],
-                                  ),
-                                ],
-                              );
-                            }
-
-                            return Row(
-                              children: [
-                                Expanded(child: widget.featureTile),
-                                const SizedBox(width: AppConstants.spacingMd),
-                                IntrinsicWidth(
-                                  child: Column(
-                                    children: [
-                                      widget.primaryButton,
-                                      if (widget.secondaryButton != null) ...[
-                                        const SizedBox(
-                                          height: AppConstants.spacingSm,
-                                        ),
-                                        widget.secondaryButton!,
-                                      ],
-                                    ],
-                                  ),
-                                ),
-                              ],
-                            );
-                          },
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              );
-            },
-          ),
-        );
-      },
-    );
-  }
-
-  Widget _buildBlob(
-    Color color,
-    double baseSize,
-    Alignment anchor,
-    int index,
-    double containerWidth,
-    double containerHeight,
-  ) {
-    final t = _blobController.value;
-    final phase = math.sin((t + index * 0.33) * math.pi);
-    final sizeScale = 1.0 + phase * 0.12;
-    final driftX = phase * 14.0 * (index.isEven ? 1 : -1);
-    final driftY = phase * 10.0 * (index.isOdd ? 1 : -1);
-    final size = baseSize * sizeScale;
-
-    final anchorOffset = anchor.alongSize(Size(containerWidth, containerHeight));
-
-    return Positioned(
-      left: anchorOffset.dx + driftX - size / 2,
-      top: anchorOffset.dy + driftY - size / 2,
-      child: IgnorePointer(
-        child: Container(
-          width: size,
-          height: size,
-          decoration: BoxDecoration(
-            shape: BoxShape.circle,
-            gradient: RadialGradient(
-              colors: [
-                color.withValues(alpha: 0.45 + phase * 0.10),
-                color.withValues(alpha: 0.0),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 class _MenuLoadingState extends StatelessWidget {
   const _MenuLoadingState();
 
@@ -2385,86 +2101,86 @@ class _MenuLoadingState extends StatelessWidget {
   }
 }
 
-class _HeroFeatureTile extends StatelessWidget {
+class _CupHero extends StatelessWidget {
   final Song? song;
-  final String eyebrow;
+  final String title;
+  final String subtitle;
+  final Widget primaryButton;
+  final Widget? secondaryButton;
 
-  const _HeroFeatureTile({required this.song, required this.eyebrow});
+  const _CupHero({
+    required this.song,
+    required this.title,
+    required this.subtitle,
+    required this.primaryButton,
+    required this.secondaryButton,
+  });
 
   @override
   Widget build(BuildContext context) {
-    final l10n = context.l10n.englishForFilipino;
-    return Container(
-      padding: const EdgeInsets.all(AppConstants.spacingMd),
-      decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.08),
-        borderRadius: BorderRadius.circular(22),
-        border: Border.all(color: context.flickOutlineColor(Colors.white.withValues(alpha: 0.1))),
-      ),
-      child: Row(
-        children: [
-          ClipRRect(
-            borderRadius: BorderRadius.circular(18),
-            child: SizedBox(
-              width: 74,
-              height: 74,
-              child: CachedImageWidget(
-                imagePath: song?.albumArt,
-                audioSourcePath: song?.filePath,
-                fit: BoxFit.cover,
-                useThumbnail: true,
-                thumbnailWidth: 160,
-                thumbnailHeight: 160,
-                placeholder: Container(
-                  color: Colors.white.withValues(alpha: 0.06),
-                  child: const FlickArtworkPlaceholder(size: 28, opacity: 0.9),
-                ),
-                errorWidget: Container(
-                  color: Colors.white.withValues(alpha: 0.06),
-                  child: const FlickArtworkPlaceholder(size: 28, opacity: 0.9),
-                ),
-              ),
+    const placeholder = ColoredBox(
+      color: AppColors.surfaceLight,
+      child: Center(child: FlickArtworkPlaceholder(size: 56, opacity: 0.9)),
+    );
+    final secondary = secondaryButton;
+    return Column(
+      children: [
+        Text(
+          title,
+          textAlign: TextAlign.center,
+          style: Theme.of(context).textTheme.titleMedium?.copyWith(
+            color: AppColors.accent,
+            fontWeight: FontWeight.w700,
+          ),
+        ),
+        const SizedBox(height: AppConstants.spacingMd),
+        Container(
+          width: 220,
+          height: 220,
+          padding: const EdgeInsets.all(8),
+          decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            border: Border.all(color: AppColors.accent, width: 4),
+          ),
+          child: ClipOval(
+            child: CachedImageWidget(
+              imagePath: song?.albumArt,
+              audioSourcePath: song?.filePath,
+              fit: BoxFit.cover,
+              useThumbnail: true,
+              thumbnailWidth: 480,
+              thumbnailHeight: 480,
+              placeholder: placeholder,
+              errorWidget: placeholder,
             ),
           ),
-          const SizedBox(width: AppConstants.spacingMd),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  eyebrow,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: Theme.of(context).textTheme.labelMedium?.copyWith(
-                    color: Colors.white.withValues(alpha: 0.7),
-                    letterSpacing: 0.5,
-                  ),
-                ),
-                const SizedBox(height: AppConstants.spacingXxs),
-                Text(
-                  song?.title ?? l10n.noFeaturedTrackYet,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    color: Colors.white,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
-                const SizedBox(height: AppConstants.spacingXxs),
-                Text(
-                  song?.artist ?? l10n.startPlayingToPopulateThisSpace,
-                  maxLines: 2,
-                  overflow: TextOverflow.ellipsis,
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: Colors.white.withValues(alpha: 0.72),
-                    height: 1.35,
-                  ),
-                ),
-              ],
+        ),
+        const SizedBox(height: AppConstants.spacingMd),
+        Text(
+          song?.title ?? subtitle,
+          maxLines: 2,
+          textAlign: TextAlign.center,
+          overflow: TextOverflow.ellipsis,
+          style: Theme.of(context).textTheme.titleLarge?.copyWith(
+            color: context.adaptiveTextPrimary,
+          ),
+        ),
+        if (song != null)
+          Text(
+            song!.artist,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+              color: context.adaptiveTextSecondary,
             ),
           ),
+        const SizedBox(height: AppConstants.spacingMd),
+        primaryButton,
+        if (secondary != null) ...[
+          const SizedBox(height: AppConstants.spacingXs),
+          secondary,
         ],
-      ),
+      ],
     );
   }
 }
@@ -2497,11 +2213,11 @@ class _HeroActionButton extends StatelessWidget {
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(999),
             color: isPrimary
-                ? Colors.white
+                ? AppColors.accent
                 : Colors.white.withValues(alpha: 0.09),
             border: Border.all(
               color: context.flickOutlineColor(
-                isPrimary ? Colors.white : Colors.white.withValues(alpha: 0.14),
+                isPrimary ? AppColors.accent : Colors.white.withValues(alpha: 0.14),
               ),
             ),
           ),
@@ -2563,87 +2279,51 @@ class _QuickAccessCard extends StatelessWidget {
       color: Colors.transparent,
       child: InkWell(
         onTap: item.onTap,
-        borderRadius: BorderRadius.circular(24),
-        child: Ink(
-          height: 132,
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(24),
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: item.gradient,
-            ),
-            border: Border.all(
-              color: context.flickOutlineColor(
-                Colors.white.withValues(alpha: 0.08),
-              ),
-            ),
-            boxShadow: [
-              BoxShadow(
-                color: item.gradient.last.withValues(alpha: 0.18),
-                blurRadius: 18,
-                offset: const Offset(0, 10),
-              ),
-            ],
+        borderRadius: BorderRadius.circular(AppConstants.radiusLg),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(
+            horizontal: AppConstants.spacingMd,
+            vertical: AppConstants.spacingSm,
           ),
-          child: Stack(
+          child: Row(
             children: [
-              Padding(
-                padding: const EdgeInsets.all(AppConstants.spacingMd),
+              Container(
+                width: 44,
+                height: 44,
+                decoration: const BoxDecoration(
+                  color: AppColors.accent,
+                  shape: BoxShape.circle,
+                ),
+                child: Icon(item.icon, color: AppColors.background, size: 20),
+              ),
+              const SizedBox(width: AppConstants.spacingSm),
+              Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Row(
-                      children: [
-                        Container(
-                          width: 36,
-                          height: 36,
-                          decoration: BoxDecoration(
-                            color: Colors.white.withValues(alpha: 0.16),
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                          child: Icon(item.icon, color: Colors.white, size: 18),
-                        ),
-                        const Spacer(),
-                        if (item.artPath != null)
-                          ClipRRect(
-                            borderRadius: BorderRadius.circular(12),
-                            child: SizedBox(
-                              width: 36,
-                              height: 36,
-                              child: CachedImageWidget(
-                                imagePath: item.artPath!,
-                                fit: BoxFit.cover,
-                                useThumbnail: true,
-                                thumbnailWidth: 180,
-                                thumbnailHeight: 180,
-                              ),
-                            ),
-                          ),
-                      ],
-                    ),
-                    const Spacer(),
                     Text(
                       item.title,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        color: Colors.white,
+                        color: context.adaptiveTextPrimary,
                         fontWeight: FontWeight.w700,
                       ),
                     ),
-                    const SizedBox(height: AppConstants.spacingXxs),
                     Text(
                       item.subtitle,
-                      maxLines: 2,
+                      maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                        color: Colors.white.withValues(alpha: 0.76),
-                        height: 1.35,
+                        color: context.adaptiveTextSecondary,
                       ),
                     ),
                   ],
                 ),
+              ),
+              Icon(
+                Icons.chevron_right_rounded,
+                color: context.adaptiveTextTertiary,
               ),
             ],
           ),

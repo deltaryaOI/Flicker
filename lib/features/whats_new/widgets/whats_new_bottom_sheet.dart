@@ -39,7 +39,7 @@ class WhatsNewBottomSheet extends ConsumerWidget {
           child: Text(
             l10n.gotIt,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontWeight: FontWeight.w600,
             ),
           ),

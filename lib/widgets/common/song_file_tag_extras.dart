@@ -118,7 +118,7 @@ class _SongFileTagExtrasState extends State<SongFileTagExtras> {
             child: Text(
               label,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
                 color: context.adaptiveTextSecondary,
@@ -130,7 +130,7 @@ class _SongFileTagExtrasState extends State<SongFileTagExtras> {
             child: Text(
               value,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: context.adaptiveTextPrimary,
               ),

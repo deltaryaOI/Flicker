@@ -86,7 +86,7 @@ class _FullPlayerScreenState extends ConsumerState<FullPlayerScreen>
     Navigator.of(context).pop();
   }
 
-  static const String _topBarTextFontFamily = 'GoogleSansFlex';
+  static const String _topBarTextFontFamily = 'Nunito';
   static const FontWeight _topBarTextFontWeight = FontWeight.w500;
 
   late AnimationController _dragController;
@@ -1437,7 +1437,7 @@ class _FullPlayerScreenState extends ConsumerState<FullPlayerScreen>
                     maxLines: fitChip ? 1 : null,
                     overflow: fitChip ? TextOverflow.ellipsis : null,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: compact
                           ? 12
                           : context.responsive(12.0, 13.0, 14.0),
@@ -1455,7 +1455,7 @@ class _FullPlayerScreenState extends ConsumerState<FullPlayerScreen>
                             Text(
                               l10n.openedFromLocker,
                               style: TextStyle(
-                                fontFamily: 'GoogleSansFlex',
+                                fontFamily: 'Nunito',
                                 fontSize: context.responsive(10.0, 10.5, 11.0),
                                 color: Colors.white.withValues(alpha: 0.7),
                               ),
@@ -1608,7 +1608,7 @@ class _FullPlayerScreenState extends ConsumerState<FullPlayerScreen>
             Text(
               l10n.backToLocker,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: context.responsive(11.0, 12.0, 13.0),
                 fontWeight: FontWeight.w600,
                 color: Colors.white.withValues(alpha: 0.92),
@@ -1635,7 +1635,7 @@ class _FullPlayerScreenState extends ConsumerState<FullPlayerScreen>
       maxLines: fitToWidth ? 1 : null,
       overflow: fitToWidth ? TextOverflow.ellipsis : null,
       style: TextStyle(
-        fontFamily: 'GoogleSansFlex',
+        fontFamily: 'Nunito',
         fontSize: compact ? 10 : context.responsive(10.0, 11.0, 12.0),
         fontWeight: FontWeight.w600,
         color: Colors.white.withValues(alpha: highlighted ? 0.96 : 0.8),

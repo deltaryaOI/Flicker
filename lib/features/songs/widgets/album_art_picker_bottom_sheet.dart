@@ -414,7 +414,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
                   Text(
                     l10n.setAlbumArt,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 20,
                       fontWeight: FontWeight.w700,
                       color: context.adaptiveTextPrimary,
@@ -430,7 +430,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 14,
                       color: context.adaptiveTextSecondary,
                     ),
@@ -692,7 +692,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
             Text(
               l10n.noConfidentMatch,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: context.adaptiveTextSecondary,
               ),
@@ -729,7 +729,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
       child: Text(
         label,
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: 16,
           fontWeight: FontWeight.w700,
           color: context.adaptiveTextPrimary,
@@ -854,7 +854,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 13,
                         height: 1.3,
                         fontWeight: FontWeight.w600,
@@ -871,7 +871,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 12,
                         height: 1.3,
                         color: context.adaptiveTextSecondary,
@@ -942,7 +942,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 16,
                   fontWeight: FontWeight.w700,
                   color: context.adaptiveTextPrimary,
@@ -954,7 +954,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 13,
                   color: context.adaptiveTextSecondary,
                 ),
@@ -1002,7 +1002,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
                 Text(
                   title,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 14,
                     fontWeight: FontWeight.w700,
                     color: context.adaptiveTextPrimary,
@@ -1012,7 +1012,7 @@ class _AlbumArtPickerBottomSheetState extends State<AlbumArtPickerBottomSheet> {
                 Text(
                   subtitle,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 13,
                     color: context.adaptiveTextSecondary,
                   ),

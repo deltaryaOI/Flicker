@@ -388,7 +388,7 @@ class _AudioVisualizerState extends ConsumerState<AudioVisualizer>
     }
     if (reducedMotion) {
       _logMotionState(
-        'still: animations are off (Android accessibility or Flick interface)',
+        'still: animations are off (Android accessibility or CupCall interface)',
       );
       _motionEnabled = false;
       _setSourceAcquired(false);

@@ -43,7 +43,7 @@ class GenresScreen extends ConsumerWidget {
                     child: Text(
                       l10n.genreBrowserTitle,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 28,
                         fontWeight: FontWeight.w700,
                         color: context.adaptiveTextPrimary,

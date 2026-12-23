@@ -408,7 +408,7 @@ class _SongCardState extends State<SongCard> {
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: const TextStyle(
-                                fontFamily: 'GoogleSansFlex',
+                                fontFamily: 'Nunito',
                                 fontFamilyFallback: AppTheme.fontFamilyFallback,
                                 fontSize: 16,
                                 fontWeight: FontWeight.w600,
@@ -423,7 +423,7 @@ class _SongCardState extends State<SongCard> {
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: const TextStyle(
-                                fontFamily: 'GoogleSansFlex',
+                                fontFamily: 'Nunito',
                                 fontFamilyFallback: AppTheme.fontFamilyFallback,
                                 fontSize: 12,
                                 height: 1.2,

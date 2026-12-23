@@ -18,7 +18,7 @@ class SongsViewModeNotifier extends Notifier<SongViewMode> {
       _initialized = true;
       Future<void>.microtask(_loadFromPreferences);
     }
-    return SongViewMode.orbit;
+    return SongViewMode.list;
   }
 
   Future<void> _loadFromPreferences() async {

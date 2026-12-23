@@ -45,10 +45,10 @@ class _AppInfoSettingsScreenState extends ConsumerState<AppInfoSettingsScreen>
   // Follow GitHub's "latest release" instead of a pinned tag so the patch
   // notes stay current without a code change on every release.
   static final Uri _releaseNotesApiUri = Uri.parse(
-    'https://api.github.com/repos/moss-apps/Flick/releases/latest',
+    'https://api.github.com/repos/deltaryaOI/Flicker/releases/latest',
   );
   static const String _releaseNotesUrl =
-      'https://github.com/moss-apps/Flick/releases/latest';
+      'https://github.com/deltaryaOI/Flicker/releases/latest';
 
   late final AnimationController _donationPulseController;
   late final Animation<double> _donationPulseAnimation;
@@ -507,17 +507,27 @@ class _AppInfoSettingsScreenState extends ConsumerState<AppInfoSettingsScreen>
           Text(
             l10n.flickPlayer,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 24,
               fontWeight: FontWeight.w600,
               color: AppColors.textPrimary,
             ),
           ),
           const SizedBox(height: 4),
+          const Text(
+            'Berbasis Flick oleh moss-apps (lisensi MIT)',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontFamily: 'Nunito',
+              fontSize: 12,
+              color: AppColors.textTertiary,
+            ),
+          ),
+          const SizedBox(height: 4),
           Text(
             l10n.version(kAppVersion),
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 14,
               color: AppColors.textTertiary,
             ),
@@ -536,7 +546,7 @@ class _AppInfoSettingsScreenState extends ConsumerState<AppInfoSettingsScreen>
               l10n.aPremiumMusicPlayerWithCustom,
               textAlign: TextAlign.center,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 14,
                 color: AppColors.textSecondary,
                 height: 1.5,
@@ -553,7 +563,7 @@ class _AppInfoSettingsScreenState extends ConsumerState<AppInfoSettingsScreen>
                 icon: _brandIcon(BrandAssets.github),
                 label: Text(
                   l10n.github,
-                  style: TextStyle(fontFamily: 'GoogleSansFlex'),
+                  style: TextStyle(fontFamily: 'Nunito'),
                 ),
                 style: TextButton.styleFrom(
                   foregroundColor: AppColors.textSecondary,
@@ -566,7 +576,7 @@ class _AppInfoSettingsScreenState extends ConsumerState<AppInfoSettingsScreen>
                 icon: _brandIcon(BrandAssets.discord),
                 label: Text(
                   l10n.discord,
-                  style: TextStyle(fontFamily: 'GoogleSansFlex'),
+                  style: TextStyle(fontFamily: 'Nunito'),
                 ),
                 style: TextButton.styleFrom(
                   foregroundColor: AppColors.textSecondary,

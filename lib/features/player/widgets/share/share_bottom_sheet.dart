@@ -404,7 +404,7 @@ class _ShareBottomSheetState extends ConsumerState<ShareBottomSheet> {
               Text(
                 l10n.share,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 18,
                   fontWeight: FontWeight.w700,
                   color: AppColors.textPrimary,
@@ -455,7 +455,7 @@ class _ShareBottomSheetState extends ConsumerState<ShareBottomSheet> {
               Text(
                 templates[_selectedTemplate].label(l10n),
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 14,
                   fontWeight: FontWeight.w600,
                   color: AppColors.textPrimary,
@@ -467,7 +467,7 @@ class _ShareBottomSheetState extends ConsumerState<ShareBottomSheet> {
                   Text(
                     l10n.textSize,
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 12,
                       color: AppColors.textSecondary,
                     ),
@@ -554,7 +554,7 @@ class _ActionButton extends StatelessWidget {
                   Text(
                     label,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 14,
                       fontWeight: FontWeight.w600,
                       color: AppColors.textPrimary,
@@ -605,7 +605,7 @@ class _SizePill extends StatelessWidget {
             : Text(
                 label!,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 12,
                   fontWeight: FontWeight.w600,
                   color: color,

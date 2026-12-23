@@ -128,7 +128,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
                 Text(
                   progress?.currentFolder ?? folderName,
                   style: const TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 18,
                     fontWeight: FontWeight.w600,
                     color: AppColors.textPrimary,
@@ -176,7 +176,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
                       ? l10n.filesChecked(progress!.filesProcessed)
                       : l10n.countingFiles,
                   style: const TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 12,
                     color: AppColors.textTertiary,
                   ),
@@ -189,7 +189,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
                         : l10n.scanTracksAvailable(tracksAvailable),
                     key: const ValueKey('scan-tracks-available'),
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 12,
                       color: AppColors.textSecondary,
                     ),
@@ -204,7 +204,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
                       progress.foldersTotal ?? progress.folders!.length,
                     ),
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 13,
                       color: AppColors.textSecondary,
                     ),
@@ -271,7 +271,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
                         child: Text(
                           l10n.minimize,
                           style: const TextStyle(
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontWeight: FontWeight.w500,
                           ),
                         ),
@@ -306,7 +306,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
                               ? l10n.skip
                               : l10n.cancel,
                           style: const TextStyle(
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontWeight: FontWeight.w500,
                           ),
                         ),
@@ -345,7 +345,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 12,
                 color: AppColors.textSecondary,
               ),
@@ -371,7 +371,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
               status,
               textAlign: TextAlign.right,
               style: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 11,
                 color: AppColors.textTertiary,
               ),
@@ -406,7 +406,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
           Text(
             text,
             style: const TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 13,
               color: AppColors.accent,
             ),
@@ -437,7 +437,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
             Text(
               text,
               style: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: AppColors.accent,
               ),
@@ -479,7 +479,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
         Text(
           value,
           style: const TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 20,
             fontWeight: FontWeight.w600,
             color: AppColors.textPrimary,
@@ -489,7 +489,7 @@ class _ScanProgressDashboardState extends State<ScanProgressDashboard>
         Text(
           label,
           style: const TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 12,
             color: AppColors.textTertiary,
           ),
@@ -574,7 +574,7 @@ class ScanUnavailableState extends StatelessWidget {
               l10n.unavailable2,
               textAlign: TextAlign.center,
               style: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 18,
                 fontWeight: FontWeight.w600,
                 color: AppColors.textPrimary,
@@ -595,7 +595,7 @@ class ScanUnavailableState extends StatelessWidget {
                       message,
                       textAlign: TextAlign.center,
                       style: const TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 13,
                         color: AppColors.textTertiary,
                       ),
@@ -619,7 +619,7 @@ class ScanUnavailableState extends StatelessWidget {
                 child: Text(
                   l10n.done,
                   style: const TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontWeight: FontWeight.w600,
                   ),
                 ),

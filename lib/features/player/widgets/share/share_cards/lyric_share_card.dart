@@ -136,7 +136,7 @@ class LyricShareCard extends StatelessWidget {
         text: TextSpan(
           text: text,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontFamilyFallback: AppTheme.fontFamilyFallback,
             fontSize: mid,
             fontWeight: FontWeight.w700,

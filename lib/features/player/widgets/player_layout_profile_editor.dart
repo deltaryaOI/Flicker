@@ -671,7 +671,7 @@ class PlayerLayoutProfileEditor extends StatelessWidget {
       child: Text(
         text,
         style: const TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: 12,
           fontWeight: FontWeight.w700,
           letterSpacing: 0.6,
@@ -685,7 +685,7 @@ class PlayerLayoutProfileEditor extends StatelessWidget {
     return Text(
       text,
       style: TextStyle(
-        fontFamily: 'GoogleSansFlex',
+        fontFamily: 'Nunito',
         fontSize: 12,
         fontWeight: FontWeight.w500,
         color: Colors.white.withValues(alpha: 0.75),
@@ -859,7 +859,7 @@ class _PlayerLayoutSliderRowState extends State<_PlayerLayoutSliderRow> {
               child: Text(
                 widget.label,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 12,
                   fontWeight: FontWeight.w500,
                   color: Colors.white.withValues(alpha: 0.75),
@@ -869,7 +869,7 @@ class _PlayerLayoutSliderRowState extends State<_PlayerLayoutSliderRow> {
             Text(
               widget.display,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 12,
                 fontWeight: FontWeight.w600,
                 color: Colors.white.withValues(alpha: 0.6),

@@ -276,7 +276,7 @@ class SongActionsBottomSheet extends ConsumerWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 18,
                   fontWeight: FontWeight.w600,
                   color: context.adaptiveTextPrimary,
@@ -288,7 +288,7 @@ class SongActionsBottomSheet extends ConsumerWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 14,
                   color: context.adaptiveTextSecondary,
                 ),
@@ -322,7 +322,7 @@ class SongActionsBottomSheet extends ConsumerWidget {
       child: Text(
         value,
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: 12,
           fontWeight: FontWeight.w600,
           color: context.adaptiveTextSecondary,
@@ -370,7 +370,7 @@ class SongActionsBottomSheet extends ConsumerWidget {
                 child: Text(
                   label,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 15,
                     fontWeight: FontWeight.w500,
                     color: context.adaptiveTextPrimary,
@@ -414,7 +414,7 @@ class SongActionsBottomSheet extends ConsumerWidget {
                   Text(
                     l10n.addToPlaylist2,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 18,
                       fontWeight: FontWeight.w600,
                       color: sheetContext.adaptiveTextPrimary,
@@ -618,7 +618,7 @@ class SongActionsBottomSheet extends ConsumerWidget {
                   Text(
                     l10n.songMetadata,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 18,
                       fontWeight: FontWeight.w600,
                       color: sheetContext.adaptiveTextPrimary,
@@ -853,7 +853,7 @@ class SongActionsBottomSheet extends ConsumerWidget {
             child: Text(
               label,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
                 color: context.adaptiveTextSecondary,
@@ -865,7 +865,7 @@ class SongActionsBottomSheet extends ConsumerWidget {
             child: Text(
               value,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: context.adaptiveTextPrimary,
               ),

@@ -829,7 +829,7 @@ class _FloatingScanProgressState extends State<FloatingScanProgress>
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 14,
                       fontWeight: FontWeight.w600,
                       color: AppColors.textPrimary,
@@ -840,7 +840,7 @@ class _FloatingScanProgressState extends State<FloatingScanProgress>
                 Text(
                   _formatElapsed(startedAt),
                   style: const TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 12,
                     color: AppColors.textTertiary,
                   ),
@@ -868,7 +868,7 @@ class _FloatingScanProgressState extends State<FloatingScanProgress>
                       ? l10n.filesChecked(processed)
                       : l10n.countingFiles),
               style: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 12,
                 color: AppColors.textSecondary,
               ),
@@ -881,7 +881,7 @@ class _FloatingScanProgressState extends State<FloatingScanProgress>
                     : l10n.scanTracksAvailable(tracksAvailable),
                 key: const ValueKey('floating-tracks-available'),
                 style: const TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 11,
                   color: AppColors.textSecondary,
                 ),
@@ -894,7 +894,7 @@ class _FloatingScanProgressState extends State<FloatingScanProgress>
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: const TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 11,
                   color: AppColors.textTertiary,
                 ),
@@ -919,7 +919,7 @@ class _FloatingScanProgressState extends State<FloatingScanProgress>
                     actionLabelOverride ??
                         (loadingArtwork ? l10n.skip : l10n.stop),
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontWeight: FontWeight.w500,
                     ),
                   ),

@@ -659,7 +659,7 @@ class SongStage extends ConsumerWidget {
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: metrics != null
                             ? metrics.titleSize *
                                   0.8 *
@@ -695,7 +695,7 @@ class SongStage extends ConsumerWidget {
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
-                          fontFamily: 'GoogleSansFlex',
+                          fontFamily: 'Nunito',
                           fontSize: metrics != null
                               ? metrics.artistSize *
                                     0.85 *
@@ -730,7 +730,7 @@ class SongStage extends ConsumerWidget {
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
-                          fontFamily: 'GoogleSansFlex',
+                          fontFamily: 'Nunito',
                           fontSize: metrics != null
                               ? metrics.albumSize *
                                     0.85 *
@@ -862,7 +862,7 @@ class SongStage extends ConsumerWidget {
                   maxLines: density == LandscapeDetailsDensity.tight ? 1 : 2,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: titleFontSize,
                     fontWeight: FontWeight.w700,
                     color: Colors.white,
@@ -886,7 +886,7 @@ class SongStage extends ConsumerWidget {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: artistFontSize,
                       fontWeight: FontWeight.w500,
                       color: Colors.white.withValues(alpha: 0.82),
@@ -911,7 +911,7 @@ class SongStage extends ConsumerWidget {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: albumFontSize,
                       fontWeight: FontWeight.w500,
                       color: Colors.white.withValues(alpha: 0.68),
@@ -1031,7 +1031,7 @@ class SongStage extends ConsumerWidget {
     BuildContext context,
     PlayerLayoutProfile profile,
   ) => TextStyle(
-    fontFamily: 'GoogleSansFlex',
+    fontFamily: 'Nunito',
     fontSize: _galleryTitleFontSize(context, profile),
     fontWeight: FontWeight.w700,
     color: Colors.white,
@@ -1043,7 +1043,7 @@ class SongStage extends ConsumerWidget {
     BuildContext context,
     PlayerLayoutProfile profile,
   ) => TextStyle(
-    fontFamily: 'GoogleSansFlex',
+    fontFamily: 'Nunito',
     fontSize: _galleryArtistFontSize(context, profile),
     fontWeight: FontWeight.w500,
     color: Colors.white.withValues(alpha: 0.82),
@@ -1054,7 +1054,7 @@ class SongStage extends ConsumerWidget {
     BuildContext context,
     PlayerLayoutProfile profile,
   ) => TextStyle(
-    fontFamily: 'GoogleSansFlex',
+    fontFamily: 'Nunito',
     fontSize: _galleryAlbumFontSize(context, profile),
     fontWeight: FontWeight.w400,
     color: Colors.white.withValues(alpha: 0.66),
@@ -1907,7 +1907,7 @@ class SongStage extends ConsumerWidget {
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: effectiveTitleSize,
               fontWeight: FontWeight.w700,
               color: Colors.white,
@@ -1933,7 +1933,7 @@ class SongStage extends ConsumerWidget {
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: effectiveArtistSize,
                 fontWeight: FontWeight.w500,
                 color: Colors.white.withValues(alpha: 0.78),
@@ -1989,7 +1989,7 @@ class SongStage extends ConsumerWidget {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
-                              fontFamily: 'GoogleSansFlex',
+                              fontFamily: 'Nunito',
                               fontSize: effectiveAlbumSize,
                               color: Colors.white.withValues(alpha: 0.68),
                             ),
@@ -2046,7 +2046,7 @@ class SongStage extends ConsumerWidget {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: effectiveAlbumSize,
                       color: Colors.white.withValues(alpha: 0.68),
                     ),
@@ -2113,7 +2113,7 @@ class SongStage extends ConsumerWidget {
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 20.0 * titleScaleFactor,
               fontWeight: FontWeight.w700,
               color: Colors.white,
@@ -2138,7 +2138,7 @@ class SongStage extends ConsumerWidget {
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 13.0 * artistScaleFactor,
                         fontWeight: FontWeight.w500,
                         color: Colors.white.withValues(alpha: 0.78),
@@ -2192,7 +2192,7 @@ class SongStage extends ConsumerWidget {
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
-                                fontFamily: 'GoogleSansFlex',
+                                fontFamily: 'Nunito',
                                 fontSize: albumFontSize,
                                 color: Colors.white.withValues(alpha: 0.68),
                               ),

@@ -32,7 +32,7 @@ AlbumCompleteness _result({required int trackTotal, int? discTotal}) {
 void main() {
   setUpAll(() async {
     TestWidgetsFlutterBinding.ensureInitialized();
-    for (final family in ['GoogleSansFlex', 'NotoSansSC']) {
+    for (final family in ['Nunito', 'NotoSansSC']) {
       await (FontLoader(family)
             ..addFont(rootBundle.load('assets/fonts/$family-Regular.ttf'))
             ..addFont(rootBundle.load('assets/fonts/$family-Bold.ttf')))

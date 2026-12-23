@@ -941,7 +941,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
                   Text(
                     title,
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 15,
                       fontWeight: FontWeight.w600,
                       color: AppColors.textPrimary,
@@ -951,7 +951,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
                   Text(
                     subtitle,
                     style: const TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 12,
                       color: AppColors.textTertiary,
                     ),
@@ -1231,7 +1231,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
                                 preload.total,
                               ),
                               style: const TextStyle(
-                                fontFamily: 'GoogleSansFlex',
+                                fontFamily: 'Nunito',
                                 fontSize: 12,
                                 fontWeight: FontWeight.w600,
                               ),
@@ -1242,7 +1242,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
                                 style: const TextStyle(
-                                  fontFamily: 'GoogleSansFlex',
+                                  fontFamily: 'Nunito',
                                   fontSize: 11,
                                   color: AppColors.textSecondary,
                                 ),
@@ -1285,7 +1285,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
                       l10n.scanReadyDetailsContinue,
                       key: const ValueKey('scan-ready-details-continue'),
                       style: const TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 12,
                         color: AppColors.textSecondary,
                         height: 1.4,
@@ -1321,7 +1321,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
                       issue.message,
                       key: const ValueKey('scan-complete-issue'),
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 12,
                         color: AppColors.textSecondary,
                         height: 1.4,
@@ -1356,7 +1356,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
                     child: Text(
                       l10n.noAudioWasFoundIfThis,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 12,
                         color: AppColors.textSecondary,
                         height: 1.4,
@@ -1383,7 +1383,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
               child: Text(
                 l10n.done,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontWeight: FontWeight.w600,
                 ),
               ),
@@ -1415,7 +1415,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
           Text(
             parts.join(' · '),
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 12,
               color: AppColors.accent,
             ),
@@ -1470,7 +1470,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
         Text(
           value,
           style: const TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 20,
             fontWeight: FontWeight.w600,
             color: AppColors.textPrimary,
@@ -1480,7 +1480,7 @@ class _LibrarySettingsScreenState extends ConsumerState<LibrarySettingsScreen>
         Text(
           label,
           style: const TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 12,
             color: AppColors.textTertiary,
           ),

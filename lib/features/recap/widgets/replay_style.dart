@@ -7,16 +7,16 @@ import 'package:flick/l10n/replay_l10n.dart';
 
 /// Two print-like color fields, grounded by Flick's ink surfaces.
 abstract final class ReplayStyle {
-  static const ink = Color(0xFF0A0A0A);
+  static const ink = Color(0xFF17110C);
   static const paper = Color(0xFFF1F0EB);
   static const silver = Color(0xFFCBCBC6);
   static const muted = Color(0xFFA4A49F);
   static const surface = Color(0xFF191919);
   static const rule = Color(0xFF333332);
-  static const signal = Color(0xFFFF5636);
-  static const acid = Color(0xFFE3F369);
-  static const onSignal = Color(0xFF351009);
-  static const onAcid = Color(0xFF343C0E);
+  static const signal = Color(0xFFFFC629);
+  static const acid = Color(0xFFFFE08A);
+  static const onSignal = Color(0xFF2B1D00);
+  static const onAcid = Color(0xFF3D2C00);
 
   static Duration duration(BuildContext context, {bool slow = false}) {
     if (MediaQuery.disableAnimationsOf(context) ||

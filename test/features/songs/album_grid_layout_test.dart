@@ -184,7 +184,7 @@ void main() {
   setUpAll(() async {
     TestWidgetsFlutterBinding.ensureInitialized();
     // Real font metrics matter: the default test font hides clipped glyphs.
-    for (final family in ['GoogleSansFlex', 'NotoSansSC']) {
+    for (final family in ['Nunito', 'NotoSansSC']) {
       await (FontLoader(family)
             ..addFont(rootBundle.load('assets/fonts/$family-Regular.ttf'))
             ..addFont(rootBundle.load('assets/fonts/$family-Bold.ttf')))

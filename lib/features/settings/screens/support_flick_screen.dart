@@ -19,8 +19,7 @@ class SupportFlickScreen extends ConsumerStatefulWidget {
 
 class _SupportFlickScreenState extends ConsumerState<SupportFlickScreen>
     with TickerProviderStateMixin {
-  static const _kofiUrl = 'https://ko-fi.com/ultraelectronica';
-  static const _buyMeACoffeeUrl = 'https://buymeacoffee.com/heiminrei2q';
+  static const _saweriaUrl = 'https://saweria.co/deltarya93';
 
   late final AnimationController _pulseController;
   late final Animation<double> _pulseAnimation;
@@ -127,14 +126,14 @@ class _SupportFlickScreenState extends ConsumerState<SupportFlickScreen>
                     children: [
                       _InfoTile(
                         icon: LucideIcons.user,
-                        title: l10n.soloDeveloper,
-                        subtitle: l10n.flickIsBuiltAndMaintainedBy,
+                        title: 'Dibuat untuk penikmat musik',
+                        subtitle: 'CupCall dirawat oleh deltarya.',
                       ),
                       const SettingsDivider(),
                       _InfoTile(
                         icon: LucideIcons.code,
-                        title: l10n.freeOpenSource,
-                        subtitle: l10n.flickWillAlwaysBeFreeDonations,
+                        title: 'Gratis',
+                        subtitle: 'Donasi bersifat sukarela.',
                       ),
                     ],
                   ),
@@ -155,14 +154,14 @@ class _SupportFlickScreenState extends ConsumerState<SupportFlickScreen>
                     children: [
                       _InfoTile(
                         icon: LucideIcons.headphones,
-                        title: l10n.audioTestingEquipment,
-                        subtitle: l10n.usbDacsHeadphonesAndReferenceGear,
+                        title: 'Alat uji audio',
+                        subtitle: 'DAC USB, headphone, dan perangkat uji.',
                       ),
                       const SettingsDivider(),
                       _InfoTile(
                         icon: LucideIcons.music,
-                        title: l10n.dsdDsfPlayback,
-                        subtitle: l10n.fundingNativeDsdDsfPlaybackDevelopment,
+                        title: 'Pengembangan fitur',
+                        subtitle: 'Perbaikan dan fitur baru CupCall.',
                       ),
                     ],
                   ),
@@ -179,37 +178,6 @@ class _SupportFlickScreenState extends ConsumerState<SupportFlickScreen>
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   SettingsSectionHeader(l10n.donate),
-                  if (context.l10n.isFilipino) ...[
-                    SettingsCard(
-                      children: [
-                        Padding(
-                          padding: const EdgeInsets.all(AppConstants.spacingMd),
-                          child: Row(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Icon(
-                                LucideIcons.heart,
-                                size: 18,
-                                color: context.adaptiveTextSecondary,
-                              ),
-                              const SizedBox(width: AppConstants.spacingSm),
-                              Expanded(
-                                child: Text(
-                                  context.l10n.filipinoDonationNote,
-                                  style: Theme.of(context).textTheme.bodyMedium
-                                      ?.copyWith(
-                                        color: context.adaptiveTextSecondary,
-                                        height: 1.45,
-                                      ),
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ],
-                    ),
-                    const SizedBox(height: AppConstants.spacingMd),
-                  ],
                   AnimatedBuilder(
                     animation: _pulseAnimation,
                     builder: (context, child) {
@@ -223,16 +191,9 @@ class _SupportFlickScreenState extends ConsumerState<SupportFlickScreen>
                         children: [
                           NavigationSetting(
                             icon: LucideIcons.heart,
-                            title: l10n.koFi,
-                            subtitle: l10n.supportDevelopmentOnKoFi,
-                            onTap: () => _launchDonationPage(_kofiUrl),
-                          ),
-                          const SettingsDivider(),
-                          NavigationSetting(
-                            icon: LucideIcons.coffee,
-                            title: l10n.buyMeACoffee,
-                            subtitle: l10n.supportDevelopmentOnBuyMeACoffee,
-                            onTap: () => _launchDonationPage(_buyMeACoffeeUrl),
+                            title: 'Saweria',
+                            subtitle: 'saweria.co/deltarya93',
+                            onTap: () => _launchDonationPage(_saweriaUrl),
                           ),
                         ],
                       );

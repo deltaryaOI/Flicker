@@ -536,6 +536,28 @@ class _AlbumArtBoxState extends ConsumerState<AlbumArtBox>
                             ),
                           ),
                   ),
+                  if (!disc && widget.playerService != null)
+                    IgnorePointer(
+                      child: RepaintBoundary(
+                        child: ValueListenableBuilder<Duration>(
+                          valueListenable:
+                              widget.playerService!.positionNotifier,
+                          builder: (context, position, _) {
+                            final total =
+                                widget.song.duration.inMilliseconds;
+                            return CustomPaint(
+                              painter: _CupRing(
+                                total <= 0
+                                    ? 0.0
+                                    : (position.inMilliseconds / total)
+                                        .clamp(0.0, 1.0)
+                                        .toDouble(),
+                              ),
+                            );
+                          },
+                        ),
+                      ),
+                    ),
                   if (_outline.value > 0)
                     IgnorePointer(
                       child: CustomPaint(
@@ -550,6 +572,32 @@ class _AlbumArtBoxState extends ConsumerState<AlbumArtBox>
       ),
     );
   }
+}
+
+/// CupCall: playback progress drawn around the rim of the round artwork.
+class _CupRing extends CustomPainter {
+  const _CupRing(this.progress);
+  final double progress;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final width = math.max(3.0, size.shortestSide * .018);
+    final bounds = Rect.fromCircle(
+      center: size.center(Offset.zero),
+      radius: (size.shortestSide - width) / 2,
+    );
+    final paint = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = width
+      ..strokeCap = StrokeCap.round
+      ..color = const Color(0x40FFE3B0);
+    canvas.drawArc(bounds, 0, 2 * math.pi, false, paint);
+    paint.color = const Color(0xFFFFC629);
+    canvas.drawArc(bounds, -math.pi / 2, 2 * math.pi * progress, false, paint);
+  }
+
+  @override
+  bool shouldRepaint(_CupRing old) => old.progress != progress;
 }
 
 /// Constant acceleration into a 5.5 s revolution, or down to rest. Starting

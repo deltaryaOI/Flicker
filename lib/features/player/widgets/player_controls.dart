@@ -406,7 +406,7 @@ class PlaybackTimeLabels extends StatelessWidget {
         : formatDurationWithMode(value, durationFormatMode!);
     final metrics = PlayerLayoutMetrics.maybeOf(context);
     final style = TextStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontSize: (metrics?.timeSize ?? 12) * textScale,
       color: Colors.white,
       fontFeatures: const [FontFeature.tabularFigures()],

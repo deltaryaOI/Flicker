@@ -269,7 +269,7 @@ class _PlayerLayoutSheetState extends ConsumerState<PlayerLayoutSheet>
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 18,
                         fontWeight: FontWeight.w600,
                         color: context.adaptiveTextPrimary,
@@ -395,7 +395,7 @@ class _PlayerLayoutSheetState extends ConsumerState<PlayerLayoutSheet>
                         child: Text(
                           l10n.albumColors,
                           style: TextStyle(
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontSize: 18,
                             fontWeight: FontWeight.w600,
                             color: context.adaptiveTextPrimary,
@@ -439,7 +439,7 @@ class _PlayerLayoutSheetState extends ConsumerState<PlayerLayoutSheet>
                           child: Text(
                             mode.labelFor(l10n),
                             style: TextStyle(
-                              fontFamily: 'GoogleSansFlex',
+                              fontFamily: 'Nunito',
                               fontSize: 14,
                               fontWeight: isSelected
                                   ? FontWeight.bold
@@ -557,7 +557,7 @@ class _PlayerLayoutOptionTile extends StatelessWidget {
                     Text(
                       title,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 16,
                         fontWeight: FontWeight.w600,
                         color: context.adaptiveTextPrimary,
@@ -567,7 +567,7 @@ class _PlayerLayoutOptionTile extends StatelessWidget {
                     Text(
                       subtitle,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 13,
                         height: 1.4,
                         color: context.adaptiveTextSecondary,
@@ -619,7 +619,7 @@ class _PlayerCustomizationToggle extends StatelessWidget {
                 Text(
                   title,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 13,
                     fontWeight: FontWeight.w600,
                     color: context.adaptiveTextPrimary,
@@ -630,7 +630,7 @@ class _PlayerCustomizationToggle extends StatelessWidget {
                   Text(
                     subtitle!,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 11,
                       color: context.adaptiveTextSecondary,
                     ),
@@ -668,7 +668,7 @@ class _PlayerBackgroundStyleSelector extends StatelessWidget {
         Text(
           l10n.background,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 13,
             fontWeight: FontWeight.w600,
             color: context.adaptiveTextPrimary,
@@ -720,7 +720,7 @@ class _PlayerBackgroundStyleSelector extends StatelessWidget {
                       child: Text(
                         style.labelFor(l10n),
                         style: TextStyle(
-                          fontFamily: 'GoogleSansFlex',
+                          fontFamily: 'Nunito',
                           fontSize: 12,
                           fontWeight: isSelected
                               ? FontWeight.bold
@@ -742,7 +742,7 @@ class _PlayerBackgroundStyleSelector extends StatelessWidget {
           Text(
             l10n.fluidBackgroundSubtitle,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 12,
               color: context.adaptiveTextSecondary,
             ),

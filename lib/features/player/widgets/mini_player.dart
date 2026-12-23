@@ -66,7 +66,7 @@ class _MiniPlayerState extends ConsumerState<MiniPlayer> {
               Text(
                 '$queueCount',
                 style: const TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontWeight: FontWeight.w700,
                   fontSize: 12,
                   color: AppColors.textPrimary,
@@ -231,7 +231,7 @@ class _MiniPlayerState extends ConsumerState<MiniPlayer> {
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: const TextStyle(
-                                fontFamily: 'GoogleSansFlex',
+                                fontFamily: 'Nunito',
                                 fontWeight: FontWeight.w700,
                                 fontSize: 15.5,
                                 color: AppColors.textPrimary,
@@ -247,7 +247,7 @@ class _MiniPlayerState extends ConsumerState<MiniPlayer> {
                                     maxLines: 1,
                                     overflow: TextOverflow.ellipsis,
                                     style: TextStyle(
-                                      fontFamily: 'GoogleSansFlex',
+                                      fontFamily: 'Nunito',
                                       fontSize: 13.5,
                                       fontWeight: FontWeight.w500,
                                       color: AppColors.textSecondary.withValues(

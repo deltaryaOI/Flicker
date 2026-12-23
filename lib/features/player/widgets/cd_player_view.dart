@@ -57,7 +57,8 @@ class CdPlayerTransition extends StatelessWidget {
     final small = size < 220;
     final frame = showFrame ? 1 - shape : 0.0;
     final padding = (small ? 5.0 : 7.0) * frame;
-    final corner = cornerRadius ?? (small ? 28.0 : 34.0);
+    // CupCall: the sleeve is round, like the mouth of a cup.
+    final corner = size / 2;
     final innerCorner = math.max(0.0, corner - padding);
     final scale = 1 - .44 * lift + (CdPlayerView.discRatio - .56) * land;
     final offset = Offset(

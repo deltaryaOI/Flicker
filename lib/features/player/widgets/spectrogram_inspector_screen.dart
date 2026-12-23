@@ -122,7 +122,7 @@ class _SpectrogramInspectorScreenState
                         Text(
                           l10n.spectrogramInspectorTitle,
                           style: TextStyle(
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontSize: 21,
                             fontWeight: FontWeight.w600,
                             color: textPrimary,
@@ -134,7 +134,7 @@ class _SpectrogramInspectorScreenState
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontSize: 12,
                             color: textSecondary,
                           ),
@@ -175,7 +175,7 @@ class _SpectrogramInspectorScreenState
                     Text(
                       l10n.spectrogramInspectorSubtitle,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 12,
                         color: textSecondary,
                       ),
@@ -227,7 +227,7 @@ class _SpectrogramInspectorScreenState
                     Text(
                       l10n.audioAnalysisSourceNote,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 11,
                         height: 1.4,
                         color: textSecondary,
@@ -278,7 +278,7 @@ class _SpectrogramInspectorScreenState
                         child: Text(
                           _frequencyLabel(frequency),
                           style: TextStyle(
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontSize: 9,
                             color: context.adaptiveTextSecondary,
                           ),
@@ -388,7 +388,7 @@ class _SpectrogramInspectorScreenState
             child: Text(
               l10n.spectrogramInspectorCursorHint,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 12,
                 height: 1.35,
                 color: context.adaptiveTextSecondary,
@@ -501,7 +501,7 @@ class _ChannelChip extends StatelessWidget {
         child: Text(
           label,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 12,
             fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
             color: selected
@@ -528,7 +528,7 @@ class _ReadoutValue extends StatelessWidget {
         Text(
           label,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 10,
             fontWeight: FontWeight.w600,
             letterSpacing: 0.3,
@@ -539,7 +539,7 @@ class _ReadoutValue extends StatelessWidget {
         Text(
           value,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 13,
             fontWeight: FontWeight.w600,
             color: context.adaptiveTextPrimary,
@@ -566,7 +566,7 @@ class _InfoBlock extends StatelessWidget {
           Text(
             title,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 12,
               fontWeight: FontWeight.w600,
               letterSpacing: 0.3,
@@ -577,7 +577,7 @@ class _InfoBlock extends StatelessWidget {
           Text(
             body,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 13,
               height: 1.4,
               color: context.adaptiveTextPrimary,
@@ -671,7 +671,7 @@ Widget _axisLabel(BuildContext context, String text) {
   return Text(
     text,
     style: TextStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontSize: 9,
       color: context.adaptiveTextSecondary,
     ),

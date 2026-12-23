@@ -68,9 +68,9 @@ Widget _host(Widget child, Locale locale, double width, double scale) {
 void main() {
   setUpAll(() async {
     TestWidgetsFlutterBinding.ensureInitialized();
-    await (FontLoader('GoogleSansFlex')
-          ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Regular.ttf'))
-          ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Bold.ttf')))
+    await (FontLoader('Nunito')
+          ..addFont(rootBundle.load('assets/fonts/Nunito-Regular.ttf'))
+          ..addFont(rootBundle.load('assets/fonts/Nunito-Bold.ttf')))
         .load();
     await (FontLoader('NotoSansSC')
           ..addFont(rootBundle.load('assets/fonts/NotoSansSC-Regular.ttf'))

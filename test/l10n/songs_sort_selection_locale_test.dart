@@ -188,7 +188,7 @@ void main() {
   setUpAll(() async {
     TestWidgetsFlutterBinding.ensureInitialized();
     // Use the shipped fonts so popup/selection labels use real phone metrics.
-    for (final family in ['GoogleSansFlex', 'NotoSansSC']) {
+    for (final family in ['Nunito', 'NotoSansSC']) {
       await (FontLoader(family)
             ..addFont(rootBundle.load('assets/fonts/$family-Regular.ttf'))
             ..addFont(rootBundle.load('assets/fonts/$family-Bold.ttf')))

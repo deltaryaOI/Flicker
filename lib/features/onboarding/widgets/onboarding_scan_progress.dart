@@ -90,7 +90,7 @@ class _OnboardingScanProgressState extends State<OnboardingScanProgress>
           )
         : found;
     final textStyle = TextStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontFamilyFallback: AppTheme.fontFamilyFallback,
       color: widget.foreground,
       fontSize: 15,

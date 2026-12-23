@@ -13,7 +13,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get appRouterSubtitle =>
-      'Expérimental · Lisez une autre application via la sortie USB de Flick.';
+      'Expérimental · Lisez une autre application via la sortie USB de CupCall.';
 
   @override
   String get appRouterRoutingSection => 'Routage';
@@ -57,7 +57,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get appRouterCaptureExplanation =>
-      'Seul l’audio que l’application sélectionnée autorise Android à capturer peut être routé. Android peut le mixer ou le rééchantillonner avant que Flick ne le reçoive. Il ne s’agit pas d’une lecture bit-perfect vérifiée de la source au DAC, et la latence la rend inadaptée à la vidéo.';
+      'Seul l’audio que l’application sélectionnée autorise Android à capturer peut être routé. Android peut le mixer ou le rééchantillonner avant que CupCall ne le reçoive. Il ne s’agit pas d’une lecture bit-perfect vérifiée de la source au DAC, et la latence la rend inadaptée à la vidéo.';
 
   @override
   String get appRouterSource => 'Application musicale';
@@ -110,14 +110,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get appRouterAfterStart =>
-      'Ouvrez ensuite votre application musicale et lancez-y la lecture. La lecture dans Flick reste arrêtée jusqu’à ce que vous arrêtiez le routage et relanciez explicitement la lecture dans Flick.';
+      'Ouvrez ensuite votre application musicale et lancez-y la lecture. La lecture dans CupCall reste arrêtée jusqu’à ce que vous arrêtiez le routage et relanciez explicitement la lecture dans CupCall.';
 
   @override
   String get appRouterHowItWorks => 'Fonctionnement du routage';
 
   @override
   String get appRouterPermissions =>
-      'Android demandera l’accès audio (libellé microphone) et le consentement de capture. Flick capture uniquement la lecture, pas le microphone. Rien n’est enregistré ni envoyé sur le réseau.';
+      'Android demandera l’accès audio (libellé microphone) et le consentement de capture. CupCall capture uniquement la lecture, pas le microphone. Rien n’est enregistré ni envoyé sur le réseau.';
 
   @override
   String get appRouterPermissionDenied =>
@@ -134,7 +134,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Vérification des autorisations audio et USB…';
 
   @override
-  String get appRouterPreparing => 'Arrêt de la lecture dans Flick…';
+  String get appRouterPreparing => 'Arrêt de la lecture dans CupCall…';
 
   @override
   String get appRouterConsent => 'En attente du consentement Android…';
@@ -175,7 +175,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get appRouterDiagnosticsHint =>
-      'Copiez les détails de l’appareil, de l’application et du flux audio, sans aucune information audio ni piste. La dernière session n’est conservée que pendant l’exécution du processus Flick. Vérifiez le rapport avant de le partager.';
+      'Copiez les détails de l’appareil, de l’application et du flux audio, sans aucune information audio ni piste. La dernière session n’est conservée que pendant l’exécution du processus CupCall. Vérifiez le rapport avant de le partager.';
 
   @override
   String get appRouterDiagnosticsEmpty =>
@@ -223,14 +223,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get lockScreenVisualizerNoTrack =>
-      'Lancez une chanson dans Flick pour voir son spectre.';
+      'Lancez une chanson dans CupCall pour voir son spectre.';
 
   @override
   String get lockScreenVisualizerPaused => 'Lecture en pause';
 
   @override
   String get lockScreenVisualizerOpenFailed =>
-      'Impossible d’ouvrir. Gardez Flick déverrouillé, utilisez le PCM Standard ou du moteur audio Flick et autorisez l’accès au micro si demandé.';
+      'Impossible d’ouvrir. Gardez CupCall déverrouillé, utilisez le PCM Standard ou du moteur audio CupCall et autorisez l’accès au micro si demandé.';
 
   @override
   String get lockScreenVisualizerSimulatedTitle => 'AOD simulé (expérimental)';
@@ -253,7 +253,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get tourPlayer => 'Lecteur et file d’attente';
 
   @override
-  String get tourAppearance => 'Personnalisez Flick';
+  String get tourAppearance => 'Personnalisez CupCall';
 
   @override
   String get tourAudio => 'Audio et sortie';
@@ -388,7 +388,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get onboardingStartListening => 'Écouter ma musique';
 
   @override
-  String get onboardingExplore => 'Explorer Flick';
+  String get onboardingExplore => 'Explorer CupCall';
 
   @override
   String get musicImportChooseFolder => 'Choisir un dossier musical';
@@ -398,7 +398,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get musicImportPrivacy =>
-      'Flick peut trouver la musique dans la bibliothèque multimédia d’Android ou analyser les dossiers que vous choisissez. Gérez les sources plus tard dans les réglages.';
+      'CupCall peut trouver la musique dans la bibliothèque multimédia d’Android ou analyser les dossiers que vous choisissez. Gérez les sources plus tard dans les réglages.';
 
   @override
   String get musicImportPicking =>
@@ -468,7 +468,7 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String get filipinoDonationNote => 'Merci de soutenir Flick.';
+  String get filipinoDonationNote => 'Merci de soutenir CupCall.';
 
   @override
   String get playingLabel => 'Lecture';
@@ -483,7 +483,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get aNewerFlickBuildIsOn =>
-      'Une version plus récente de Flick est sur le Play Store.';
+      'Une version plus récente de CupCall est sur le Play Store.';
 
   @override
   String get aPlaylistWithThisNameAlready =>
@@ -527,7 +527,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get about => 'À propos';
 
   @override
-  String get aboutFlickPlayer => 'À propos du lecteur Flick';
+  String get aboutFlickPlayer => 'À propos du lecteur CupCall';
 
   @override
   String get aboutThisAlbum => 'À propos de cet album';
@@ -937,7 +937,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get allowFlickToRunWithoutAggressive =>
-      'Autoriser Flick à s’exécuter sans limites agressives en arrière-plan afin que les nouvelles analyses et les fonctionnalités en arrière-plan continuent de fonctionner';
+      'Autoriser CupCall à s’exécuter sans limites agressives en arrière-plan afin que les nouvelles analyses et les fonctionnalités en arrière-plan continuent de fonctionner';
 
   @override
   String get allowed => 'Autorisé';
@@ -1034,7 +1034,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get appInfo => 'Informations sur l’application';
 
   @override
-  String get appTitle => 'Lecteur Flick';
+  String get appTitle => 'Lecteur CupCall';
 
   @override
   String get appearance => 'Apparence';
@@ -1290,15 +1290,15 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get audioPathExplanationFallback =>
-      'Flick utilise un chemin de sortie de repli. Les détails ci-dessous en expliquent la raison.';
+      'CupCall utilise un chemin de sortie de repli. Les détails ci-dessous en expliquent la raison.';
 
   @override
   String get audioPathExplanationManaged =>
-      'Ce chemin est géré par Android ou l’appareil. Flick peut indiquer la configuration choisie, mais ces vérifications ne couvrent ni la santé de la charge utile USB ni l’identité octet par octet entre la source et le câble.';
+      'Ce chemin est géré par Android ou l’appareil. CupCall peut indiquer la configuration choisie, mais ces vérifications ne couvrent ni la santé de la charge utile USB ni l’identité octet par octet entre la source et le câble.';
 
   @override
   String get audioPathExplanationAndroidShared =>
-      'Ce chemin est géré par Android. Flick peut décrire la configuration choisie, mais ne peut ni observer la charge utile USB ni vérifier l’identité octet par octet entre la source et le câble.';
+      'Ce chemin est géré par Android. CupCall peut décrire la configuration choisie, mais ne peut ni observer la charge utile USB ni vérifier l’identité octet par octet entre la source et le câble.';
 
   @override
   String get audioPathExplanationNoDiagnostics =>
@@ -1639,7 +1639,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get bitPerfectDapInternalDisabledSoftware =>
-      'Bit-perfect (DAP interne) désactivé — le traitement de Flick est actif.';
+      'Bit-perfect (DAP interne) désactivé — le traitement de CupCall est actif.';
 
   @override
   String get bitPerfectDapInternalEnabledAll =>
@@ -1830,7 +1830,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get bypassAllDspEqDynamicsCrossfade =>
-      'Envoie l’audio pris en charge par le chemin interne natif du DAP sans l’EQ, la dynamique, le fondu enchaîné ni le traitement de vitesse de Flick. Désactivez cette option pour utiliser ces outils. Désactiver Bit-perfect (DAC USB) la désactive aussi.';
+      'Envoie l’audio pris en charge par le chemin interne natif du DAP sans l’EQ, la dynamique, le fondu enchaîné ni le traitement de vitesse de CupCall. Désactivez cette option pour utiliser ces outils. Désactiver Bit-perfect (DAC USB) la désactive aussi.';
 
   @override
   String get byteInterleavedLrlrStream => 'Octets entrelacés : flux LRLR';
@@ -1864,7 +1864,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get cameraAndPhotoLibraryAccessIs =>
-      'L’accès à l’appareil photo et à la photothèque est utilisé uniquement pour la fonction Flick Replay afin de créer des arrière-plans d’affiche personnalisés pour écouter des affiches récapitulatives. Les photos ne sont utilisées qu’à votre demande explicite et restent entièrement sur votre appareil. Aucune image n’est téléchargée ou transmise.';
+      'L’accès à l’appareil photo et à la photothèque est utilisé uniquement pour la fonction CupCall Replay afin de créer des arrière-plans d’affiche personnalisés pour écouter des affiches récapitulatives. Les photos ne sont utilisées qu’à votre demande explicite et restent entièrement sur votre appareil. Aucune image n’est téléchargée ou transmise.';
 
   @override
   String get cameraAndPhotos => 'Appareil photo et photos';
@@ -2024,7 +2024,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get cityBeats => 'Battements de la ville';
 
   @override
-  String get claimedByFlick => 'Réclamé par Flick';
+  String get claimedByFlick => 'Réclamé par CupCall';
 
   @override
   String get cleanStraightLineWithPrecisionScrubbing =>
@@ -2346,7 +2346,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get couldNotOpenKoFiPlease =>
-      'Impossible d’ouvrir Ko-fi. Veuillez réessayer.';
+      'Impossible d’ouvrir Saweria. Veuillez réessayer.';
 
   @override
   String get couldNotOpenLink => 'Impossible d’ouvrir le lien';
@@ -2461,7 +2461,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get dragEachFrequencyBandSlider =>
-      'Faites glisser chaque curseur de bande de fréquence pour façonner le son. L’égaliseur s’applique à l’ensemble du système à la sortie du Flick.';
+      'Faites glisser chaque curseur de bande de fréquence pour façonner le son. L’égaliseur s’applique à l’ensemble du système à la sortie du CupCall.';
 
   @override
   String get dragScrollHandle => 'Faites glisser la poignée de défilement';
@@ -2520,7 +2520,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get flickFetchesLyricsAutomaticallyWhen =>
-      'Flick récupère automatiquement les paroles lorsqu’elles sont disponibles. Vous pouvez également les coller ou les modifier manuellement.';
+      'CupCall récupère automatiquement les paroles lorsqu’elles sont disponibles. Vous pouvez également les coller ou les modifier manuellement.';
 
   @override
   String get folderPlayback => 'Lecture de dossier';
@@ -2591,7 +2591,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get longPressYourHomeScreen =>
-      'Appuyez longuement sur votre écran d’accueil → Ajouter un widget → Flick. Choisissez une taille et déposez-la sur l’écran d’accueil.';
+      'Appuyez longuement sur votre écran d’accueil → Ajouter un widget → CupCall. Choisissez une taille et déposez-la sur l’écran d’accueil.';
 
   @override
   String get manageScanFoldersTriggerRescans =>
@@ -2847,7 +2847,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get theSongsTabListsEvery =>
-      'L’onglet Titres répertorie toutes les pistes analysées par Flick. Faites défiler pour parcourir ou utilisez la barre de recherche pour filtrer par titre ou artiste.';
+      'L’onglet Titres répertorie toutes les pistes analysées par CupCall. Faites défiler pour parcourir ou utilisez la barre de recherche pour filtrer par titre ou artiste.';
 
   @override
   String get theWidgetShowsCurrentTrack =>
@@ -3244,7 +3244,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get defaultAndroidPlaybackEngineUsedBy =>
-      'Moteur de lecture Android par défaut utilisé actuellement par Flick.';
+      'Moteur de lecture Android par défaut utilisé actuellement par CupCall.';
 
   @override
   String get defaultAndroidPlayerPlaysEverything =>
@@ -3502,7 +3502,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get downloadTheLatestApkFromFlick =>
-      'Téléchargez le dernier APK depuis flick-player.site';
+      'Téléchargez le dernier APK depuis GitHub';
 
   @override
   String get downloadUpdate => 'Télécharger la mise à jour';
@@ -4130,55 +4130,55 @@ class AppLocalizationsFr extends AppLocalizations {
   String get flatResponse => 'Réponse plate';
 
   @override
-  String get flick => 'Flick';
+  String get flick => 'CupCall';
 
   @override
   String get flickCanAttemptToPreferA =>
-      'Flick peut tenter de préférer un codec spécifique ci-dessus, mais le succès dépend de votre appareil, de votre casque et de la version de Android. Le forçage du codec utilise une API système cachée et peut ne pas fonctionner sur les appareils non rootés.';
+      'CupCall peut tenter de préférer un codec spécifique ci-dessus, mais le succès dépend de votre appareil, de votre casque et de la version de Android. Le forçage du codec utilise une API système cachée et peut ne pas fonctionner sur les appareils non rootés.';
 
   @override
   String get flickCanReceivePlaybackHandoffsFrom =>
-      'Flick peut recevoir des transferts de lecture depuis Latch (une autre application Moss). Les intentions de lecture contiennent uniquement les chemins/métadonnées des fichiers de chansons. Aucune donnée personnelle n’est échangée. L’intégration est entièrement locale.';
+      'CupCall peut recevoir des transferts de lecture depuis Latch (une autre application Moss). Les intentions de lecture contiennent uniquement les chemins/métadonnées des fichiers de chansons. Aucune donnée personnelle n’est échangée. L’intégration est entièrement locale.';
 
   @override
   String get flickChecksFlickPlayerSiteFor =>
-      'Flick vérifie les mises à jour sur GitHub Releases chaque fois que vous êtes en ligne';
+      'CupCall vérifie les mises à jour sur GitHub Releases chaque fois que vous êtes en ligne';
 
   @override
   String get flickIsBuiltAndMaintainedBy =>
-      'Flick est construit et entretenu par une seule personne sans budget. Pas d’équipe, pas de financement, pas de publicité.';
+      'CupCall est construit et entretenu par une seule personne sans budget. Pas d’équipe, pas de financement, pas de publicité.';
 
   @override
-  String get flickLogs => 'Journaux Flick';
+  String get flickLogs => 'Journaux CupCall';
 
   @override
   String get flickNoLongerHasPermissionToEditThisFile =>
-      'Flick n’a plus l’autorisation de modifier ce fichier. Ajoutez à nouveau son dossier dans les réglages pour accorder l’accès en modification, puis réessayez.';
+      'CupCall n’a plus l’autorisation de modifier ce fichier. Ajoutez à nouveau son dossier dans les réglages pour accorder l’accès en modification, puis réessayez.';
 
   @override
-  String get flickPlayer => 'Lecteur Flick';
+  String get flickPlayer => 'Lecteur CupCall';
 
   @override
   String get flickPlayerDoesNotCollectStore =>
-      'Flick Player ne nécessite aucun compte et ne collecte ni informations personnelles, ni analyses d’utilisation, ni rapports d’erreur, ni identifiants publicitaires. Nous ne vendons pas vos données et n’envoyons pas votre bibliothèque ni votre historique d’écoute à nos serveurs. Les intégrations facultatives envoient des données directement aux services que vous activez ; consultez les sections ci-dessous.';
+      'CupCall Player ne nécessite aucun compte et ne collecte ni informations personnelles, ni analyses d’utilisation, ni rapports d’erreur, ni identifiants publicitaires. Nous ne vendons pas vos données et n’envoyons pas votre bibliothèque ni votre historique d’écoute à nos serveurs. Les intégrations facultatives envoient des données directement aux services que vous activez ; consultez les sections ci-dessous.';
 
   @override
-  String get flickPreview => 'Aperçu Flick';
+  String get flickPreview => 'Aperçu CupCall';
 
   @override
-  String get flickReplay => 'Flick Replay';
+  String get flickReplay => 'CupCall Replay';
 
   @override
   String get flickScansForPlayStoreUpdates =>
-      'Flick recherche les mises à jour du Play Store chaque fois que vous êtes en ligne';
+      'CupCall recherche les mises à jour du Play Store chaque fois que vous êtes en ligne';
 
   @override
   String get flickWillAlwaysBeFreeDonations =>
-      'Flick sera toujours gratuit. Les dons maintiennent le projet en vie sans paywalls ni abonnements.';
+      'CupCall sera toujours gratuit. Les dons maintiennent le projet en vie sans paywalls ni abonnements.';
 
   @override
   String get flickWillForceYourChosenCodec =>
-      'Flick forcera le codec choisi lors de la connexion';
+      'CupCall forcera le codec choisi lors de la connexion';
 
   @override
   String get flickplayer => 'FlickPlayer';
@@ -4376,7 +4376,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get getTheLatestApkFromFlick =>
-      'Obtenez le dernier APK sur flick-player.site';
+      'Obtenez le dernier APK sur GitHub';
 
   @override
   String get getYourApiCredentials =>
@@ -4521,10 +4521,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get highPass => 'Passe-haut';
 
   @override
-  String get highQuality => 'Moteur audio Flick';
+  String get highQuality => 'Moteur audio CupCall';
 
   @override
-  String get highQualityEngine => 'Moteur audio Flick';
+  String get highQualityEngine => 'Moteur audio CupCall';
 
   @override
   String get highQualityWidelySupported => 'Efficace, largement pris en charge';
@@ -4795,7 +4795,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get jumpToTheFlickListingAnd =>
-      'Accédez à la liste Flick et mettez à jour à partir de là';
+      'Accédez à la liste CupCall et mettez à jour à partir de là';
 
   @override
   String get jun => 'juin';
@@ -4831,7 +4831,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Continuez ainsi. Ouvert demain pour ajouter un autre jour.';
 
   @override
-  String get keepListeningWithFlick => 'Continuez à écouter avec Flick';
+  String get keepListeningWithFlick => 'Continuez à écouter avec CupCall';
 
   @override
   String get keepMiniPlayerAndNavVisible =>
@@ -4911,7 +4911,7 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String get koFi => 'Ko-fi';
+  String get koFi => 'Saweria';
 
   @override
   String get label => 'Étiquette';
@@ -5081,7 +5081,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get letsFlickScanYourEntireLibrary =>
-      'Permet à Flick d’analyser directement l’intégralité de votre bibliothèque, y compris les fichiers DSD/DSF/WavPack que certains appareils cachent dans l’index multimédia du système';
+      'Permet à CupCall d’analyser directement l’intégralité de votre bibliothèque, y compris les fichiers DSD/DSF/WavPack que certains appareils cachent dans l’index multimédia du système';
 
   @override
   String get level => 'Niveau';
@@ -5193,7 +5193,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String listeningToByOnFlick(Object arg1, Object arg2) {
-    return 'Ecoute de $arg1 par $arg2 sur Flick';
+    return 'Ecoute de $arg1 par $arg2 sur CupCall';
   }
 
   @override
@@ -5270,7 +5270,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get lookingForTheLatestFlickRelease =>
-      'Vous recherchez dès maintenant la dernière version du Flick';
+      'Vous recherchez dès maintenant la dernière version du CupCall';
 
   @override
   String get lookingForTheLatestPlayStore =>
@@ -5828,7 +5828,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'DSD natif — Expérimental (peut être bogué)';
 
   @override
-  String get nativeFlickPresetFormat => 'Format prédéfini natif Flick';
+  String get nativeFlickPresetFormat => 'Format prédéfini natif CupCall';
 
   @override
   String get naturalEqualizerFeelResponsiveYetSmooth =>
@@ -6265,7 +6265,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get openThePlayStoreToInstall =>
-      'Ouvrez le Play Store pour installer la dernière version de Flick';
+      'Ouvrez le Play Store pour installer la dernière version de CupCall';
 
   @override
   String get openedFromLocker => 'Ouvert depuis Latch';
@@ -6964,7 +6964,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get reconnectToWiFiOrMobile =>
-      'Reconnectez-vous au Wi-Fi ou aux données mobiles pour que le Flick puisse scanner à nouveau';
+      'Reconnectez-vous au Wi-Fi ou aux données mobiles pour que le CupCall puisse scanner à nouveau';
 
   @override
   String get reconnectionFailed => 'Échec de la reconnexion';
@@ -7276,7 +7276,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Redémarrez votre appareil pour appliquer les modifications du format de sortie.';
 
   @override
-  String get restartingFlick => 'Redémarrage du Flick';
+  String get restartingFlick => 'Redémarrage du CupCall';
 
   @override
   String get restoreDefaultProgressBarSize =>
@@ -7419,7 +7419,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get saveCreatesAnLrcFileIf =>
-      'Enregistrer crée un fichier `.lrc`. Si certaines lignes ne sont pas encore tamponnées, Flick remplit automatiquement leurs temps pour que le fichier reste utilisable. Les lignes avec des mots entièrement tamponnés sont exportées avec un timing karaoké par mot.';
+      'Enregistrer crée un fichier `.lrc`. Si certaines lignes ne sont pas encore tamponnées, CupCall remplit automatiquement leurs temps pour que le fichier reste utilisable. Les lignes avec des mots entièrement tamponnés sont exportées avec un timing karaoké par mot.';
 
   @override
   String get saveCurrentAsPreset => 'Enregistrer le courant comme préréglage';
@@ -7429,7 +7429,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Enregistrer / personnaliser le bilan d’écoute';
 
   @override
-  String get saveInFlick => 'Enregistrer dans Flick';
+  String get saveInFlick => 'Enregistrer dans CupCall';
 
   @override
   String get saveLogs => 'Enregistrer les journaux';
@@ -7522,7 +7522,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get scanIssuePermission =>
-      'Flick a perdu l’accès à ce dossier. Autorisez à nouveau l’accès ou sélectionnez le dossier, puis réessayez.';
+      'CupCall a perdu l’accès à ce dossier. Autorisez à nouveau l’accès ou sélectionnez le dossier, puis réessayez.';
 
   @override
   String get scanIssueStorage =>
@@ -8298,7 +8298,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get smbDecodeFailed =>
-      'Le fichier SMB a été téléchargé, mais la lecture n’a pas pu démarrer. Essayez le même fichier en local dans Flick et vérifiez la sortie audio sélectionnée.';
+      'Le fichier SMB a été téléchargé, mais la lecture n’a pas pu démarrer. Essayez le même fichier en local dans CupCall et vérifiez la sortie audio sélectionnée.';
 
   @override
   String get smbOperationFailed =>
@@ -8575,7 +8575,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get startupTabAutomaticDescription =>
-      'Utiliser l’onglet par défaut au démarrage de Flick';
+      'Utiliser l’onglet par défaut au démarrage de CupCall';
 
   @override
   String get sortFilter => 'Trier et filtrer';
@@ -8784,13 +8784,13 @@ class AppLocalizationsFr extends AppLocalizations {
       'Soutenir le développement sur Buy Me a Coffee';
 
   @override
-  String get supportDevelopmentOnKoFi => 'Support au développement sur Ko-fi';
+  String get supportDevelopmentOnKoFi => 'Support au développement sur Saweria';
 
   @override
-  String get supportFlick => 'Soutenir Flick';
+  String get supportFlick => 'Soutenir CupCall';
 
   @override
-  String get supportFlickOnKoFi => 'Prise en charge de Flick sur Ko-fi';
+  String get supportFlickOnKoFi => 'Prise en charge de CupCall sur Saweria';
 
   @override
   String get surfaceShading => 'Ombrage de surface';
@@ -8999,7 +8999,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get thisAppIsBuiltByA =>
-      'Cette application est construite par un développeur solo avec un budget nul. Si vous aimez l’audio haute fidélité, pensez à soutenir son développement sur Ko-fi.';
+      'Cette application est construite par un développeur solo avec un budget nul. Si vous aimez l’audio haute fidélité, pensez à soutenir son développement sur Saweria.';
 
   @override
   String get thisClearsYourCurrentDayStreak =>
@@ -9417,7 +9417,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get aNewerFlickBuildOnGithub =>
-      'Une version plus récente de Flick est disponible sur GitHub.';
+      'Une version plus récente de CupCall est disponible sur GitHub.';
 
   @override
   String get betaUpdateAvailable => 'Mise à jour bêta disponible';
@@ -9443,7 +9443,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get updateChannelStableSubtitle =>
-      'Proposer uniquement les versions de Flick entièrement publiées.';
+      'Proposer uniquement les versions de CupCall entièrement publiées.';
 
   @override
   String get updateChannelBeta => 'Préversions';
@@ -9577,7 +9577,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get useExistingFileInTheLyrics =>
-      '- \"Utiliser un fichier existant\" dans le panneau des paroles relie un fichier `.lrc`, `.txt` ou `.xml`.\n- Si certaines lignes ne sont pas tamponnées, Flick remplit automatiquement leurs horaires.\n- Enregistrez les écritures à côté de la chanson lorsque cela est possible, sinon Flick stocke une copie liée.';
+      '- \"Utiliser un fichier existant\" dans le panneau des paroles relie un fichier `.lrc`, `.txt` ou `.xml`.\n- Si certaines lignes ne sont pas tamponnées, CupCall remplit automatiquement leurs horaires.\n- Enregistrez les écritures à côté de la chanson lorsque cela est possible, sinon CupCall stocke une copie liée.';
 
   @override
   String get useFilesystemLevelScanningInsteadOf =>
@@ -9698,7 +9698,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get visualizerAnimationsOffApp =>
-      'Les animations sont désactivées dans Flick. Activez-les dans Réglages → Interface → Animations pour animer le visualiseur.';
+      'Les animations sont désactivées dans CupCall. Activez-les dans Réglages → Interface → Animations pour animer le visualiseur.';
 
   @override
   String get visualizerAnimationsOffSystem =>
@@ -9713,10 +9713,10 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get visualizerUnavailableBitPerfectBody =>
-      'Le mode bit-perfect contourne le traitement sur le chemin USB direct, il n’y a donc pas de flux traité à analyser. Passez au moteur audio Flick pour utiliser le visualiseur en direct.';
+      'Le mode bit-perfect contourne le traitement sur le chemin USB direct, il n’y a donc pas de flux traité à analyser. Passez au moteur audio CupCall pour utiliser le visualiseur en direct.';
 
   @override
-  String get visualizerSwitchToHighQuality => 'Passer au moteur audio Flick';
+  String get visualizerSwitchToHighQuality => 'Passer au moteur audio CupCall';
 
   @override
   String get visualizerKeepBitPerfect => 'Conserver le bit-perfect';
@@ -9726,7 +9726,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get visualizerSourceRustBody =>
-      'Calculé à partir du flux PCM du moteur audio Flick. Aucune autorisation de microphone n’est nécessaire.';
+      'Calculé à partir du flux PCM du moteur audio CupCall. Aucune autorisation de microphone n’est nécessaire.';
 
   @override
   String get visualizerSourceLiveAndroid => 'Source : direct (Android)';
@@ -9743,7 +9743,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get visualizerStandardMicBody =>
-      'Le visualiseur Android lit le mix de sortie du moteur Standard. Flick n’enregistre ni ne stocke l’audio. Le moteur audio Flick utilise sa propre FFT et n’a pas besoin de cette autorisation.';
+      'Le visualiseur Android lit le mix de sortie du moteur Standard. CupCall n’enregistre ni ne stocke l’audio. Le moteur audio CupCall utilise sa propre FFT et n’a pas besoin de cette autorisation.';
 
   @override
   String get visualizerUnavailableDsdTitle =>
@@ -9819,7 +9819,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get usbHardwareVolumeUnavailable =>
-      'Le réglage matériel du volume USB n’est pas disponible dans Flick. En sortie bit-perfect, utilisez les commandes physiques de l’appareil. Pour régler le volume dans l’application, lisez en PCM avec le mode bit-perfect désactivé.';
+      'Le réglage matériel du volume USB n’est pas disponible dans CupCall. En sortie bit-perfect, utilisez les commandes physiques de l’appareil. Pour régler le volume dans l’application, lisez en PCM avec le mode bit-perfect désactivé.';
 
   @override
   String usbHardwareVolumeError(String reason) {
@@ -9897,7 +9897,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get welcomeBackLetSStartA => 'Bon retour – commençons une séquence.';
 
   @override
-  String get welcomeToFlick => 'Bienvenue sur Flick !';
+  String get welcomeToFlick => 'Bienvenue sur CupCall !';
 
   @override
   String get whatItShows => 'Ce que ça montre';
@@ -10027,7 +10027,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get youAlreadyHaveTheLatestFlick =>
-      'Vous disposez déjà de la dernière version de Flick';
+      'Vous disposez déjà de la dernière version de CupCall';
 
   @override
   String get youAlreadyHaveTheLatestPlay =>
@@ -10089,7 +10089,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get yourListensWillRemainOnListenbrainz =>
-      'Vos écoutes resteront sur ListenBrainz, mais Flick cessera de les soumettre.';
+      'Vos écoutes resteront sur ListenBrainz, mais CupCall cessera de les soumettre.';
 
   @override
   String get yourLogsAreUploadedToDpaste =>
@@ -10115,7 +10115,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get yourNewAudioEngineIsReady =>
-      'Votre nouveau moteur audio est prêt. Redémarrez Flick pour l’appliquer.';
+      'Votre nouveau moteur audio est prêt. Redémarrez CupCall pour l’appliquer.';
 
   @override
   String get yourNextFavoriteIsWaiting => 'Votre prochain favori vous attend.';
@@ -10128,7 +10128,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get yourScrobblingHistoryWillRemainOn =>
-      'Votre historique de scrobble restera sur Last.fm, mais Flick cessera d’envoyer des scrobbles.';
+      'Votre historique de scrobble restera sur Last.fm, mais CupCall cessera d’envoyer des scrobbles.';
 
   @override
   String get yourSessionHistory => 'Historique de vos sessions';
@@ -10365,35 +10365,35 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get integrationsPrivacyIntro =>
-      'Flick n’a ni compte ni cloud. Les données vont uniquement aux services que vous connectez.';
+      'CupCall n’a ni compte ni cloud. Les données vont uniquement aux services que vous connectez.';
 
   @override
   String get integrationsLastFmHeading => 'Last.fm';
 
   @override
   String get integrationsLastFmBody =>
-      'Lorsque vous scrobblez, Flick envoie le titre de la piste, l’artiste, l’album et l’heure de lecture à Last.fm. Votre clé de connexion est stockée chiffrée sur ce téléphone.';
+      'Lorsque vous scrobblez, CupCall envoie le titre de la piste, l’artiste, l’album et l’heure de lecture à Last.fm. Votre clé de connexion est stockée chiffrée sur ce téléphone.';
 
   @override
   String get integrationsListenBrainzHeading => 'ListenBrainz';
 
   @override
   String get integrationsListenBrainzBody =>
-      'Lorsque vous écoutez, Flick envoie les mêmes détails d’écoute à ListenBrainz. Votre jeton est stocké chiffré sur ce téléphone.';
+      'Lorsque vous écoutez, CupCall envoie les mêmes détails d’écoute à ListenBrainz. Votre jeton est stocké chiffré sur ce téléphone.';
 
   @override
   String get integrationsAppleMusicHeading => 'Catalogue Apple Music';
 
   @override
   String get integrationsAppleMusicBody =>
-      'Les noms d’album, d’artiste et de chanson sont envoyés à Apple lorsque Flick recherche une pochette ou des métadonnées. Aucun compte ni mot de passe Apple n’est utilisé.';
+      'Les noms d’album, d’artiste et de chanson sont envoyés à Apple lorsque CupCall recherche une pochette ou des métadonnées. Aucun compte ni mot de passe Apple n’est utilisé.';
 
   @override
   String get integrationsDisconnectHeading => 'Après la déconnexion';
 
   @override
   String get integrationsDisconnectBody =>
-      'Flick cesse d’envoyer de nouvelles données. Les scrobbles passés restent sur le service jusqu’à ce que vous les supprimiez.';
+      'CupCall cesse d’envoyer de nouvelles données. Les scrobbles passés restent sur le service jusqu’à ce que vous les supprimiez.';
 
   @override
   String get networkPrivacyNoteTitle => 'Fonctionnement des connexions';
@@ -10407,7 +10407,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get networkPrivacyIntro =>
-      'Flick se connecte directement au serveur que vous ajoutez. Rien ne transite par un serveur Flick.';
+      'CupCall se connecte directement au serveur que vous ajoutez. Rien ne transite par un serveur CupCall.';
 
   @override
   String get networkCredentialsHeading => 'Connexion';
@@ -10442,7 +10442,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get networkBackupBody =>
-      'La sauvegarde Android et le transfert de téléphone à téléphone ignorent les identifiants enregistrés et la base de données de Flick. Ajoutez à nouveau le serveur sur un nouveau téléphone. Votre musique reste sur le serveur.';
+      'La sauvegarde Android et le transfert de téléphone à téléphone ignorent les identifiants enregistrés et la base de données de CupCall. Ajoutez à nouveau le serveur sur un nouveau téléphone. Votre musique reste sur le serveur.';
 
   @override
   String get castPrivacyNoteTitle => 'Ce que le récepteur peut voir';
@@ -10502,7 +10502,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get discordPresenceSetupBody =>
-      '1. Installez l’application Discord pour Android et connectez-vous sur cet appareil.\n2. Lancez une piste dans Flick.\n3. Activez Discord Rich Presence.\n4. Ouvrez votre profil Discord pour vérifier. La mise en pause ou l’arrêt efface l’affichage.\n\nSi l’option reste indisponible, cette version a été compilée sans le SDK Discord Social. Une compilation personnalisée nécessite discord_partner_sdk.aar (SDK Social 1.10.18247 ou version ultérieure ; dernière version 1.11.24259 en novembre 2026) et un identifiant d’application Discord.';
+      '1. Installez l’application Discord pour Android et connectez-vous sur cet appareil.\n2. Lancez une piste dans CupCall.\n3. Activez Discord Rich Presence.\n4. Ouvrez votre profil Discord pour vérifier. La mise en pause ou l’arrêt efface l’affichage.\n\nSi l’option reste indisponible, cette version a été compilée sans le SDK Discord Social. Une compilation personnalisée nécessite discord_partner_sdk.aar (SDK Social 1.10.18247 ou version ultérieure ; dernière version 1.11.24259 en novembre 2026) et un identifiant d’application Discord.';
 
   @override
   String get discordPresenceHowItWorksHeading => 'Fonctionnement';
@@ -10533,7 +10533,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get integrationsDiscordBody =>
-      'Pendant la lecture, Flick envoie à Discord la piste, l’artiste, l’album et la pochette en cours, ainsi qu’un minuteur en direct. Si la pochette est stockée uniquement sur votre appareil, Flick recherche l’album via l’API publique Apple iTunes Search. Rien n’est envoyé tant que vous n’activez pas cette option.';
+      'Pendant la lecture, CupCall envoie à Discord la piste, l’artiste, l’album et la pochette en cours, ainsi qu’un minuteur en direct. Si la pochette est stockée uniquement sur votre appareil, CupCall recherche l’album via l’API publique Apple iTunes Search. Rien n’est envoyé tant que vous n’activez pas cette option.';
 
   @override
   String get showOutlineBorders => 'Afficher les bordures';
@@ -10551,7 +10551,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get networkIntegrationsBody =>
-      'Les intégrations facultatives envoient des données directement aux services que vous activez : Last.fm, ListenBrainz, vos serveurs Subsonic/Jellyfin/Emby/WebDAV/UPnP/DLNA/SMB, les paroles LRCLib, Discord Rich Presence et les récepteurs de diffusion. Ces services reçoivent les données de requête nécessaires à la fonctionnalité, ainsi que des données techniques standard comme votre adresse IP et l’heure de la requête. Flick n’exploite aucun serveur qui reçoit votre bibliothèque ou vos données d’écoute.';
+      'Les intégrations facultatives envoient des données directement aux services que vous activez : Last.fm, ListenBrainz, vos serveurs Subsonic/Jellyfin/Emby/WebDAV/UPnP/DLNA/SMB, les paroles LRCLib, Discord Rich Presence et les récepteurs de diffusion. Ces services reçoivent les données de requête nécessaires à la fonctionnalité, ainsi que des données techniques standard comme votre adresse IP et l’heure de la requête. CupCall n’exploite aucun serveur qui reçoit votre bibliothèque ou vos données d’écoute.';
 
   @override
   String get otherDevicePermissions => 'Autres autorisations de l’appareil';
@@ -10572,12 +10572,12 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String hearingSafetyBodyPercent(int percent) {
-    return 'Pour protéger votre audition, Flick a réglé le volume à $percent % pour cet appareil. Vous pouvez l’augmenter à tout moment.';
+    return 'Pour protéger votre audition, CupCall a réglé le volume à $percent % pour cet appareil. Vous pouvez l’augmenter à tout moment.';
   }
 
   @override
   String hearingSafetyBodyPercentDb(int percent, String db) {
-    return 'Pour protéger votre audition, Flick a réglé le volume à $percent % ($db dB) pour cet appareil. Vous pouvez l’augmenter à tout moment.';
+    return 'Pour protéger votre audition, CupCall a réglé le volume à $percent % ($db dB) pour cet appareil. Vous pouvez l’augmenter à tout moment.';
   }
 
   @override
@@ -10588,7 +10588,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get usbDacCompatibilitySubtitle =>
-      'Voir quels DAC ont été testés avec Flick par la communauté';
+      'Voir quels DAC ont été testés avec CupCall par la communauté';
 
   @override
   String get usbDacCompatibilityScope =>
@@ -10609,7 +10609,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get usbDacCompatibilityReportDetails =>
-      'Dans votre retour, indiquez le modèle du DAC, votre appareil et sa version d’Android, la version de Flick, le mode de lecture (PCM, DoP ou DSD natif) et le résultat observé.';
+      'Dans votre retour, indiquez le modèle du DAC, votre appareil et sa version d’Android, la version de CupCall, le mode de lecture (PCM, DoP ou DSD natif) et le résultat observé.';
 
   @override
   String get usbDacCompatibilityShareResult => 'Partagez votre retour';
@@ -10633,7 +10633,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String experimentalDsdBody(String rate) {
-    return 'Flick peut décoder les sources $rate, mais la lecture à cette résolution n’a pas encore été vérifiée sur un matériel compatible.';
+    return 'CupCall peut décoder les sources $rate, mais la lecture à cette résolution n’a pas encore été vérifiée sur un matériel compatible.';
   }
 
   @override
@@ -10642,7 +10642,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String experimentalDsdOncePerResolution(String rate) {
-    return 'Cet avertissement apparaît une fois pour $rate. Si vous annulez, Flick vous le redemandera la prochaine fois que vous lirez une piste $rate.';
+    return 'Cet avertissement apparaît une fois pour $rate. Si vous annulez, CupCall vous le redemandera la prochaine fois que vous lirez une piste $rate.';
   }
 
   @override
@@ -10770,11 +10770,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get tvListeningStartHint =>
-      'La lecture de Flick se met en pause au démarrage du récepteur.';
+      'La lecture de CupCall se met en pause au démarrage du récepteur.';
 
   @override
   String get tvListeningUnsupported =>
-      'L’écoute TV nécessite une version récente de Flick sur Android.';
+      'L’écoute TV nécessite une version récente de CupCall sur Android.';
 
   @override
   String get tvListeningStartFailed =>
@@ -10862,7 +10862,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Chaque mot s’illumine en douceur pendant qu’il est chanté.';
 
   @override
-  String get flickInsights => 'Flick Insights';
+  String get flickInsights => 'CupCall Insights';
 
   @override
   String get flickInsightsSubtitle =>
@@ -10931,7 +10931,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get insightBitPerfectHow =>
-      'Les contrôles de chaîne de Flick couvrent la route active, le verrouillage du format et de l’horloge, la santé du flux et la continuité du transport. Flick ne mesure pas de bout en bout l’identité entre la source et le câble, et ces contrôles n’établissent ni la réception par un DAC externe ni la sortie analogique.';
+      'Les contrôles de chaîne de CupCall couvrent la route active, le verrouillage du format et de l’horloge, la santé du flux et la continuité du transport. CupCall ne mesure pas de bout en bout l’identité entre la source et le câble, et ces contrôles n’établissent ni la réception par un DAC externe ni la sortie analogique.';
 
   @override
   String get insightBitPerfectPractice =>
@@ -10939,7 +10939,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get insightBitPerfectEvidence =>
-      'Des normes comme USB Audio Class 2.0 définissent le comportement du transport et de l’horloge, et les diagnostics peuvent signaler la configuration et la santé du flux. Confirmer chaque bit d’un fichier jusqu’à un appareil externe exigerait de mesurer sur l’appareil lui-même, ce que Flick ne prétend pas faire.';
+      'Des normes comme USB Audio Class 2.0 définissent le comportement du transport et de l’horloge, et les diagnostics peuvent signaler la configuration et la santé du flux. Confirmer chaque bit d’un fichier jusqu’à un appareil externe exigerait de mesurer sur l’appareil lui-même, ce que CupCall ne prétend pas faire.';
 
   @override
   String get insightSampleRatesTitle => 'Fréquences d’échantillonnage';
@@ -11049,7 +11049,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get insightDsdPractice =>
-      'Flick peut transmettre du DSD natif à des DAC USB compatibles ou utiliser DoP lorsque l’appareil prend en charge le DSD sur PCM ; certaines routes nécessitent une conversion en PCM. Utilisez la chaîne que votre appareil gère proprement et ne supposez pas qu’une version DSD du même master sonnera différemment si le mastering est équivalent.';
+      'CupCall peut transmettre du DSD natif à des DAC USB compatibles ou utiliser DoP lorsque l’appareil prend en charge le DSD sur PCM ; certaines routes nécessitent une conversion en PCM. Utilisez la chaîne que votre appareil gère proprement et ne supposez pas qu’une version DSD du même master sonnera différemment si le mastering est équivalent.';
 
   @override
   String get insightDsdEvidence =>
@@ -11083,7 +11083,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get labIntro =>
-      'Choisissez une chanson de votre bibliothèque et écoutez une différence contrôlée. Flick prépare deux versions à la même fréquence de sortie, bascule à la même position d’échantillon et garde la comparaison neutre.';
+      'Choisissez une chanson de votre bibliothèque et écoutez une différence contrôlée. CupCall prépare deux versions à la même fréquence de sortie, bascule à la même position d’échantillon et garde la comparaison neutre.';
 
   @override
   String get labFileA => 'Version A';
@@ -11463,7 +11463,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get scanIssueAutomaticPermission =>
-      'Flick a besoin d’accéder aux fichiers audio pour trouver la musique automatiquement. Autorisez l’accès puis réessayez.';
+      'CupCall a besoin d’accéder aux fichiers audio pour trouver la musique automatiquement. Autorisez l’accès puis réessayez.';
 
   @override
   String get batterySaver => 'Économie de batterie';
@@ -11499,7 +11499,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get batterySaverAlwaysOnDescription =>
-      'Utiliser des effets réduits dès que Flick est ouvert';
+      'Utiliser des effets réduits dès que CupCall est ouvert';
 
   @override
   String get batterySaverOff => 'Désactivée';

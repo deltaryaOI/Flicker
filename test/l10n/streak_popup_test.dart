@@ -77,9 +77,9 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUpAll(() async {
     // Measure localized wrapping with the same font metrics as the app.
-    await (FontLoader('GoogleSansFlex')
-          ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Regular.ttf'))
-          ..addFont(rootBundle.load('assets/fonts/GoogleSansFlex-Bold.ttf')))
+    await (FontLoader('Nunito')
+          ..addFont(rootBundle.load('assets/fonts/Nunito-Regular.ttf'))
+          ..addFont(rootBundle.load('assets/fonts/Nunito-Bold.ttf')))
         .load();
   });
 

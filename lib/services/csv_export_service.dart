@@ -94,7 +94,7 @@ class CsvExportService {
   String _buildCsv(ListeningRecap recap) {
     final buf = StringBuffer();
 
-    buf.writeln('Flick Replay — ${_periodLabel(recap)} Recap');
+    buf.writeln('CupCall Replay — ${_periodLabel(recap)} Recap');
     buf.writeln();
     buf.writeln('Period: ${_formatDateTime(recap.start)} → ${_formatDateTime(recap.endExclusive)}');
     buf.writeln('Total Plays: ${recap.totalPlays}');

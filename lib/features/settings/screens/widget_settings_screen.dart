@@ -1137,7 +1137,7 @@ class _WidgetTextPreviewState extends State<_WidgetTextPreview> {
                       child: Text(
                         _sizeLabels[i],
                         style: TextStyle(
-                          fontFamily: 'GoogleSansFlex',
+                          fontFamily: 'Nunito',
                           fontSize: 12,
                           fontWeight: FontWeight.w600,
                           color: selected
@@ -1173,7 +1173,7 @@ class _WidgetTextPreviewState extends State<_WidgetTextPreview> {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontWeight: FontWeight.w700,
                   fontSize: titleSp,
                   color: Colors.white,
@@ -1185,7 +1185,7 @@ class _WidgetTextPreviewState extends State<_WidgetTextPreview> {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: artistSp,
                   color: widget.accentColor,
                 ),

@@ -144,7 +144,7 @@ class _BitPerfectCapsuleState extends State<BitPerfectCapsule>
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: widget.fontSize,
                   fontWeight: FontWeight.w600,
                   color: textColor,

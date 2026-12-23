@@ -75,7 +75,7 @@ class _VolumeBottomSheetState extends State<VolumeBottomSheet> {
               Text(
                 l10n.volume,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 18,
                   fontWeight: FontWeight.bold,
                   color: AppColors.textPrimary,
@@ -86,7 +86,7 @@ class _VolumeBottomSheetState extends State<VolumeBottomSheet> {
                 isAvailable ? '${(currentVolume * 100).round()}%' : '—',
                 semanticsLabel: isAvailable ? null : l10n.unavailable2,
                 style: const TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 16,
                   fontWeight: FontWeight.w600,
                   color: AppColors.textSecondary,

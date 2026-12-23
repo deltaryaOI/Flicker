@@ -17,12 +17,12 @@ class AdaptiveColors {
 
   // White smoke color variants for better visual appeal (near-white, warmer tones)
   static const Color _whiteSmokeLight = Color(
-    0xFFF5F5F5,
+    0xFFFFF6E6,
   ); // Primary text - warm white
-  static const Color _whiteSmokeMedium = Color(0xFFD0D0D0); // Secondary text
-  static const Color _whiteSmokeDim = Color(0xFFA8A8A8); // Tertiary text
+  static const Color _whiteSmokeMedium = Color(0xFFDDCDB5); // Secondary text
+  static const Color _whiteSmokeDim = Color(0xFFB09E87); // Tertiary text
   static const Color _whiteSmokeAccent = Color(
-    0xFFE8E8E8,
+    0xFFFFD866,
   ); // Accent - subtle highlight
 
   /// Computes the relative luminance of a color (0 = darkest, 1 = lightest).

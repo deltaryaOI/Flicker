@@ -304,51 +304,48 @@ class _PosterPainter extends CustomPainter {
   }
 
   void _mark(Canvas canvas, Rect bounds, Color color) {
-    final paint = Paint()..color = color;
-    for (var i = 0; i < _logoDots.length; i++) {
-      final t = Interval(
-        i * 0.012,
-        0.72 + i * 0.012,
-        curve: Curves.easeOutQuart,
-      ).transform(entrance.value);
-      final dot = _logoDots[i];
-      final center = Offset(
-        bounds.left + dot.dx * bounds.width,
-        bounds.top + dot.dy * bounds.height,
-      );
-      canvas.drawCircle(
-        center +
-            Offset(
-              (1 - t) * (-70 - i % 3 * 14),
-              (1 - t) * (i.isEven ? 18 : -18),
-            ),
-        bounds.width * (29.4994 / 606) * (0.8 + 0.2 * t),
-        paint,
-      );
+    final paint = Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 48
+      ..strokeCap = StrokeCap.round
+      ..strokeJoin = StrokeJoin.round;
+    final drawn = Curves.easeOutCubic.transform(
+      entrance.value.clamp(0.0, 1.0).toDouble(),
+    );
+    canvas.save();
+    canvas.translate(bounds.left, bounds.top);
+    canvas.scale(bounds.width / 606, bounds.height / 734);
+    for (final path in _earPaths()) {
+      for (final metric in path.computeMetrics()) {
+        canvas.drawPath(metric.extractPath(0, metric.length * drawn), paint);
+      }
     }
+    canvas.restore();
   }
 
-  // Circle centers transformed directly from assets/icons/flicklogo_svg.svg.
-  // Keep its 606:734 proportions and all 18 dots; this is the official mark.
-  static const _logoDots = [
-    Offset(0.938466, 0.822157),
-    Offset(0.784463, 0.779958),
-    Offset(0.630459, 0.737761),
-    Offset(0.631196, 0.345784),
-    Offset(0.631196, 0.479750),
-    Offset(0.631196, 0.613716),
-    Offset(0.328776, 0.122214),
-    Offset(0.479865, 0.171068),
-    Offset(0.630954, 0.219922),
-    Offset(0.177080, 0.197360),
-    Offset(0.328169, 0.246215),
-    Offset(0.479256, 0.295068),
-    Offset(0.479499, 0.429279),
-    Offset(0.187999, 0.079650),
-    Offset(0.048679, 0.040190),
-    Offset(0.937916, 0.948444),
-    Offset(0.783913, 0.906247),
-    Offset(0.629910, 0.864048),
+  // Same curves as assets/icons/flicklogo_svg.svg: the CupCall ear.
+  static List<Path> _earPaths() => [
+    Path()
+      ..moveTo(120, 275)
+      ..cubicTo(100, 135, 205, 45, 340, 45)
+      ..cubicTo(480, 45, 562, 150, 562, 268)
+      ..cubicTo(562, 385, 500, 420, 448, 488)
+      ..cubicTo(398, 553, 420, 645, 335, 683)
+      ..cubicTo(258, 716, 172, 682, 153, 592),
+    Path()
+      ..moveTo(213, 262)
+      ..cubicTo(213, 180, 265, 133, 343, 133)
+      ..cubicTo(420, 133, 467, 188, 467, 265)
+      ..cubicTo(467, 338, 420, 368, 383, 418)
+      ..cubicTo(355, 456, 358, 505, 318, 522),
+    Path()
+      ..moveTo(270, 245)
+      ..cubicTo(300, 212, 362, 220, 372, 272),
+    Path()
+      ..moveTo(222, 298)
+      ..cubicTo(262, 270, 335, 292, 335, 345)
+      ..cubicTo(335, 388, 285, 404, 282, 455),
   ];
 
   @override

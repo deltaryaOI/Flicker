@@ -33,7 +33,7 @@ object WidgetTextRenderer {
         fonts.getOrPut(weight) {
             try {
                 val asset = if (weight >= 600) "Bold" else "Regular"
-                Typeface.Builder(context.assets, "flutter_assets/assets/fonts/GoogleSansFlex-$asset.ttf")
+                Typeface.Builder(context.assets, "flutter_assets/assets/fonts/Nunito-$asset.ttf")
                     .setWeight(weight).build()
                     ?: ResourcesCompat.getFont(context, fallback) ?: Typeface.DEFAULT
             } catch (_: RuntimeException) {

@@ -58,7 +58,7 @@ class BottomBarGeometry {
       text: TextSpan(
         text: 'Ag',
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: 14 * config.textScale,
           fontWeight: FontWeight.w600,
           height: 1.15,
@@ -72,7 +72,7 @@ class BottomBarGeometry {
       text: TextSpan(
         text: 'Ag',
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: 12 * config.textScale,
           fontWeight: FontWeight.w500,
           height: 1.15,

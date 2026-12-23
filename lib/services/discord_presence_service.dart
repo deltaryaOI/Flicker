@@ -80,11 +80,11 @@ class DiscordPresencePayload {
     }
     if (artist.isNotEmpty) return _clampText(artist);
     if (album.isNotEmpty) return _clampText(album);
-    return 'Flick';
+    return 'CupCall';
   }
 
   /// Discord requires details/state to be 2-128 characters.
-  static String _clampText(String? value, {String fallback = 'Flick'}) {
+  static String _clampText(String? value, {String fallback = 'CupCall'}) {
     final normalized = _normalize(value);
     final safe = normalized.isEmpty ? fallback : normalized;
     final runes = safe.runes.toList(growable: false);

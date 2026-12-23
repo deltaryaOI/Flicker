@@ -4,7 +4,7 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:flick/l10n/settings_l10n.dart';
 import 'package:flick/widgets/common/flick_snackbar.dart';
 
-const flickGitHubUrl = 'https://github.com/moss-apps/Flick';
+const flickGitHubUrl = 'https://github.com/deltaryaOI/Flicker';
 const flickDiscordUrl = 'https://discord.gg/5hgcrdnKY6';
 
 Future<void> openSettingsExternalLink(BuildContext context, String url) async {

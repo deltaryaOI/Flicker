@@ -575,7 +575,7 @@ class TvListeningService : Service() {
         )
         return Notification.Builder(this, CHANNEL_ID)
             .setSmallIcon(android.R.drawable.ic_media_play)
-            .setContentTitle("Flick TV Listening")
+            .setContentTitle("CupCall TV Listening")
             .setContentText(text)
             .setContentIntent(pendingIntent)
             .setOngoing(true)

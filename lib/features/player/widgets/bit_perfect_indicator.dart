@@ -116,7 +116,7 @@ class BitPerfectIndicator extends ConsumerWidget {
   }
 
   static TextStyle _badgeTextStyle(double fontSize, Color color) => TextStyle(
-    fontFamily: 'GoogleSansFlex',
+    fontFamily: 'Nunito',
     fontSize: fontSize,
     fontWeight: FontWeight.w600,
     color: color,
@@ -703,7 +703,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
                   Text(
                     label,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 11,
                       fontWeight: FontWeight.w600,
                       color: chipColor.shade400,
@@ -768,7 +768,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
               Text(
                 l10n.audioSignalPath,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontSize: 18,
                   fontWeight: FontWeight.w600,
                   color: context.adaptiveTextPrimary,
@@ -778,7 +778,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
                 Text(
                   l10n.bitPerfectVerified,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 12,
                     color: Colors.green.shade400,
                     fontWeight: FontWeight.w500,
@@ -788,7 +788,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
                 Text(
                   l10n.directUsbExperimental,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize: 12,
                     color: Colors.blue.shade400,
                     fontWeight: FontWeight.w500,
@@ -836,7 +836,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
                     Text(
                       l10n.experimentalDsdTitle(tier),
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 12,
                         fontWeight: FontWeight.w600,
                         color: Colors.amber.shade300,
@@ -846,7 +846,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
                     Text(
                       l10n.experimentalDsdSignalPathHint,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 11,
                         height: 1.35,
                         color: context.adaptiveTextSecondary,
@@ -1232,7 +1232,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
             child: Text(
               label,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
                 color: context.adaptiveTextSecondary,
@@ -1244,7 +1244,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
             child: Text(
               value,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: context.adaptiveTextPrimary,
               ),
@@ -1266,7 +1266,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
       child: Text(
         text,
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: 10,
           fontWeight: FontWeight.w600,
           color: color,
@@ -1288,7 +1288,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
       child: Text(
         label,
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontSize: 10,
           fontWeight: FontWeight.w600,
           color: context.adaptiveTextSecondary,

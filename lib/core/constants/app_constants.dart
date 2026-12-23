@@ -46,10 +46,10 @@ class AppConstants {
 
   // Border radius values
   static const double radiusXs = 4.0;
-  static const double radiusSm = 8.0;
-  static const double radiusMd = 12.0;
-  static const double radiusLg = 16.0;
-  static const double radiusXl = 24.0;
+  static const double radiusSm = 14.0;
+  static const double radiusMd = 20.0;
+  static const double radiusLg = 26.0;
+  static const double radiusXl = 34.0;
   static const double radiusRound = 100.0;
 
   // Glassmorphism settings

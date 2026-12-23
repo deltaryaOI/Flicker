@@ -792,10 +792,10 @@ class _ReplayStudioScreenState extends ConsumerState<ReplayStudioScreen> {
   Future<void> _support() async {
     try {
       final opened = await launchUrl(
-        Uri.parse('https://ko-fi.com/ultraelectronica'),
+        Uri.parse('https://saweria.co/deltarya93'),
         mode: LaunchMode.externalApplication,
       );
-      if (!opened) throw StateError('Could not open Ko-fi');
+      if (!opened) throw StateError('Could not open Saweria');
     } catch (_) {
       if (mounted) {
         ScaffoldMessenger.of(context).showFlickSnackBar(

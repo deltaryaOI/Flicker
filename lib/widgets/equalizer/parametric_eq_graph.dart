@@ -166,7 +166,7 @@ class ParametricEqGraph extends ConsumerWidget {
                                     child: Text(
                                       label,
                                       style: const TextStyle(
-                                        fontFamily: 'GoogleSansFlex',
+                                        fontFamily: 'Nunito',
                                         fontSize: 9,
                                         color: AppColors.textTertiary,
                                       ),

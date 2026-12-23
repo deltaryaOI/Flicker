@@ -175,7 +175,7 @@ class _LineSeekBarState extends State<LineSeekBar>
           fontSize: 11,
           fontWeight: FontWeight.w600,
           color: Colors.white,
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
         ),
       ),
     );

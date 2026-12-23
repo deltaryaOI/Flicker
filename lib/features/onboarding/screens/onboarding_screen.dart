@@ -128,7 +128,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                             fit: BoxFit.scaleDown,
                             alignment: AlignmentDirectional.centerStart,
                             child: Text(
-                              'Flick',
+                              'CupCall',
                               // Fixed-size logotype, not guidance copy.
                               textScaler: TextScaler.noScaling,
                               style: _type(24, colors.foreground).copyWith(
@@ -430,7 +430,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
   );
 
   TextStyle _type(double size, Color color) => TextStyle(
-    fontFamily: 'GoogleSansFlex',
+    fontFamily: 'Nunito',
     fontFamilyFallback: AppTheme.fontFamilyFallback,
     fontSize: size,
     color: color,

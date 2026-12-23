@@ -83,7 +83,7 @@ class _DiffuseInstallSheet extends ConsumerWidget {
           Text(
             l10n.getDiffuseForFluidBackgrounds,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 20,
               fontWeight: FontWeight.w700,
               color: context.adaptiveTextPrimary,
@@ -93,7 +93,7 @@ class _DiffuseInstallSheet extends ConsumerWidget {
           Text(
             l10n.diffuseInstallBody,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 14,
               height: 1.4,
               color: context.adaptiveTextSecondary,
@@ -173,7 +173,7 @@ class _DiffusePosterPlaceholder extends StatelessWidget {
                   Text(
                     'Diffuse',
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: 16,
                       fontWeight: FontWeight.w600,
                       color: AppColors.textSecondary,

@@ -168,7 +168,7 @@ class _OnboardingPosterState extends State<OnboardingPoster> {
                           child: Text(
                             context.l10n.englishForFilipino.scrollForMore,
                             style: TextStyle(
-                              fontFamily: 'GoogleSansFlex',
+                              fontFamily: 'Nunito',
                               fontFamilyFallback: AppTheme.fontFamilyFallback,
                               color: colors.foreground,
                               fontSize: 12,
@@ -248,7 +248,7 @@ class _OnboardingPosterState extends State<OnboardingPoster> {
                 enlargedText ? 44.0 : (width >= 600 ? 96.0 : 72.0),
               );
               final displayStyle = TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontFamilyFallback: AppTheme.fontFamilyFallback,
                 color: colors.foreground,
                 fontSize: fontSize,
@@ -268,7 +268,7 @@ class _OnboardingPosterState extends State<OnboardingPoster> {
               final body = Text(
                 widget.description,
                 style: TextStyle(
-                  fontFamily: 'GoogleSansFlex',
+                  fontFamily: 'Nunito',
                   fontFamilyFallback: AppTheme.fontFamilyFallback,
                   color: colors.foreground,
                   fontSize: 16,

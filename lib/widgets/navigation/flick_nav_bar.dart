@@ -42,7 +42,7 @@ class _FlickNavBarState extends State<FlickNavBar> {
     final bottomPadding = MediaQuery.of(context).padding.bottom;
     final verticalPadding = context.scaleSize(AppConstants.spacingSm);
 
-    final borderRadius = BorderRadius.circular(context.scaleSize(20));
+    final borderRadius = BorderRadius.circular(context.scaleSize(36));
 
     return Padding(
       padding: EdgeInsets.only(
@@ -451,7 +451,7 @@ class _RailOverflowItem extends StatelessWidget {
                   l10n.more,
                   maxLines: 1,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontSize:
                         context.responsiveText(8.0) * config.barSizeFactor,
                     fontWeight: isSelected ? FontWeight.w600 : FontWeight.w400,
@@ -525,7 +525,7 @@ class _OverflowNavItem extends StatelessWidget {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      fontFamily: 'GoogleSansFlex',
+                      fontFamily: 'Nunito',
                       fontSize: fontSize,
                       fontWeight: isSelected ? FontWeight.w600 : FontWeight.w400,
                       color: color,
@@ -710,7 +710,7 @@ class _OverflowMenuPopupState extends State<_OverflowMenuPopup>
                                     maxLines: 1,
                                     overflow: TextOverflow.ellipsis,
                                     style: const TextStyle(
-                                      fontFamily: 'GoogleSansFlex',
+                                      fontFamily: 'Nunito',
                                       fontSize: 14,
                                       fontWeight: FontWeight.w500,
                                       color: AppColors.textPrimary,
@@ -751,7 +751,7 @@ class _OverflowMenuPopupState extends State<_OverflowMenuPopup>
                                     maxLines: 1,
                                     overflow: TextOverflow.ellipsis,
                                     style: TextStyle(
-                                      fontFamily: 'GoogleSansFlex',
+                                      fontFamily: 'Nunito',
                                       fontSize: 14,
                                       fontWeight: FontWeight.w500,
                                       color: AppColors.accent.withValues(alpha: 0.85),
@@ -887,6 +887,12 @@ class _FlickNavItemState extends State<_FlickNavItem>
             AppColors.activeState,
             _selectionAnimation.value,
           );
+          final selection = _selectionAnimation.value.clamp(0.0, 1.0);
+          final iconColor = Color.lerp(
+            AppColors.inactiveState,
+            AppColors.background,
+            selection,
+          );
 
           return Transform.scale(
             scale: _scaleAnimation.value,
@@ -901,10 +907,22 @@ class _FlickNavItemState extends State<_FlickNavItem>
                 children: [
                   Transform.scale(
                     scale: _iconScaleAnimation.value,
-                    child: Icon(
-                      widget.button.icon,
-                      color: lerpColor,
-                      size: iconSize,
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        color: AppColors.accent.withValues(alpha: selection),
+                        borderRadius: BorderRadius.circular(100),
+                      ),
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 10,
+                          vertical: 2,
+                        ),
+                        child: Icon(
+                          widget.button.icon,
+                          color: iconColor,
+                          size: iconSize,
+                        ),
+                      ),
                     ),
                   ),
                   SizedBox(height: spacing),
@@ -918,7 +936,7 @@ class _FlickNavItemState extends State<_FlickNavItem>
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
-                            fontFamily: 'GoogleSansFlex',
+                            fontFamily: 'Nunito',
                             fontSize: fontSize,
                             fontWeight: widget.isSelected
                                 ? FontWeight.w600

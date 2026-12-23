@@ -105,7 +105,7 @@ class UpdateCheckNotifier extends Notifier<UpdateCheckState> {
   static const String flickPlayStoreMarketUrl =
       'market://details?id=com.mossapps.flick';
   static const String flickWebsiteDownloadUrl =
-      'https://www.flick-player.site/';
+      'https://github.com/deltaryaOI/Flicker/releases';
   static const Duration _automaticRefreshCooldown = Duration(minutes: 30);
 
   static final Uri _githubReleasesApiUri = Uri.parse(

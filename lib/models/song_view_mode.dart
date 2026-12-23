@@ -13,11 +13,11 @@ extension SongViewModeX on SongViewMode {
 
   static SongViewMode fromStorageValue(String? value) {
     switch (value) {
-      case 'list':
-        return SongViewMode.list;
       case 'orbit':
-      default:
         return SongViewMode.orbit;
+      case 'list':
+      default:
+        return SongViewMode.list;
     }
   }
 }

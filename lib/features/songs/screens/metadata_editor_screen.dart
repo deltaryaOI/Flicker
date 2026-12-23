@@ -241,7 +241,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
           title: Text(
             l10n.editMetadata,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 18,
               fontWeight: FontWeight.w600,
               color: accent,
@@ -325,7 +325,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
                   ? l10n.externalSongsCannotBeEdited2
                   : l10n.cueSheetTracksCannotBeEdited2,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: AppColors.textSecondary,
               ),
@@ -351,7 +351,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
             child: Text(
               _error!,
               style: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: Colors.redAccent,
               ),
@@ -380,7 +380,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
           Text(
             label,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 12,
               fontWeight: FontWeight.w600,
               color: context.adaptiveTextSecondary,
@@ -394,7 +394,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
             keyboardType: keyboardType,
             textInputAction: textInputAction,
             style: TextStyle(
-              fontFamily: 'GoogleSansFlex',
+              fontFamily: 'Nunito',
               fontSize: 15,
               color: enabled
                   ? context.adaptiveTextPrimary
@@ -433,7 +433,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
                 borderSide: BorderSide(color: Colors.redAccent, width: 1.5),
               ),
               errorStyle: const TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 11,
                 color: Colors.redAccent,
               ),
@@ -453,7 +453,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
         Text(
           l10n.fileInformation,
           style: TextStyle(
-            fontFamily: 'GoogleSansFlex',
+            fontFamily: 'Nunito',
             fontSize: 14,
             fontWeight: FontWeight.w600,
             color: context.adaptiveTextSecondary,
@@ -482,7 +482,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
             child: Text(
               label,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 fontWeight: FontWeight.w600,
                 color: context.adaptiveTextSecondary,
@@ -494,7 +494,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
             child: Text(
               value,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: 13,
                 color: context.adaptiveTextPrimary,
               ),
@@ -557,7 +557,7 @@ class _MetadataEditorScreenState extends ConsumerState<MetadataEditorScreen> {
                   : Text(
                       l10n.saveChanges,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 15,
                         fontWeight: FontWeight.w600,
                       ),

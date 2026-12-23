@@ -105,7 +105,7 @@ class _ModeTile extends StatelessWidget {
                     Text(
                       label,
                       style: TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 15,
                         fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
                         color: selected
@@ -116,7 +116,7 @@ class _ModeTile extends StatelessWidget {
                     Text(
                       description,
                       style: const TextStyle(
-                        fontFamily: 'GoogleSansFlex',
+                        fontFamily: 'Nunito',
                         fontSize: 12,
                         color: AppColors.textTertiary,
                       ),

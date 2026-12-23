@@ -98,8 +98,8 @@ class ListenBrainzScrobbleService {
     required bool includeListenedAt,
   }) {
     final additionalInfo = <String, dynamic>{
-      'media_player': 'Flick',
-      'submission_client': 'Flick',
+      'media_player': 'CupCall',
+      'submission_client': 'CupCall',
       'submission_client_version': kAppVersion,
     };
 

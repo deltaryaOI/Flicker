@@ -107,37 +107,37 @@ extension MilestoneTypeX on MilestoneType {
   String get message {
     return switch (this) {
       MilestoneType.songs100 =>
-        "You've listened to 100 songs on Flick! If you're enjoying the app, a small donation helps keep the engine running and brings DSD playback closer.",
+        "100 lagu sudah diputar di CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.songs500 =>
-        "500 songs and counting! Flick is built by a solo developer — consider fueling the next round of features on Ko-fi.",
+        "500 lagu sudah diputar di CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.songs1000 =>
-        "1,000 songs deep in your Flick journey. Your support helps fund things like audio testing equipment and USB DAC improvements.",
+        "1000 lagu sudah diputar di CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.songs2500 =>
-        "2,500 songs in — you're a Flick regular. Donations help the solo dev keep the lights on and new features rolling.",
+        "2500 lagu sudah diputar di CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.songs5000 =>
-        "5,000 songs! That's a library's worth of listening. Support helps fund native DSD and broader DAC coverage.",
+        "5000 lagu sudah diputar di CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.songs10000 =>
-        "10,000 songs on Flick — legendary status. Your support keeps independent audio software alive.",
+        "10000 lagu sudah diputar di CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.hours10 =>
-        "You've spent 10 hours with Flick. Time flies with great audio — if Flick adds value to your day, a donation helps keep it growing.",
+        "10 jam mendengarkan bersama CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.hours50 =>
-        "50 hours on Flick — that's some serious listening. Consider tipping the developer to help fund native DSD/DSF playback.",
+        "50 jam mendengarkan bersama CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.hours100 =>
-        "100 hours locked in. You clearly love great audio — a tip helps the solo dev fund testing gear and DAC work.",
+        "100 jam mendengarkan bersama CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.hours250 =>
-        "250 hours on Flick — you're in the all-time tier. Support keeps independent hi-fi software thriving.",
+        "250 jam mendengarkan bersama CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.streak7 =>
-        "A 7-day Flick streak! Consistency deserves a nod — if you're enjoying the daily sessions, consider a small donation.",
+        "7 hari berturut-turut bersama CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.streak30 =>
-        "30 days of Flick in a row — that's a full month of great audio. A tip helps the solo dev keep the grind going.",
+        "30 hari berturut-turut bersama CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.streak100 =>
-        "100-day streak — dedication personified. Your support keeps Flick improving every single day.",
+        "100 hari berturut-turut bersama CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.artists25 =>
-        "You've explored 25 unique artists on Flick. Broad taste deserves applause — a donation helps keep the catalog growing.",
+        "25 artis sudah dijelajahi di CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.artists100 =>
-        "100 distinct artists and counting. Your varied taste funds the solo dev's quest for better audio for everyone.",
+        "100 artis sudah dijelajahi di CupCall! Kalau suka, dukung lewat Saweria.",
       MilestoneType.artists250 =>
-        "250 unique artists — a true sonic explorer. Support keeps Flick unlocking new music for listeners like you.",
+        "250 artis sudah dijelajahi di CupCall! Kalau suka, dukung lewat Saweria.",
     };
   }
 

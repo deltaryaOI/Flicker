@@ -115,7 +115,7 @@ class ExperimentalDsdBadge extends StatelessWidget {
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: TextStyle(
-                fontFamily: 'GoogleSansFlex',
+                fontFamily: 'Nunito',
                 fontSize: fontSize,
                 fontWeight: FontWeight.w600,
                 color: Colors.amber.shade300,

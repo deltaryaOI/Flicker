@@ -265,7 +265,7 @@ class _SyncedLyricsViewState extends ConsumerState<SyncedLyricsView> {
       text: TextSpan(
         text: text,
         style: TextStyle(
-          fontFamily: 'GoogleSansFlex',
+          fontFamily: 'Nunito',
           fontFamilyFallback: AppTheme.fontFamilyFallback,
           fontSize: fontSize,
           height: heightFactor,
@@ -473,7 +473,7 @@ class _SyncedLyricsViewState extends ConsumerState<SyncedLyricsView> {
 
   TextStyle _textStyle(bool isActive, double opacity) {
     return TextStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontSize: isActive ? 22 : 17,
       height: isActive ? 1.18 : 1.24,
       fontWeight: isActive ? FontWeight.w700 : FontWeight.w500,
@@ -483,7 +483,7 @@ class _SyncedLyricsViewState extends ConsumerState<SyncedLyricsView> {
 
   StrutStyle _strutStyle(bool isActive) {
     return StrutStyle(
-      fontFamily: 'GoogleSansFlex',
+      fontFamily: 'Nunito',
       fontSize: isActive ? 22 : 17,
       height: isActive ? 1.18 : 1.24,
       forceStrutHeight: true,
@@ -569,7 +569,7 @@ class _SyncedLyricsViewState extends ConsumerState<SyncedLyricsView> {
                   overflow: TextOverflow.fade,
                   textAlign: alignment.textAlign,
                   style: TextStyle(
-                    fontFamily: 'GoogleSansFlex',
+                    fontFamily: 'Nunito',
                     fontFamilyFallback: AppTheme.fontFamilyFallback,
                     fontSize: isActive ? 13 : 11,
                     height: 1.15,

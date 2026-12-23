@@ -130,7 +130,7 @@ flutter:
     - assets/icons/svg/shuffle_white.svg
     - assets/autoeq/autoeq_catalog.json
     - assets/autoeq/autoeq_brands.json
-    - assets/fonts/GoogleSansFlex-OFL.txt
+    - assets/fonts/Nunito-OFL.txt
     - assets/fonts/NotoSansSC-OFL.txt
     - assets/fonts/NotoSansTagalog-OFL.txt
 
@@ -139,22 +139,19 @@ flutter:
     - shaders/fluid_art_background.frag
 
   fonts:
-    # Google Sans Flex replaces Product Sans, which was not licensed for
-    # third-party redistribution. The four faces are instanced from the
-    # upstream variable font (SIL OFL 1.1, no Reserved Font Names) by
-    # tool/gen_app_font.py; see GoogleSansFlex-OFL.txt for the license.
-    - family: GoogleSansFlex
+    # Nunito (SIL OFL 1.1), static instances of the variable font; see Nunito-OFL.txt.
+    - family: Nunito
       fonts:
-        - asset: assets/fonts/GoogleSansFlex-BoldItalic.ttf
+        - asset: assets/fonts/Nunito-BoldItalic.ttf
           weight: 700
           style: italic
-        - asset: assets/fonts/GoogleSansFlex-Italic.ttf
+        - asset: assets/fonts/Nunito-Italic.ttf
           weight: 400
           style: italic
-        - asset: assets/fonts/GoogleSansFlex-Bold.ttf
+        - asset: assets/fonts/Nunito-Bold.ttf
           weight: 700
           style: normal
-        - asset: assets/fonts/GoogleSansFlex-Regular.ttf
+        - asset: assets/fonts/Nunito-Regular.ttf
           weight: 400
           style: normal
 

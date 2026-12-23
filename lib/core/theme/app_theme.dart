@@ -8,7 +8,7 @@ class AppTheme {
   AppTheme._();
 
   /// Google Sans Flex font family name
-  static const String _fontFamily = 'GoogleSansFlex';
+  static const String _fontFamily = 'Nunito';
 
   /// Families tried, in order, for every style in [darkTheme].
   ///
@@ -161,7 +161,7 @@ class AppTheme {
 
       // Color scheme
       colorScheme: const ColorScheme.dark(
-        primary: AppColors.textPrimary,
+        primary: AppColors.accent,
         onPrimary: AppColors.background,
         secondary: AppColors.accent,
         onSecondary: AppColors.background,
@@ -212,12 +212,12 @@ class AppTheme {
       // Button themes
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
-          backgroundColor: AppColors.glassBackgroundStrong,
-          foregroundColor: AppColors.textPrimary,
+          backgroundColor: AppColors.accent,
+          foregroundColor: AppColors.background,
           elevation: 0,
           padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(12),
+            borderRadius: BorderRadius.circular(AppConstants.radiusRound),
             side: glassOutline,
           ),
         ),
@@ -239,12 +239,18 @@ class AppTheme {
               ),
             ),
 
+      sliderTheme: const SliderThemeData(
+        activeTrackColor: AppColors.accent,
+        thumbColor: AppColors.accent,
+        inactiveTrackColor: AppColors.glassBorderStrong,
+      ),
+
       // Card theme
       cardTheme: CardThemeData(
         color: AppColors.surface,
         elevation: 0,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(24),
           side: glassOutline,
         ),
       ),
@@ -259,7 +265,7 @@ class AppTheme {
       // Monochrome chips (format pickers, filters)
       chipTheme: ChipThemeData(
         backgroundColor: AppColors.glassBackgroundStrong,
-        selectedColor: const Color(0x1AE0E0E0), // 10% accent
+        selectedColor: const Color(0x40FFC629), // 25% accent
         checkmarkColor: AppColors.textPrimary,
         labelStyle: const TextStyle(
           fontFamily: _fontFamily,
