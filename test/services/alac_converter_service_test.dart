@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flick/services/alac_converter_service.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   late Directory root;
@@ -274,5 +275,42 @@ void main() {
     expect(await AlacConverterService.getCacheSize(), 0);
     final manifest = await readManifest();
     expect(manifest, isEmpty);
+  });
+
+  test('a custom decoder fills the cache once and its result is reused', () async {
+    SharedPreferences.setMockInitialValues({});
+    final source = await writeSource('dolby.m4a', 10);
+    var decodes = 0;
+    Future<void> decode(String from, String to) async {
+      decodes++;
+      expect(from, source.path);
+      await File(to).writeAsBytes(List.filled(20, 0));
+    }
+
+    final first = await AlacConverterService.convertToWavFile(
+      source.path,
+      decode: decode,
+    );
+    final second = await AlacConverterService.convertToWavFile(
+      source.path,
+      decode: decode,
+    );
+
+    expect(second, first);
+    expect(await File(first).exists(), isTrue);
+    expect(decodes, 1);
+  });
+
+  test('a failed custom decode leaves no cache entry', () async {
+    SharedPreferences.setMockInitialValues({});
+    final source = await writeSource('broken.m4a', 10);
+    await expectLater(
+      AlacConverterService.convertToWavFile(
+        source.path,
+        decode: (_, _) async => throw StateError('no decoder'),
+      ),
+      throwsStateError,
+    );
+    expect(await AlacConverterService.tryGetCachedWav(source.path), isNull);
   });
 }

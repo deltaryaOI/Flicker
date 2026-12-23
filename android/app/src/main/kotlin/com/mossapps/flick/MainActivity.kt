@@ -66,6 +66,7 @@ import android.provider.Settings
 import android.util.Log
 import android.view.KeyEvent
 import android.os.ParcelFileDescriptor
+import androidx.media3.decoder.ffmpeg.DolbyWavConverter
 import android.os.PowerManager
 import android.os.storage.StorageManager
 import android.os.storage.StorageVolume
@@ -366,6 +367,27 @@ class MainActivity: FlutterActivity() {
                         val dolby = isDolbyContainer(path)
                         runOnUiThread { result.success(dolby) }
                     }.start()
+                }
+                "decodeDolbyToWav" -> {
+                    val source = call.argument<String>("source")
+                    val target = call.argument<String>("target")
+                    if (source == null || target == null) {
+                        result.error("INVALID_ARGUMENT", "source and target are required", null)
+                    } else {
+                        Thread {
+                            val failure = try {
+                                DolbyWavConverter.convert(applicationContext, source, target)
+                                null
+                            } catch (e: Throwable) {
+                                Log.w("CupCall", "Dolby decode failed", e)
+                                e.toString()
+                            }
+                            runOnUiThread {
+                                if (failure == null) result.success(null)
+                                else result.error("DOLBY_DECODE", failure, null)
+                            }
+                        }.start()
+                    }
                 }
                 "openDocumentTree" -> {
                     pendingDocumentTreeResult = result

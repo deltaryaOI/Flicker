@@ -164,7 +164,7 @@ String _formatHz(int rate) {
 _ReportData _sourceReport(Song song) {
   final rate = song.sampleRate;
   final depth = song.bitDepth;
-  final format = song.fileType.toUpperCase();
+  final format = song.formatLabel;
   final headline = song.isDsd ? '$format · ${song.dsdRateLabel}' : format;
   final summary = [
     if (rate != null) _formatHz(rate),

@@ -30,4 +30,11 @@ class DolbyProbe {
       // Unreadable file or no platform side (tests): treat as ordinary audio.
     }
   }
+
+  /// Decodes a local AC-3 / E-AC-3 file to a stereo 24-bit WAV.
+  static Future<void> decodeToWav(String sourcePath, String wavPath) =>
+      _channel.invokeMethod<void>('decodeDolbyToWav', {
+        'source': sourcePath,
+        'target': wavPath,
+      });
 }

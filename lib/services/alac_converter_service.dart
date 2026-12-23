@@ -165,15 +165,27 @@ class AlacConverterService {
   /// copy when valid, so repeated launches skip re-conversion. After a fresh
   /// conversion the cache cap is enforced (LRU eviction; the new file is
   /// never the one evicted).
-  static Future<String> convertToWavFile(String sourcePath) async {
+  ///
+  /// [decode] replaces the Rust converter for formats it cannot read. It must
+  /// write a complete WAV to the path it is given, or throw.
+  static Future<String> convertToWavFile(
+    String sourcePath, {
+    Future<void> Function(String sourcePath, String wavPath)? decode,
+  }) async {
     final cached = await tryGetCachedWav(sourcePath);
     if (cached != null) return cached;
 
     final dir = await _wavCacheDir();
-    final wavPath = await _convertToWavFile(
-      sourcePath: sourcePath,
-      cacheDirPath: dir.path,
-    );
+    final String wavPath;
+    if (decode != null) {
+      wavPath = _wavPathFor(sourcePath, dir.path);
+      await decode(sourcePath, wavPath);
+    } else {
+      wavPath = await _convertToWavFile(
+        sourcePath: sourcePath,
+        cacheDirPath: dir.path,
+      );
+    }
 
     _manifest ??= {};
     _manifest![sourcePath] = _WavCacheEntry(
@@ -299,6 +311,14 @@ class AlacConverterService {
     await _persistManifest();
   }
 
+  static String _wavPathFor(String sourcePath, String cacheDirPath) {
+    final baseName = sourcePath.split('/').last.replaceAll(
+      RegExp(r'\.(alac|m4a|aiff|aif)$', caseSensitive: false),
+      '',
+    );
+    return '$cacheDirPath/${baseName}_${sourcePath.hashCode.abs()}.wav';
+  }
+
   static Future<String> _convertToWavFile({
     required String sourcePath,
     required String cacheDirPath,
@@ -311,12 +331,7 @@ class AlacConverterService {
       throw StateError('Rust converter returned empty WAV data');
     }
 
-    final sourceName = sourcePath.split('/').last;
-    final baseName = sourceName.replaceAll(
-      RegExp(r'\.(alac|m4a|aiff|aif)$', caseSensitive: false),
-      '',
-    );
-    final wavPath = '$cacheDirPath/${baseName}_${sourcePath.hashCode.abs()}.wav';
+    final wavPath = _wavPathFor(sourcePath, cacheDirPath);
     final wavFile = File(wavPath);
     await wavFile.writeAsBytes(wavBytes);
 

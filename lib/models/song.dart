@@ -232,6 +232,14 @@ class Song {
         DolbyProbe.isKnownDolby(filePath);
   }
 
+  /// File format for the signal path. Dolby is lossy and is always decoded to
+  /// PCM, which a bare "M4A" would hide.
+  String get formatLabel {
+    final type = fileType.toUpperCase();
+    if (!requiresSystemDecoder) return type;
+    return '$type · Dolby (lossy) → PCM';
+  }
+
   String get dsdRateLabel {
     if (!isDsd) return '';
     final rate = sampleRate ?? 0;

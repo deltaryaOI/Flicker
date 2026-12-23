@@ -872,7 +872,7 @@ class _AudioInfoBottomSheetState extends ConsumerState<_AudioInfoBottomSheet> {
         label: l10n.format,
         value: widget.song.isDsd
             ? '${widget.song.fileType.toUpperCase()} (${widget.song.dsdRateLabel})'
-            : widget.song.fileType.toUpperCase(),
+            : widget.song.formatLabel,
       ),
     );
 

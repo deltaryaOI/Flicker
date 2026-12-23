@@ -2850,7 +2850,9 @@ class PlayerService {
     }
 
     final structuredSampleRate = song.sampleRate;
-    final structuredBitDepth = song.bitDepth;
+    // Dolby has no bit depth of its own; its decoded WAV is 24-bit.
+    final structuredBitDepth =
+        song.bitDepth ?? (_dolbyWavs.containsKey(song.filePath) ? 24 : null);
     if (structuredSampleRate != null || structuredBitDepth != null) {
       return Uac2AudioFormat(
         sampleRate: structuredSampleRate ?? 44100,
@@ -5863,7 +5865,57 @@ class PlayerService {
     );
   }
 
+  /// Decoded WAVs of Dolby tracks, by song path. Holds the running decode too,
+  /// so the current track and the gapless look-ahead share one.
+  final Map<String, Future<String?>> _dolbyWavs = <String, Future<String?>>{};
+
+  /// Decodes a Dolby track to PCM the Rust engine can read. Null when it
+  /// cannot be decoded; the Android tier plays the original file then.
+  Future<String?> _resolveDolbyWav(Song song) async {
+    final filePath = song.filePath;
+    if (!Platform.isAndroid ||
+        filePath == null ||
+        filePath.isEmpty ||
+        song.isNetworkSource) {
+      return null;
+    }
+    final known = _dolbyWavs[filePath];
+    if (known != null) {
+      final path = await known;
+      // Failures are remembered; evicted cache files are decoded again.
+      if (path == null || await File(path).exists()) return path;
+      if (identical(_dolbyWavs[filePath], known)) _dolbyWavs.remove(filePath);
+    }
+    return _dolbyWavs[filePath] ??= _decodeDolbyWav(song, filePath);
+  }
+
+  Future<String?> _decodeDolbyWav(Song song, String filePath) async {
+    try {
+      final uri = _toPlaybackUri(filePath);
+      final localPath = uri.scheme == 'content'
+          ? await _stageContentUriForPlayback(
+              filePath,
+              extensionHint: _preferredExtension(song),
+            )
+          : filePath;
+      if (localPath == null || localPath.isEmpty) return null;
+      final localUri = _toPlaybackUri(localPath);
+      return await AlacConverterService.convertToWavFile(
+        localUri.scheme == 'file' ? localUri.toFilePath() : localPath,
+        decode: DolbyProbe.decodeToWav,
+      );
+    } catch (e) {
+      _debugLog('[Dolby] PCM decode failed: $e');
+      AppLog.instance.add('[Dolby] PCM decode failed: $e');
+      return null;
+    }
+  }
+
   Future<String?> _resolveRustPath(Song song) async {
+    if (song.requiresSystemDecoder) {
+      final wav = await _resolveDolbyWav(song);
+      if (wav != null) return wav;
+    }
     final resolvedPath = await _resolvePreparedPlaybackPath(song);
     if (resolvedPath == null || resolvedPath.isEmpty) return null;
 
@@ -6637,7 +6689,16 @@ class PlayerService {
     }
 
     await DolbyProbe.ensure(song.filePath, song.fileType);
-    final engineForSong = _routeEngineForSong(normalizedEngine, song);
+    // The USB engine cannot read Dolby, but it can play the decoded PCM.
+    final dolbyAsPcm =
+        normalizedEngine == AudioEngineType.usbDacExperimental &&
+        song.requiresSystemDecoder &&
+        await _resolveDolbyWav(song) != null;
+    final engineForSong = _routeEngineForSong(
+      normalizedEngine,
+      song,
+      dolbyAsPcm: dolbyAsPcm,
+    );
 
     switch (engineForSong) {
       case AudioEngineType.normalAndroid:
@@ -6813,14 +6874,16 @@ class PlayerService {
   /// regardless of what the current audio route prefers.
   AudioEngineType _routeEngineForSong(
     AudioEngineType desiredEngine,
-    Song song,
-  ) {
+    Song song, {
+    bool dolbyAsPcm = false,
+  }) {
+    final needsSystemDecoder = song.requiresSystemDecoder && !dolbyAsPcm;
     final routed = resolveEngineForSong(
       preferred: desiredEngine,
       requiresRustDecoder: song.requiresRustDecoder,
-      requiresSystemDecoder: song.requiresSystemDecoder,
+      requiresSystemDecoder: needsSystemDecoder,
     );
-    if (!song.requiresSystemDecoder) {
+    if (!needsSystemDecoder) {
       _systemForcedForDolby = false;
     } else if (routed != desiredEngine) {
       _systemForcedForDolby = true;
@@ -7264,7 +7327,9 @@ class PlayerService {
     final nextSong = _playlist[nextIndex];
     await DolbyProbe.ensure(nextSong.filePath, nextSong.fileType);
     if (!stillCurrent()) return;
-    if (nextSong.requiresSystemDecoder) {
+    if (nextSong.requiresSystemDecoder &&
+        (currentEngineType != AudioEngineType.usbDacExperimental ||
+            await _resolveDolbyWav(nextSong) == null)) {
       _debugLog('[crossfade] queue skipped: next track needs Android decoder');
       return;
     }
