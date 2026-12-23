@@ -10,6 +10,33 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
+      - name: Use Google mirror of Maven Central (avoids HTTP 429)
+        run: |
+          mkdir -p "$HOME/.gradle/init.d"
+          cat > "$HOME/.gradle/init.d/mirror.gradle" <<'GRADLE'
+          def mirror = "https://maven-central.storage-download.googleapis.com/maven2/"
+          def redirect = { repos ->
+              repos.configureEach { r ->
+                  if (r instanceof MavenArtifactRepository && r.url.toString().contains("repo.maven.apache.org")) {
+                      r.url = mirror
+                  }
+              }
+          }
+          beforeSettings { settings ->
+              redirect(settings.pluginManagement.repositories)
+              redirect(settings.dependencyResolutionManagement.repositories)
+              settings.pluginManagement.repositories {
+                  maven { url = mirror }
+                  google()
+                  gradlePluginPortal()
+              }
+          }
+          beforeProject { project ->
+              redirect(project.buildscript.repositories)
+              redirect(project.repositories)
+          }
+          GRADLE
+
       - uses: actions/checkout@v4
 
       - uses: actions/setup-java@v4
